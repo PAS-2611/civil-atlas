@@ -465,7 +465,9 @@ function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),sca
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
  const getJSON=f=>fetch(f+'?v=20261206-wall').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
- [state.countries,state.entries,mapData,state.familyData]=await Promise.all([getJSON('data.json'),getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
+ [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);
+ state.countries=state.entries.filter(entry=>!entry.parentId);
+ state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
  buildComparisonGroups();applyLocale();routeFromURL({initial:true});render();renderDetail();renderLegend();updateCamera();
  }catch(err){$('#countryGrid').innerHTML=`<p class="error">${t('loadError')}</p>`;$('#detail').innerHTML=`<p class="error">${t('loadError')}</p>`;console.error(err);}}
 $('#languageSelect').addEventListener('change',e=>{
@@ -543,11 +545,63 @@ $('#clearMapSelection').addEventListener('click',()=>{
  clearMapSelection();updateURL({push:true});
  $('#detail').focus({preventScroll:true});
 });
-let drag=null,justDragged=false;const map=$('#worldMap');map.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(e.target.closest('[data-id]'))return;drag={x:e.clientX,y:e.clientY,camera:[...state.camera],moved:false};map.setPointerCapture(e.pointerId);});
-map.addEventListener('pointermove',e=>{const path=e.target.closest('[data-id]');if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>5)drag.moved=true;if(drag.moved){const[x,y,w,h]=drag.camera,rect=map.getBoundingClientRect(),units=Math.max(w/rect.width,h/rect.height);state.camera=[x-dx*units,y-dy*units,w,h];$('#mapStage').classList.add('dragging');updateCamera();return;}}if(path){const c=getEntry(path.dataset.id);$('#tooltip').textContent=label(c)+' · '+familyDescription(c)+(c.isOverview?' · '+c.subdivisions.length+' '+t('regions'):'');const rect=$('#mapStage').getBoundingClientRect(),width=Math.min(300,rect.width-16);$('#tooltip').style.maxWidth=width+'px';$('#tooltip').style.left=Math.max(8,Math.min(rect.width-width-8,e.clientX-rect.left+12))+'px';$('#tooltip').style.top=Math.max(8,e.clientY-rect.top-60)+'px';$('#tooltip').hidden=false;}else $('#tooltip').hidden=true;});
-function endDrag(){justDragged=!!drag?.moved;drag=null;$('#mapStage').classList.remove('dragging');setTimeout(()=>justDragged=false,60);}window.addEventListener('pointerup',endDrag);map.addEventListener('pointercancel',endDrag);map.addEventListener('pointerleave',()=>{$('#tooltip').hidden=true;});
+const map=$('#worldMap'),mapStage=$('#mapStage'),mapTooltip=$('#tooltip');
+let mapDrag=null,suppressMapClick=false;
+map.addEventListener('pointerdown',event=>{
+ if(mapDrag||!event.isPrimary||event.button!==0)return;
+ const {width,height}=map.getBoundingClientRect();
+ const camera=[...state.camera];
+ mapDrag={
+  pointerId:event.pointerId,x:event.clientX,y:event.clientY,camera,
+  units:Math.max(camera[2]/width,camera[3]/height),
+  threshold:event.pointerType==='touch'?8:5,moved:false
+ };
+ suppressMapClick=false;
+ mapTooltip.hidden=true;
+});
+window.addEventListener('pointermove',event=>{
+ if(mapDrag?.pointerId!==event.pointerId)return;
+ const dx=event.clientX-mapDrag.x,dy=event.clientY-mapDrag.y;
+ if(!mapDrag.moved){
+  if(Math.hypot(dx,dy)<mapDrag.threshold)return;
+  // Keep the original country as the click target until a drag starts.
+  map.setPointerCapture(event.pointerId);
+  mapDrag.moved=true;
+  suppressMapClick=true;
+  mapStage.classList.add('dragging');
+ }
+ const [x,y,w,h]=mapDrag.camera;
+ const {units}=mapDrag;
+ state.camera=[x-dx*units,y-dy*units,w,h];
+ updateCamera();
+});
+function endMapDrag(event){
+ if(mapDrag?.pointerId!==event.pointerId)return;
+ mapDrag=null;
+ mapStage.classList.remove('dragging');
+}
+window.addEventListener('pointerup',endMapDrag);
+window.addEventListener('pointercancel',endMapDrag);
+map.addEventListener('lostpointercapture',event=>{if(event.target===map)endMapDrag(event);});
+map.addEventListener('pointermove',event=>{
+ if(mapDrag||event.pointerType==='touch')return;
+ const path=event.target.closest('[data-id]');
+ mapTooltip.hidden=!path;
+ if(!path)return;
+ const country=getEntry(path.dataset.id);
+ mapTooltip.textContent=label(country)+' · '+familyDescription(country)+(country.isOverview?' · '+country.subdivisions.length+' '+t('regions'):'');
+ const rect=mapStage.getBoundingClientRect(),width=Math.min(300,rect.width-16);
+ mapTooltip.style.maxWidth=width+'px';
+ mapTooltip.style.left=Math.max(8,Math.min(rect.width-width-8,event.clientX-rect.left+12))+'px';
+ mapTooltip.style.top=Math.max(8,event.clientY-rect.top-60)+'px';
+});
+map.addEventListener('pointerleave',()=>{mapTooltip.hidden=true;});
 function activateMapPath(p){const item=getEntry(p.dataset.id),parent=item.parentId||item.id;selectEntry(item.id,{scroll:false,focus:state.focus!==parent});$('#tooltip').hidden=true;}
-map.addEventListener('click',e=>{const p=e.target.closest('[data-id]');if(p&&!justDragged)activateMapPath(p);});map.addEventListener('keydown',e=>{const p=e.target.closest('[data-id]');if(p&&['Enter',' '].includes(e.key)){e.preventDefault();activateMapPath(p);}});
+map.addEventListener('click',event=>{
+ const path=event.target.closest('[data-id]');
+ if(path&&(!suppressMapClick||event.detail===0))activateMapPath(path);
+});
+map.addEventListener('keydown',e=>{const p=e.target.closest('[data-id]');if(p&&['Enter',' '].includes(e.key)){e.preventDefault();activateMapPath(p);}});
 window.addEventListener('hashchange',()=>routeFromURL());
 const dialog=$('#aboutDialog');for(const id of['aboutButton','methodButton'])$('#'+id).addEventListener('click',()=>dialog.showModal());$('#closeDialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!dialog.open){e.preventDefault();if(state.view==='compare'){setView('list');updateURL({push:true});}$('#search').focus();}});
 const mapLayout=$('#mapLayout'),mapDivider=$('#mapSplit'),mapPane=$('#mapPane');

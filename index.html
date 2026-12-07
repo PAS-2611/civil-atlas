@@ -7,7 +7,7 @@
   <meta name="description" content="Civil Atlas: civil and related legislation, legal families and regional jurisdictions worldwide. Russian and English.">
   <title>Civil Atlas — гражданское право мира</title>
   <link rel="icon" href="favicon.svg?v=atlas-book" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261207-pickers">
+  <link rel="stylesheet" href="styles.css?v=map-pan">
 </head>
 <body data-view="map">
   <div class="masthead">
@@ -44,27 +44,31 @@
       <div id="mapLayout" class="map-layout">
         <h1 class="visually-hidden"><span data-i18n="heroFirst"></span> <span data-i18n="heroSecond"></span></h1>
         <div id="mapPane" class="map-panel">
-          <div class="map-stage" id="mapStage">
-            <svg id="worldMap" viewBox="0 0 1000 460" data-i18n-aria="mapAria" role="group">
-              <defs>
-                <pattern id="grid" width="83.33" height="83.33" patternUnits="userSpaceOnUse">
-                  <path d="M83.33 0H0V83.33" fill="none" stroke="#c2d0c7" stroke-width=".6" stroke-dasharray="2 5"/>
-                </pattern>
-              </defs>
-              <rect width="1000" height="460" fill="url(#grid)" opacity=".55"/>
-              <g id="mapCountries"></g>
-              <g id="mapOutlines" aria-hidden="true"></g>
-              <path id="mapSelection" aria-hidden="true"/>
-              <g id="mapLabels" aria-hidden="true"></g>
-            </svg>
-            <div id="tooltip" class="tooltip" hidden></div>
-            <div id="mapCatalogNotice" class="map-catalog-notice" hidden></div>
-            <button id="worldView" class="world-view" data-i18n="mapBack" hidden></button>
-            <button type="button" id="clearMapSelection" class="map-clear" data-i18n="mapClearSelection" disabled></button>
-            <div class="map-controls">
-              <button id="zoomIn" data-i18n-aria="zoomIn">+</button>
-              <button id="zoomOut" data-i18n-aria="zoomOut">−</button>
-              <button id="zoomReset" data-i18n-aria="zoomReset">↺</button>
+          <div class="map-frame">
+            <div class="map-stage" id="mapStage">
+              <svg id="worldMap" viewBox="0 0 1000 460" data-i18n-aria="mapAria" role="group">
+                <defs>
+                  <pattern id="grid" width="83.33" height="83.33" patternUnits="userSpaceOnUse">
+                    <path d="M83.33 0H0V83.33" fill="none" stroke="#c2d0c7" stroke-width=".6" stroke-dasharray="2 5"/>
+                  </pattern>
+                </defs>
+                <rect width="1000" height="460" fill="url(#grid)" opacity=".55"/>
+                <g id="mapCountries"></g>
+                <g id="mapOutlines" aria-hidden="true"></g>
+                <path id="mapSelection" aria-hidden="true"/>
+                <g id="mapLabels" aria-hidden="true"></g>
+              </svg>
+              <div id="tooltip" class="tooltip" hidden></div>
+              <div id="mapCatalogNotice" class="map-catalog-notice" hidden></div>
+              <button type="button" id="clearMapSelection" class="map-clear" data-i18n="mapClearSelection" disabled></button>
+            </div>
+            <div class="map-navigation">
+              <button id="worldView" class="world-view" data-i18n="mapBack" hidden></button>
+              <div class="map-controls">
+                <button id="zoomIn" data-i18n-aria="zoomIn">+</button>
+                <button id="zoomOut" data-i18n-aria="zoomOut">−</button>
+                <button id="zoomReset" data-i18n-aria="zoomReset">↺</button>
+              </div>
             </div>
           </div>
           <div class="wall-caption wrap">
@@ -175,10 +179,9 @@
     <div id="aboutHealthLegend"></div>
     <h3 data-i18n="aboutGeographyHeading"></h3>
     <p data-i18n="aboutGeography"></p>
-    <a class="download-link" href="data.json" download="civil-atlas-data.json" data-i18n="download"></a>
   </dialog>
-  <noscript><p class="wrap">Включите JavaScript / Enable JavaScript. <a href="data.json">JSON catalog</a></p></noscript>
-  <script src="locales.js?v=20261207-compiler" defer></script>
-  <script src="app.js?v=20261207-pickers" defer></script>
+  <noscript><p class="wrap">Включите JavaScript / Enable JavaScript.</p></noscript>
+  <script src="locales.js?v=catalog-access" defer></script>
+  <script src="app.js?v=map-pan" defer></script>
 </body>
 </html>
