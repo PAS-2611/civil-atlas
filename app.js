@@ -151,30 +151,21 @@ function documentTitle(s){
 function healthLabel(s){return t(({green:'healthGreen',orange:'healthOrange',red:'healthRed'})[s.sourceHealth?.status]||'healthRed');}
 function healthDotHTML(s){const status=s.sourceHealth?.status||'red';return `<span class="source-health-dot health-${status}" role="img" aria-label="${escapeHTML(healthLabel(s))}" title="${escapeHTML(healthLabel(s))}"></span>`;}
 function healthLegendHTML(){return `<div class="source-health-key">${['green','orange','red'].map(status=>`<span><i class="source-health-dot health-${status}" aria-hidden="true"></i>${t('healthLegend'+status[0].toUpperCase()+status.slice(1))}</span>`).join('')}</div>`;}
-function displayDate(value){
- if(!/^\d{4}-\d{2}-\d{2}$/.test(value))return value;
- const date=new Date(value);
- return Number.isNaN(date.getTime())?value:new Intl.DateTimeFormat(state.language,{dateStyle:'long',timeZone:'UTC'}).format(date);
-}
-function currencyHTML(s){
- const a=s.currencyAudit||{},h=s.sourceHealth||{};
- const date=a.amendmentDate||a.editionDate,dateLabel=a.amendmentDate?t('auditAmended'):t('auditEdition');
- const maintenanceNote=state.language==='ru'?h.maintenanceNoteRu:h.maintenanceNoteEn;
- const limitation=({'fixed-copy':'healthFixedCopy','outdated-translation':'healthOutdatedTranslation','identity-unverified':'healthIdentityUnknown',mismatch:'healthIdentityMismatch'})[h.reason];
- const notes=[limitation?t(limitation):'',state.language==='ru'?(s.contentCheck?.cautionRu||s.contentCheck?.noteRu||s.localized?.note?.ru||s.noteRu):(s.contentCheck?.cautionEn||s.contentCheck?.noteEn||s.localized?.note?.en||s.noteEn),maintenanceNote].filter(Boolean);
- const restricted=s.linkAudit ? s.linkAudit.result!=='responded' : s.accessRecheck||s.accessStatus==='restricted';
- const details=`${date?`<p>${dateLabel} ${escapeHTML(displayDate(date))}</p>`:''}${[...new Set(notes)].map(n=>`<p>${escapeHTML(n)}</p>`).join('')}${restricted?`<p>${t('sourceAccessNote')}</p>`:''}${h.maintenanceEvidenceUrl?`<a href="${safeLink(h.maintenanceEvidenceUrl)}" target="_blank" rel="noopener noreferrer">${t('healthMaintenanceEvidence')} ↗</a>`:''}${s.contentCheck?.scopeEvidenceUrl?`<a href="${safeLink(s.contentCheck.scopeEvidenceUrl)}" target="_blank" rel="noopener noreferrer">${t('territorialEvidence')} ↗</a>`:''}${s.contentCheck?.evidenceUrl&&s.contentCheck.evidenceUrl!==s.url?`<a href="${safeLink(s.contentCheck.evidenceUrl)}" target="_blank" rel="noopener noreferrer">${t('contentEvidence')} ↗</a>`:''}${a.evidenceUrl&&a.evidenceUrl!==s.url&&a.evidenceUrl!==h.maintenanceEvidenceUrl?`<a href="${safeLink(a.evidenceUrl)}" target="_blank" rel="noopener noreferrer">${t('auditEvidence')} ↗</a>`:''}`;
- return `<p class="source-status-caption">${healthLabel(s)}${h.assessedAt?`<small>${t('healthAssessed')} ${escapeHTML(displayDate(h.assessedAt))}</small>`:''}</p>${details?`<details class="source-audit-note"><summary>${t('sourceAuditNotes')}</summary>${details}</details>`:''}`;
-}
+const editionLabel=source=>source.editionType==='snapshot'?t('sourceSnapshot'):source.editionType==='earlier-translation'?t('sourceEarlierTranslation'):'';
+const sourceFileType=source=>/\.pdf(?:$|[?#])/i.test(source.url)?'PDF':'';
 function alternativeHTML(s){
  const items=s.alternatives||[];if(!items.length)return '';
  const kindKeys={document:'altDocument',portal:'altPortal',translation:'altTranslation',historical:'altHistorical','same-publisher':'altSamePublisher'};
- return `<div class="source-alternatives"><span class="alternatives-heading">${t('altHeading')}</span><div class="alternatives-links">${items.map((a,i)=>`<a class="alternative-link" href="${safeLink(a.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(t('altNumber',{number:i+2})+' · '+a.provider+' · '+t(kindKeys[a.kind]||'altDocument'))}" title="${escapeHTML(a.provider)}"><span class="alternative-number" aria-hidden="true">${i+2}</span><span><b>${escapeHTML(a.provider)}</b><small>${t(kindKeys[a.kind]||'altDocument')}</small></span>${healthDotHTML(a)}<span aria-hidden="true">↗</span></a>`).join('')}</div><details class="alternatives-notes"><summary>${t('altDetails')}</summary>${items.map(a=>`<div><strong>${escapeHTML(a.provider)}</strong>${currencyHTML(a)}</div>`).join('')}</details></div>`;
+ const links=items.map(a=>{
+  const type=[editionLabel(a)||t(kindKeys[a.kind]||'altDocument'),sourceFileType(a)].filter(Boolean).join(' · ');
+  return `<li><a href="${safeLink(a.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHTML(a.provider)}</span> <small>${escapeHTML(type)}</small></a>${healthDotHTML(a)}</li>`;
+ }).join('');
+ return `<div class="source-alternatives"><p>${t('altHeading')}</p><ul>${links}</ul></div>`;
 }
 function legalStructureHTML(c){
  const s=c.legalStructure;if(!s)return '';
  const paragraphs=s.summary[state.language].split(/\n+/).map(text=>`<p>${escapeHTML(text)}</p>`).join('');
- return `<details class="legislation-structure"><summary>${t('legislationStructure')}</summary>${paragraphs}<div class="structure-references">${(s.references||[]).map(r=>`<a href="${safeLink(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(r.title)} ↗</a>`).join('')}</div>${s.checkedAt?`<small>${t('auditChecked')} ${escapeHTML(displayDate(s.checkedAt))}</small>`:''}</details>`;
+ return `<details class="legislation-structure"><summary>${t('legislationStructure')}</summary>${paragraphs}<div class="structure-references">${(s.references||[]).map(r=>`<a href="${safeLink(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(r.title)} ↗</a>`).join('')}</div></details>`;
 }
 function jurisdictionStatusHTML(c){
  if(!c.statusLabels)return '';
@@ -183,12 +174,13 @@ function jurisdictionStatusHTML(c){
 function sourceHTML(s,{fullTitle=false}={}){
  const kind=t(({code:'kindCode',law:'kindLaw',portal:'kindPortal'})[s.kind]||'kindLaw');
  const provider=s.localized?.provider?.[state.language]||s.provider;const language=s.localized?.language?.[state.language]||s.language;
+ const meta=[provider,language,editionLabel(s)].filter(Boolean).join(' · ');
  const part=fullTitle?null:s.presentation;
  const title=part&&!part.overview?(part.partOriginal?`<bdi dir="auto">${escapeHTML(part.partOriginal)}</bdi><span class="translated-title"> (${escapeHTML(part.part[state.language])})</span>`:escapeHTML(part.part[state.language])):documentTitle(s);
  const accessibleTitle=part?escapeHTML((part.group.title[state.language]||part.group.originalTitle)+' · '+part.part[state.language]):'';
- return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${safeLink(s.url)}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language])}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary><div class="source-meta">${escapeHTML(provider)} · ${escapeHTML(language)}</div>${currencyHTML(s)}${alternativeHTML(s)}</details></article>`;
+ return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${safeLink(s.url)}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language])}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary>${meta?`<p class="source-meta">${escapeHTML(meta)}</p>`:''}${alternativeHTML(s)}</details></article>`;
 }
-function inventoryHTML(c,{includeNote=true}={}){
+function inventoryHTML(c){
  const groups=new Map();
  for(const s of c.sources){
   const area=sourceArea(s);
@@ -202,7 +194,7 @@ function inventoryHTML(c,{includeNote=true}={}){
   const items=g.items.sort((a,b)=>(a.presentation?.order||0)-(b.presentation?.order||0));
   return `<details class="act-area ${g.document?'document-group':''}" ${i===0?'open':''}><summary><span>${title}${g.document?`<small>${t('codeParts',{count:g.document.partCount||items.length})}</small>`:''}</span>${g.document?'':`<span class="act-count">${items.length}</span>`}</summary><div class="act-items">${items.map(source=>sourceHTML(source)).join('')}</div></details>`;
  };
- return `<section class="act-inventory"><h3>${t('inventory')}</h3>${ordered.length?ordered.map(groupHTML).join(''):`<p class="inventory-empty">${t('noSource')}</p>`}<details class="inventory-guidance"><summary>${t('inventoryGuidance')}</summary>${includeNote&&note(c)?`<p>${escapeHTML(note(c))}</p>`:''}<p>${t('inventoryNote')}</p><p>${t('translationNote')}</p>${healthLegendHTML()}</details></section>`;
+ return `<section class="act-inventory"><h3>${t('inventory')}</h3>${ordered.length?ordered.map(groupHTML).join(''):`<p class="inventory-empty">${t('noSource')}</p>`}</section>`;
 }
 function familyHTML(c){
  const family=c.family||{};const sources=(family.sourceIds||[]).map(id=>state.familyData?.sources.find(s=>s.id===id)).filter(Boolean);
@@ -219,7 +211,7 @@ function renderDetail(){
  const parent=getCountry(c);const choices=[...(parent?.subdivisions||[]),...state.countries.filter(x=>x.sovereignId===parent?.id)];
  const secondaryName=state.language==='ru'?c.english:c.shortLabels?.en||c.english;
  const countryContext=(choices.length||c.relatedIds?.length)?note(c):'';
- $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))} / ${c.id}</span><span class="flag" aria-hidden="true">${flag(c.iso2)}</span></div><h2>${escapeHTML(label(c))}</h2>${secondaryName&&secondaryName!==label(c)?`<p class="native-name">${escapeHTML(secondaryName)}</p>`:''}${familyHTML(c)}${jurisdictionStatusHTML(c)}${countryContext?`<p class="jurisdiction-intro">${escapeHTML(countryContext)}</p>`:''}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}${legalStructureHTML(c)}</div><div class="detail-documents">${inventoryHTML(c,{includeNote:!countryContext})}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
+ $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))} / ${c.id}</span><span class="flag" aria-hidden="true">${flag(c.iso2)}</span></div><h2>${escapeHTML(label(c))}</h2>${secondaryName&&secondaryName!==label(c)?`<p class="native-name">${escapeHTML(secondaryName)}</p>`:''}${familyHTML(c)}${jurisdictionStatusHTML(c)}${countryContext?`<p class="jurisdiction-intro">${escapeHTML(countryContext)}</p>`:''}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}${legalStructureHTML(c)}</div><div class="detail-documents">${inventoryHTML(c)}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
  $('#detail').scrollTop=0;
 }
 const comparisonPickers=$$('.comparison-picker');
@@ -464,7 +456,7 @@ function updateCamera(){updateHatchTransform();$('#worldMap').setAttribute('view
 function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),scale=state.zoom/next;const[x,y,w,h]=state.camera;state.camera=[x+w*(1-scale)/2,y+h*(1-scale)/2,w*scale,h*scale];state.zoom=next;updateCamera();}
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
- const getJSON=f=>fetch(f+'?v=20261206-wall').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
+ const getJSON=f=>fetch(f+'?v=20261207-ru-commerce').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
  [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);
  state.countries=state.entries.filter(entry=>!entry.parentId);
  state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
