@@ -1,0 +1,1110 @@
+{
+  "sources": [
+    {
+      "id": "chirkin",
+      "title": "В. Е. Чиркин. Глобальные правовые системы, правовые семьи и их классификация (2017, с. 18–30)",
+      "url": "https://law-journal.hse.ru/article/view/20163",
+      "copyright": "© 2017 Право. Журнал Высшей школы экономики",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "bogdanovskaya",
+      "title": "И. Ю. Богдановская. Эволюция судебного прецедента в «общем праве» (2010, с. 75–87)",
+      "url": "https://law-journal.hse.ru/ru/article/view/20608",
+      "copyright": "© 2010 Право. Журнал Высшей школы экономики",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "erpyleva",
+      "title": "Н. Ю. Ерпылёва, И. В. Гетьман-Павлова, А. С. Касаткина. Кодификация международного частного права в смешанных юрисдикциях (2022, с. 241–277)",
+      "url": "https://law-journal.hse.ru/article/view/20077",
+      "copyright": "© 2022 Право. Журнал Высшей школы экономики",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "factbook",
+      "title": "The World Factbook · Legal system (2025)",
+      "url": "https://github.com/factbook/factbook.json",
+      "license": "CC0 1.0 / public domain",
+      "licenseUrl": "https://mozilladatacollective.com/datasets/cmll4w0ln00nemn07axe7mj09"
+    },
+    {
+      "id": "ca-justice",
+      "title": "Department of Justice Canada — The Fundamentals of Bijuralism",
+      "url": "https://www.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html"
+    },
+    {
+      "id": "uk-core",
+      "title": "UK Common Core Document (2022) — Legal system and jurisdiction",
+      "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1076697/uk-common-core-document-2022.pdf"
+    },
+    {
+      "id": "lsu",
+      "title": "LSU Law — Common + Civil Law",
+      "url": "https://law.lsu.edu/aboutlsulaw/farmore/commoncivillaw/"
+    },
+    {
+      "id": "hk-law",
+      "title": "Hong Kong Basic Law, Article 8",
+      "url": "https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html"
+    },
+    {
+      "id": "va-law",
+      "title": "Stato della Città del Vaticano — Legge sulle fonti del diritto, art. 1",
+      "url": "https://www.vatican.va/roman_curia/labour_office/docs/documents/ulsa_b16_1_it.html"
+    },
+    {
+      "id": "ss-constitution",
+      "title": "South Sudan — Transitional Constitution, Article 5",
+      "url": "https://mofaic.gov.ss/wp-content/uploads/2023/03/Transitional-Constitution-of-the-Republic-of-South-Sudan-2011.pdf"
+    },
+    {
+      "id": "ss-undp",
+      "title": "UNDP — Study on the Harmonisation of Customary Laws and the National Legal System in South Sudan",
+      "url": "https://www.undp.org/south-sudan/publications/study-harmonisation-customary-laws-and-national-legal-system-south-sudan"
+    },
+    {
+      "id": "ss-common",
+      "title": "UNDP — Legal Provisions Relating to Gender Equality & Sexual and Gender Based Violence in South Sudan, p. 15",
+      "url": "https://files.acquia.undp.org/public/migration/ss/Legal-Provisions-Relating-to-SGBV.pdf"
+    },
+    {
+      "id": "gl-government",
+      "title": "Danish Prime Minister’s Office — Greenland and Self-Government",
+      "url": "https://english.stm.dk/the-prime-ministers-office/the-unity-of-the-realm/greenland/"
+    },
+    {
+      "id": "gl-court",
+      "title": "Domstolene i Grønland — Arv og bodeling fra 15. november 2026",
+      "url": "https://domstoldk.euwest01.umbraco.io/groenland/nyheder/2026/10/tre-nye-lovgivninger-traeder-i-kraft-den-15-november-2026-i-groenland/"
+    },
+    {
+      "id": "ga-code",
+      "title": "India Code — Goa: The Portuguese Civil Code, 1867",
+      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2514/browse?type=dateissued"
+    },
+    {
+      "id": "uk-ucc",
+      "title": "Government of Uttarakhand — Uniform Civil Code",
+      "url": "https://ucc.uk.gov.in/"
+    },
+    {
+      "id": "tg-gazette",
+      "title": "Journal officiel de la République togolaise — Code civil",
+      "url": "https://www.jo.gouv.tg/node/4470"
+    },
+    {
+      "id": "ie-lrc",
+      "title": "Law Reform Commission of Ireland — Classified List of Legislation, § 1.07",
+      "url": "https://www.lawreform.ie/_fileupload/consultation%20papers/cp62.htm"
+    },
+    {
+      "id": "np-court",
+      "title": "Supreme Court of Nepal — Some Landmark Decisions, vol. 2",
+      "url": "https://supremecourt.gov.np/web/assets/downloads/judgements/Some%20Landmark%20Decision%20-%20Vol.2.pdf"
+    },
+    {
+      "id": "abk-code",
+      "title": "Гражданский кодекс: публикация администрации де-факто в Абхазии",
+      "url": "https://www.president.apsny.land/en/documents/kodeksy-respubliki-abkhaziya/item/260-grazhdanskij-kodeks-respubliki-abkhaziya"
+    },
+    {
+      "id": "sos-code",
+      "title": "Закон о введении частей I и II ГК: публикация парламента де-факто в Южной Осетии",
+      "url": "https://parliamentrso.org/node/5466"
+    },
+    {
+      "id": "pmr-code",
+      "title": "Гражданский кодекс: публикация парламента де-факто в Приднестровье",
+      "url": "https://www.vspmr.org/legislation/laws/zakonodateljnie-akti-pridnestrovskoy-moldavskoy-respubliki-v-sfere-grajdanskogo-jilischnogo-semeynogo-prava/grajdanskiy-kodeks-pridnestrovskoy-moldavskoy-respubliki.html"
+    },
+    {
+      "id": "bd-personal",
+      "title": "Bangladesh Laws — Muslim Personal Law (Shariat) Application Act, ss. 1–2",
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-173.html"
+    },
+    {
+      "id": "sg-amla",
+      "title": "Singapore Statutes Online — Administration of Muslim Law Act, s. 35",
+      "url": "https://sso.agc.gov.sg/Act/AMLA1966?ProvIds=pr35-."
+    },
+    {
+      "id": "id-peradilan",
+      "title": "DPR RI — Undang-Undang No. 3 Tahun 2006, Pasal 49",
+      "url": "https://berkas.dpr.go.id/jdih/document/uu/UU_2006_3.pdf?t=20250620044354"
+    },
+    {
+      "id": "lc-review",
+      "title": "United Nations — Saint Lucia Review, § 1 (CAC/COSP/IRG/I/4/1/Add.72)",
+      "url": "https://documents.un.org/api/symbol/access?l=en&s=CAC%2FCOSP%2FIRG%2FI%2F4%2F1%2FAdd.72&t=pdf"
+    },
+    {
+      "id": "fb-ao",
+      "title": "The World Factbook · Angola · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ao.json"
+    },
+    {
+      "id": "fb-ar",
+      "title": "The World Factbook · Argentina · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ar.json"
+    },
+    {
+      "id": "fb-am",
+      "title": "The World Factbook · Armenia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/am.json"
+    },
+    {
+      "id": "fb-at",
+      "title": "The World Factbook · Austria · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/europe/au.json"
+    },
+    {
+      "id": "fb-az",
+      "title": "The World Factbook · Azerbaijan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/aj.json"
+    },
+    {
+      "id": "fb-by",
+      "title": "The World Factbook · Belarus · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bo.json"
+    },
+    {
+      "id": "fb-be",
+      "title": "The World Factbook · Belgium · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/be.json"
+    },
+    {
+      "id": "fb-br",
+      "title": "The World Factbook · Brazil · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/br.json"
+    },
+    {
+      "id": "fb-bg",
+      "title": "The World Factbook · Bulgaria · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bu.json"
+    },
+    {
+      "id": "fb-cv",
+      "title": "The World Factbook · Cape Verde · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cv.json"
+    },
+    {
+      "id": "fb-cf",
+      "title": "The World Factbook · Central African Republic · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ct.json"
+    },
+    {
+      "id": "fb-cl",
+      "title": "The World Factbook · Chile · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ci.json"
+    },
+    {
+      "id": "fb-cn",
+      "title": "The World Factbook · China · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ch.json"
+    },
+    {
+      "id": "fb-co",
+      "title": "The World Factbook · Colombia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/co.json"
+    },
+    {
+      "id": "fb-cr",
+      "title": "The World Factbook · Costa Rica · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/cs.json"
+    },
+    {
+      "id": "fb-ci",
+      "title": "The World Factbook · Côte d’Ivoire · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/iv.json"
+    },
+    {
+      "id": "fb-hr",
+      "title": "The World Factbook · Croatia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/hr.json"
+    },
+    {
+      "id": "fb-cu",
+      "title": "The World Factbook · Cuba · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/cu.json"
+    },
+    {
+      "id": "fb-cz",
+      "title": "The World Factbook · Czechia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ez.json"
+    },
+    {
+      "id": "fb-dk",
+      "title": "The World Factbook · Denmark · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/da.json"
+    },
+    {
+      "id": "fb-do",
+      "title": "The World Factbook · Dominican Republic · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/dr.json"
+    },
+    {
+      "id": "fb-ec",
+      "title": "The World Factbook · Ecuador · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ec.json"
+    },
+    {
+      "id": "fb-ee",
+      "title": "The World Factbook · Estonia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/en.json"
+    },
+    {
+      "id": "fb-et",
+      "title": "The World Factbook · Ethiopia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/et.json"
+    },
+    {
+      "id": "fb-fi",
+      "title": "The World Factbook · Finland · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/fi.json"
+    },
+    {
+      "id": "fb-fr",
+      "title": "The World Factbook · France · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/fr.json"
+    },
+    {
+      "id": "fb-ge",
+      "title": "The World Factbook · Georgia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/gg.json"
+    },
+    {
+      "id": "fb-de",
+      "title": "The World Factbook · Germany · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/gm.json"
+    },
+    {
+      "id": "fb-gr",
+      "title": "The World Factbook · Greece · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/gr.json"
+    },
+    {
+      "id": "fb-gt",
+      "title": "The World Factbook · Guatemala · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/gt.json"
+    },
+    {
+      "id": "fb-gn",
+      "title": "The World Factbook · Guinea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gv.json"
+    },
+    {
+      "id": "fb-ht",
+      "title": "The World Factbook · Haiti · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/ha.json"
+    },
+    {
+      "id": "fb-hn",
+      "title": "The World Factbook · Honduras · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/ho.json"
+    },
+    {
+      "id": "fb-hu",
+      "title": "The World Factbook · Hungary · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/hu.json"
+    },
+    {
+      "id": "fb-is",
+      "title": "The World Factbook · Iceland · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ic.json"
+    },
+    {
+      "id": "fb-it",
+      "title": "The World Factbook · Italy · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/it.json"
+    },
+    {
+      "id": "fb-jp",
+      "title": "The World Factbook · Japan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ja.json"
+    },
+    {
+      "id": "fb-kz",
+      "title": "The World Factbook · Kazakhstan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/kz.json"
+    },
+    {
+      "id": "fb-kp",
+      "title": "The World Factbook · North Korea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/kn.json"
+    },
+    {
+      "id": "fb-kg",
+      "title": "The World Factbook · Kyrgyzstan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/kg.json"
+    },
+    {
+      "id": "fb-la",
+      "title": "The World Factbook · Laos · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/la.json"
+    },
+    {
+      "id": "fb-lv",
+      "title": "The World Factbook · Latvia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lg.json"
+    },
+    {
+      "id": "fb-li",
+      "title": "The World Factbook · Liechtenstein · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ls.json"
+    },
+    {
+      "id": "fb-lt",
+      "title": "The World Factbook · Lithuania · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lh.json"
+    },
+    {
+      "id": "fb-lu",
+      "title": "The World Factbook · Luxembourg · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lu.json"
+    },
+    {
+      "id": "fb-mx",
+      "title": "The World Factbook · Mexico · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/north-america/mx.json"
+    },
+    {
+      "id": "fb-md",
+      "title": "The World Factbook · Moldova · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/md.json"
+    },
+    {
+      "id": "fb-mc",
+      "title": "The World Factbook · Monaco · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mn.json"
+    },
+    {
+      "id": "fb-mn",
+      "title": "The World Factbook · Mongolia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/mg.json"
+    },
+    {
+      "id": "fb-me",
+      "title": "The World Factbook · Montenegro · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mj.json"
+    },
+    {
+      "id": "fb-nl",
+      "title": "The World Factbook · Netherlands · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/nl.json"
+    },
+    {
+      "id": "fb-ni",
+      "title": "The World Factbook · Nicaragua · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/nu.json"
+    },
+    {
+      "id": "fb-mk",
+      "title": "The World Factbook · North Macedonia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mk.json"
+    },
+    {
+      "id": "fb-no",
+      "title": "The World Factbook · Norway · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/no.json"
+    },
+    {
+      "id": "fb-pa",
+      "title": "The World Factbook · Panama · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/pm.json"
+    },
+    {
+      "id": "fb-py",
+      "title": "The World Factbook · Paraguay · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/pa.json"
+    },
+    {
+      "id": "fb-pe",
+      "title": "The World Factbook · Peru · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/pe.json"
+    },
+    {
+      "id": "fb-pl",
+      "title": "The World Factbook · Poland · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/pl.json"
+    },
+    {
+      "id": "fb-pt",
+      "title": "The World Factbook · Portugal · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/po.json"
+    },
+    {
+      "id": "fb-ro",
+      "title": "The World Factbook · Romania · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ro.json"
+    },
+    {
+      "id": "fb-ru",
+      "title": "The World Factbook · Russia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/rs.json"
+    },
+    {
+      "id": "fb-sm",
+      "title": "The World Factbook · San Marino · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sm.json"
+    },
+    {
+      "id": "fb-sn",
+      "title": "The World Factbook · Senegal · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sg.json"
+    },
+    {
+      "id": "fb-rs",
+      "title": "The World Factbook · Serbia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/ri.json"
+    },
+    {
+      "id": "fb-sk",
+      "title": "The World Factbook · Slovakia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/lo.json"
+    },
+    {
+      "id": "fb-si",
+      "title": "The World Factbook · Slovenia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/si.json"
+    },
+    {
+      "id": "fb-es",
+      "title": "The World Factbook · Spain · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sp.json"
+    },
+    {
+      "id": "fb-sr",
+      "title": "The World Factbook · Suriname · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ns.json"
+    },
+    {
+      "id": "fb-se",
+      "title": "The World Factbook · Sweden · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sw.json"
+    },
+    {
+      "id": "fb-ch",
+      "title": "The World Factbook · Switzerland · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/sz.json"
+    },
+    {
+      "id": "fb-tj",
+      "title": "The World Factbook · Tajikistan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/ti.json"
+    },
+    {
+      "id": "fb-th",
+      "title": "The World Factbook · Thailand · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/th.json"
+    },
+    {
+      "id": "fb-tl",
+      "title": "The World Factbook · Timor-Leste · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/tt.json"
+    },
+    {
+      "id": "fb-tr",
+      "title": "The World Factbook · Türkiye · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/tu.json"
+    },
+    {
+      "id": "fb-tm",
+      "title": "The World Factbook · Turkmenistan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/tx.json"
+    },
+    {
+      "id": "fb-ua",
+      "title": "The World Factbook · Ukraine · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/up.json"
+    },
+    {
+      "id": "fb-uy",
+      "title": "The World Factbook · Uruguay · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/uy.json"
+    },
+    {
+      "id": "fb-uz",
+      "title": "The World Factbook · Uzbekistan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-asia/uz.json"
+    },
+    {
+      "id": "fb-ve",
+      "title": "The World Factbook · Venezuela · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/ve.json"
+    },
+    {
+      "id": "fb-vn",
+      "title": "The World Factbook · Vietnam · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/vm.json"
+    },
+    {
+      "id": "fb-tw",
+      "title": "The World Factbook · Taiwan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/tw.json"
+    },
+    {
+      "id": "fb-mo",
+      "title": "The World Factbook · Macao SAR China · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/mc.json"
+    },
+    {
+      "id": "fb-xk",
+      "title": "The World Factbook · Kosovo · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/kv.json"
+    },
+    {
+      "id": "fb-ba",
+      "title": "The World Factbook · Bosnia & Herzegovina · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/bk.json"
+    },
+    {
+      "id": "fb-sv",
+      "title": "The World Factbook · El Salvador · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/es.json"
+    },
+    {
+      "id": "fb-ag",
+      "title": "The World Factbook · Antigua & Barbuda · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/ac.json"
+    },
+    {
+      "id": "fb-au",
+      "title": "The World Factbook · Australia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/as.json"
+    },
+    {
+      "id": "fb-bs",
+      "title": "The World Factbook · Bahamas · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/bf.json"
+    },
+    {
+      "id": "fb-bd",
+      "title": "The World Factbook · Bangladesh · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/bg.json"
+    },
+    {
+      "id": "fb-bb",
+      "title": "The World Factbook · Barbados · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/bb.json"
+    },
+    {
+      "id": "fb-bz",
+      "title": "The World Factbook · Belize · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/bh.json"
+    },
+    {
+      "id": "fb-dm",
+      "title": "The World Factbook · Dominica · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/do.json"
+    },
+    {
+      "id": "fb-fj",
+      "title": "The World Factbook · Fiji · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/fj.json"
+    },
+    {
+      "id": "fb-gd",
+      "title": "The World Factbook · Grenada · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/gj.json"
+    },
+    {
+      "id": "fb-jm",
+      "title": "The World Factbook · Jamaica · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/jm.json"
+    },
+    {
+      "id": "fb-nz",
+      "title": "The World Factbook · New Zealand · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nz.json"
+    },
+    {
+      "id": "fb-sg",
+      "title": "The World Factbook · Singapore · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/sn.json"
+    },
+    {
+      "id": "fb-kn",
+      "title": "The World Factbook · St. Kitts & Nevis · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/sc.json"
+    },
+    {
+      "id": "fb-lc",
+      "title": "The World Factbook · St. Lucia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/st.json"
+    },
+    {
+      "id": "fb-vc",
+      "title": "The World Factbook · St. Vincent & Grenadines · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/vc.json"
+    },
+    {
+      "id": "fb-tz",
+      "title": "The World Factbook · Tanzania · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/tz.json"
+    },
+    {
+      "id": "fb-to",
+      "title": "The World Factbook · Tonga · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/tn.json"
+    },
+    {
+      "id": "fb-tt",
+      "title": "The World Factbook · Trinidad & Tobago · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/central-america-n-caribbean/td.json"
+    },
+    {
+      "id": "fb-ck",
+      "title": "The World Factbook · Cook Islands · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/cw.json"
+    },
+    {
+      "id": "fb-nu",
+      "title": "The World Factbook · Niue · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/ne.json"
+    },
+    {
+      "id": "fb-af",
+      "title": "The World Factbook · Afghanistan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/af.json"
+    },
+    {
+      "id": "fb-ir",
+      "title": "The World Factbook · Iran · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ir.json"
+    },
+    {
+      "id": "fb-sa",
+      "title": "The World Factbook · Saudi Arabia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sa.json"
+    },
+    {
+      "id": "fb-al",
+      "title": "The World Factbook · Albania · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/al.json"
+    },
+    {
+      "id": "fb-ad",
+      "title": "The World Factbook · Andorra · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/an.json"
+    },
+    {
+      "id": "fb-bj",
+      "title": "The World Factbook · Benin · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/bn.json"
+    },
+    {
+      "id": "fb-bf",
+      "title": "The World Factbook · Burkina Faso · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/uv.json"
+    },
+    {
+      "id": "fb-bi",
+      "title": "The World Factbook · Burundi · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/by.json"
+    },
+    {
+      "id": "fb-td",
+      "title": "The World Factbook · Chad · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cd.json"
+    },
+    {
+      "id": "fb-cg",
+      "title": "The World Factbook · Congo - Brazzaville · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cf.json"
+    },
+    {
+      "id": "fb-cd",
+      "title": "The World Factbook · Congo - Kinshasa · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cg.json"
+    },
+    {
+      "id": "fb-gq",
+      "title": "The World Factbook · Equatorial Guinea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ek.json"
+    },
+    {
+      "id": "fb-id",
+      "title": "The World Factbook · Indonesia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/id.json"
+    },
+    {
+      "id": "fb-mg",
+      "title": "The World Factbook · Madagascar · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ma.json"
+    },
+    {
+      "id": "fb-ml",
+      "title": "The World Factbook · Mali · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ml.json"
+    },
+    {
+      "id": "fb-mz",
+      "title": "The World Factbook · Mozambique · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mz.json"
+    },
+    {
+      "id": "fb-na",
+      "title": "The World Factbook · Namibia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/wa.json"
+    },
+    {
+      "id": "fb-rw",
+      "title": "The World Factbook · Rwanda · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/rw.json"
+    },
+    {
+      "id": "fb-st",
+      "title": "The World Factbook · São Tomé & Príncipe · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/tp.json"
+    },
+    {
+      "id": "fb-ga",
+      "title": "The World Factbook · Gabon · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gb.json"
+    },
+    {
+      "id": "fb-tg",
+      "title": "The World Factbook · Togo · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/to.json"
+    },
+    {
+      "id": "fb-gw",
+      "title": "The World Factbook · Guinea-Bissau · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/pu.json"
+    },
+    {
+      "id": "fb-gh",
+      "title": "The World Factbook · Ghana · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/gh.json"
+    },
+    {
+      "id": "fb-ki",
+      "title": "The World Factbook · Kiribati · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/kr.json"
+    },
+    {
+      "id": "fb-lr",
+      "title": "The World Factbook · Liberia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/li.json"
+    },
+    {
+      "id": "fb-mw",
+      "title": "The World Factbook · Malawi · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mi.json"
+    },
+    {
+      "id": "fb-mh",
+      "title": "The World Factbook · Marshall Islands · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/rm.json"
+    },
+    {
+      "id": "fb-mm",
+      "title": "The World Factbook · Myanmar (Burma) · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/bm.json"
+    },
+    {
+      "id": "fb-nr",
+      "title": "The World Factbook · Nauru · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nr.json"
+    },
+    {
+      "id": "fb-pg",
+      "title": "The World Factbook · Papua New Guinea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/pp.json"
+    },
+    {
+      "id": "fb-ws",
+      "title": "The World Factbook · Samoa · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/ws.json"
+    },
+    {
+      "id": "fb-sl",
+      "title": "The World Factbook · Sierra Leone · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sl.json"
+    },
+    {
+      "id": "fb-sb",
+      "title": "The World Factbook · Solomon Islands · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/bp.json"
+    },
+    {
+      "id": "fb-tv",
+      "title": "The World Factbook · Tuvalu · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/tv.json"
+    },
+    {
+      "id": "fb-ug",
+      "title": "The World Factbook · Uganda · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ug.json"
+    },
+    {
+      "id": "fb-zm",
+      "title": "The World Factbook · Zambia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/za.json"
+    },
+    {
+      "id": "fb-fm",
+      "title": "The World Factbook · Micronesia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/fm.json"
+    },
+    {
+      "id": "fb-cy",
+      "title": "The World Factbook · Cyprus · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/cy.json"
+    },
+    {
+      "id": "fb-gy",
+      "title": "The World Factbook · Guyana · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/gy.json"
+    },
+    {
+      "id": "fb-ls",
+      "title": "The World Factbook · Lesotho · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/lt.json"
+    },
+    {
+      "id": "fb-mt",
+      "title": "The World Factbook · Malta · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/europe/mt.json"
+    },
+    {
+      "id": "fb-mu",
+      "title": "The World Factbook · Mauritius · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mp.json"
+    },
+    {
+      "id": "fb-kr",
+      "title": "The World Factbook · South Korea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/ks.json"
+    },
+    {
+      "id": "fb-cm",
+      "title": "The World Factbook · Cameroon · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cm.json"
+    },
+    {
+      "id": "fb-sz",
+      "title": "The World Factbook · Eswatini · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/wz.json"
+    },
+    {
+      "id": "fb-sc",
+      "title": "The World Factbook · Seychelles · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/se.json"
+    },
+    {
+      "id": "fb-zw",
+      "title": "The World Factbook · Zimbabwe · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/zi.json"
+    },
+    {
+      "id": "fb-vu",
+      "title": "The World Factbook · Vanuatu · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/nh.json"
+    },
+    {
+      "id": "fb-bw",
+      "title": "The World Factbook · Botswana · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/bc.json"
+    },
+    {
+      "id": "fb-kh",
+      "title": "The World Factbook · Cambodia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/cb.json"
+    },
+    {
+      "id": "fb-pw",
+      "title": "The World Factbook · Palau · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/australia-oceania/ps.json"
+    },
+    {
+      "id": "fb-za",
+      "title": "The World Factbook · South Africa · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/sf.json"
+    },
+    {
+      "id": "fb-dj",
+      "title": "The World Factbook · Djibouti · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/dj.json"
+    },
+    {
+      "id": "fb-er",
+      "title": "The World Factbook · Eritrea · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/er.json"
+    },
+    {
+      "id": "fb-so",
+      "title": "The World Factbook · Somalia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/so.json"
+    },
+    {
+      "id": "fb-km",
+      "title": "The World Factbook · Comoros · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/cn.json"
+    },
+    {
+      "id": "fb-dz",
+      "title": "The World Factbook · Algeria · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ag.json"
+    },
+    {
+      "id": "fb-eg",
+      "title": "The World Factbook · Egypt · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/eg.json"
+    },
+    {
+      "id": "fb-iq",
+      "title": "The World Factbook · Iraq · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/iz.json"
+    },
+    {
+      "id": "fb-qa",
+      "title": "The World Factbook · Qatar · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/qa.json"
+    },
+    {
+      "id": "fb-ma",
+      "title": "The World Factbook · Morocco · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mo.json"
+    },
+    {
+      "id": "fb-sy",
+      "title": "The World Factbook · Syria · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/sy.json"
+    },
+    {
+      "id": "fb-tn",
+      "title": "The World Factbook · Tunisia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ts.json"
+    },
+    {
+      "id": "fb-mr",
+      "title": "The World Factbook · Mauritania · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/mr.json"
+    },
+    {
+      "id": "fb-ae",
+      "title": "The World Factbook · United Arab Emirates · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ae.json"
+    },
+    {
+      "id": "fb-mv",
+      "title": "The World Factbook · Maldives · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/mv.json"
+    },
+    {
+      "id": "fb-sd",
+      "title": "The World Factbook · Sudan · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/su.json"
+    },
+    {
+      "id": "fb-bn",
+      "title": "The World Factbook · Brunei · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/bx.json"
+    },
+    {
+      "id": "fb-om",
+      "title": "The World Factbook · Oman · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/mu.json"
+    },
+    {
+      "id": "fb-pk",
+      "title": "The World Factbook · Pakistan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/pk.json"
+    },
+    {
+      "id": "fb-gm",
+      "title": "The World Factbook · Gambia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ga.json"
+    },
+    {
+      "id": "fb-ke",
+      "title": "The World Factbook · Kenya · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ke.json"
+    },
+    {
+      "id": "fb-my",
+      "title": "The World Factbook · Malaysia · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/my.json"
+    },
+    {
+      "id": "fb-ng",
+      "title": "The World Factbook · Nigeria · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/africa/ni.json"
+    },
+    {
+      "id": "fb-bh",
+      "title": "The World Factbook · Bahrain · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ba.json"
+    },
+    {
+      "id": "fb-kw",
+      "title": "The World Factbook · Kuwait · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ku.json"
+    },
+    {
+      "id": "fb-ph",
+      "title": "The World Factbook · Philippines · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/east-n-southeast-asia/rp.json"
+    },
+    {
+      "id": "fb-lk",
+      "title": "The World Factbook · Sri Lanka · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/ce.json"
+    },
+    {
+      "id": "fb-jo",
+      "title": "The World Factbook · Jordan · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/jo.json"
+    },
+    {
+      "id": "fb-ye",
+      "title": "The World Factbook · Yemen · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/ym.json"
+    },
+    {
+      "id": "fb-bo",
+      "title": "The World Factbook · Bolivia · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-america/bl.json"
+    },
+    {
+      "id": "fb-lb",
+      "title": "The World Factbook · Lebanon · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/le.json"
+    },
+    {
+      "id": "fb-il",
+      "title": "The World Factbook · Israel · Legal system",
+      "url": "https://github.com/factbook/factbook.json/blob/144d6977b2b01ac1cbd220de754c0a005616760b/middle-east/is.json"
+    },
+    {
+      "id": "fb-bt",
+      "title": "The World Factbook · Bhutan · Legal system",
+      "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/south-asia/bt.json"
+    },
+    {
+      "id": "us-common",
+      "title": "United States Courts — Glossary: Common law",
+      "url": "https://www.uscourts.gov/glossary"
+    }
+  ],
+  "methodology": {
+    "ru": "Карта адаптирует различие между правовой системой и правовой семьёй у В. Е. Чиркина и результаты исследований смешанных юрисдикций. Состав традиций уточняется по страновым профилям The World Factbook и официальным материалам. Цвет показывает традицию, а штриховка — их сочетание. Порядок цветов служит оформлению карты.",
+    "en": "The map adapts V. E. Chirkin’s distinction between legal systems and legal families and scholarship on mixed jurisdictions. Country profiles in The World Factbook and official sources inform individual records. Fill indicates a legal tradition and hatching shows combinations. Color order is a display convention.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "references": [
+      "chirkin",
+      "bogdanovskaya",
+      "erpyleva",
+      "factbook"
+    ],
+    "factbookRevision": "144d6977b2b01ac1cbd220de754c0a005616760b",
+    "adaptationScope": "Editorial summaries, translation, selection and visualization of the legal-family classification."
+  },
+  "checkedAt": "2026-11-21"
+}

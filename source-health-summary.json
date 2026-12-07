@@ -1,0 +1,18 @@
+{
+  "assessedAt": "2026-12-03",
+  "publishersReviewed": 79,
+  "domainsReviewed": 78,
+  "counts": {
+    "main": {
+      "green": 142,
+      "orange": 326,
+      "red": 0
+    },
+    "alternatives": {
+      "green": 28,
+      "orange": 247,
+      "red": 0
+    }
+  },
+  "method": "Publisher maintenance and link identity; not the age of the law."
+}

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#223b38">
+  <meta name="description" content="Civil Atlas: civil and related legislation, legal families and regional jurisdictions worldwide. Russian and English.">
+  <title>Civil Atlas — гражданское право мира</title>
+  <link rel="icon" href="favicon.svg?v=atlas-book" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261207-pickers">
+</head>
+<body data-view="map">
+  <div class="masthead">
+    <header class="header wrap">
+      <a class="brand" href="./" aria-label="Civil Atlas">
+        <img class="brand-icon" src="favicon.svg?v=atlas-book" width="36" height="36" alt="">
+        <span>Civil Atlas</span>
+      </a>
+      <nav data-i18n-aria="siteNavigation">
+        <a href="#atlas" data-view="map" data-i18n="map" aria-current="page"></a>
+        <a href="#catalog" data-view="list" data-i18n="indexTab"></a>
+        <a href="#compare" data-view="compare" data-i18n="comparisonTab"></a>
+      </nav>
+      <div class="masthead-search">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <input id="search" type="search" aria-controls="countryGrid" data-i18n-placeholder="mastheadSearch" data-i18n-aria="searchLabel" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+      </div>
+      <div class="header-actions">
+        <button id="aboutButton" data-i18n="about"></button>
+        <label class="language-picker">
+          <select id="languageSelect" aria-label="Язык / Language">
+            <option value="ru">Русский</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+      </div>
+    </header>
+  </div>
+  <main>
+    <section id="atlas" class="workspace wrap" data-i18n-aria="searchLabel">
+      <div id="mapLayout" class="map-layout">
+        <h1 class="visually-hidden"><span data-i18n="heroFirst"></span> <span data-i18n="heroSecond"></span></h1>
+        <div id="mapPane" class="map-panel">
+          <div class="map-stage" id="mapStage">
+            <svg id="worldMap" viewBox="0 0 1000 460" data-i18n-aria="mapAria" role="group">
+              <defs>
+                <pattern id="grid" width="83.33" height="83.33" patternUnits="userSpaceOnUse">
+                  <path d="M83.33 0H0V83.33" fill="none" stroke="#c2d0c7" stroke-width=".6" stroke-dasharray="2 5"/>
+                </pattern>
+              </defs>
+              <rect width="1000" height="460" fill="url(#grid)" opacity=".55"/>
+              <g id="mapCountries"></g>
+              <g id="mapOutlines" aria-hidden="true"></g>
+              <path id="mapSelection" aria-hidden="true"/>
+              <g id="mapLabels" aria-hidden="true"></g>
+            </svg>
+            <div id="tooltip" class="tooltip" hidden></div>
+            <div id="mapCatalogNotice" class="map-catalog-notice" hidden></div>
+            <button id="worldView" class="world-view" data-i18n="mapBack" hidden></button>
+            <button type="button" id="clearMapSelection" class="map-clear" data-i18n="mapClearSelection" disabled></button>
+            <div class="map-controls">
+              <button id="zoomIn" data-i18n-aria="zoomIn">+</button>
+              <button id="zoomOut" data-i18n-aria="zoomOut">−</button>
+              <button id="zoomReset" data-i18n-aria="zoomReset">↺</button>
+            </div>
+          </div>
+          <div class="wall-caption wrap">
+            <span id="mapTitle"></span>
+            <small id="mapHint" hidden></small>
+            <small class="map-credit" data-i18n="mapAttribution"></small>
+          </div>
+        </div>
+        <div id="mapSplit" class="map-split" role="separator" aria-orientation="vertical"
+          tabindex="0" aria-controls="mapPane" data-i18n-aria="mapWidth"></div>
+        <div id="mapReading" class="map-reading">
+          <aside class="detail" id="detail" aria-live="polite" tabindex="-1"></aside>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div id="regions" role="group" data-i18n-aria="partLabel"></div>
+      </div>
+      <section id="mapExplainer" class="map-explainer wrap">
+        <div class="wall-legend-title">
+          <div class="legend-heading"><h2 data-i18n="familyHeading"></h2></div>
+          <div class="wall-coverage">
+            <details class="coverage-stat" id="coverageDetails">
+              <summary>
+                <strong id="coverageCount">—</strong>
+                <span data-i18n="countriesCount"></span>
+              </summary>
+              <div class="coverage-breakdown" id="coverageBreakdown"></div>
+            </details>
+            <span><strong id="sourceCount">—</strong> <span data-i18n="entryCount"></span></span>
+          </div>
+        </div>
+        <div id="familyLegend" class="family-legend"></div>
+        <div class="map-note-controls">
+          <button class="map-note-toggle" data-map-note="classificationPanel" aria-expanded="false" aria-controls="classificationPanel" data-i18n="familyMethod"></button>
+          <button class="map-note-toggle" data-map-note="mapReadingPanel" aria-expanded="false" aria-controls="mapReadingPanel" data-i18n="mapReading"></button>
+        </div>
+        <div id="classificationPanel" class="map-note-panel" hidden>
+          <p data-i18n="familyMethodNote"></p>
+          <div id="familyDefinitions" class="family-definitions"></div>
+          <div id="classificationSources" class="family-source-links"></div>
+        </div>
+        <div id="mapReadingPanel" class="map-note-panel" hidden>
+          <p data-i18n="familyIntro"></p>
+          <p class="map-cluster-help"><span class="cluster-mini-swatch" aria-hidden="true"></span><span data-i18n="clusterLegend"></span></p>
+          <p data-i18n="mapTerritorialNote"></p>
+        </div>
+      </section>
+    </section>
+    <section id="catalog" class="catalog wrap" hidden>
+      <div class="section-heading">
+        <h2 id="catalogTitle"></h2>
+        <span id="resultCount" role="status" aria-live="polite"></span>
+      </div>
+      <div id="alphabet" class="alphabet" role="group" data-i18n-aria="alphabetLabel"></div>
+      <div class="index-layout">
+        <div class="index-list">
+          <div id="countryGrid" class="catalog-tree"></div>
+          <button id="showMore" class="show-more" data-i18n="showMore"></button>
+        </div>
+        <div id="indexReading" class="index-reading"></div>
+      </div>
+    </section>
+    <section id="compare" class="comparison wrap" aria-labelledby="compareHeading" hidden>
+      <h1 id="compareHeading" data-i18n="comparisonHeading"></h1>
+      <div class="comparison-scroll" role="region" aria-labelledby="compareHeading" tabindex="0">
+        <div class="comparison-pickers">
+          <details id="compareLeft" class="comparison-picker">
+            <summary><span data-i18n="comparisonLeft"></span><strong class="comparison-selection"></strong></summary>
+            <div class="comparison-options">
+              <input type="search" data-i18n-aria="comparisonSearch" data-i18n-placeholder="comparisonSearch" autocomplete="off">
+              <div class="comparison-choices"></div>
+            </div>
+          </details>
+          <details id="compareRight" class="comparison-picker">
+            <summary><span data-i18n="comparisonRight"></span><strong class="comparison-selection"></strong></summary>
+            <div class="comparison-options">
+              <input type="search" data-i18n-aria="comparisonSearch" data-i18n-placeholder="comparisonSearch" autocomplete="off">
+              <div class="comparison-choices"></div>
+            </div>
+          </details>
+          <details id="compareThird" class="comparison-picker">
+            <summary><span data-i18n="comparisonThird"></span><strong class="comparison-selection"></strong></summary>
+            <div class="comparison-options">
+              <input type="search" data-i18n-aria="comparisonSearch" data-i18n-placeholder="comparisonSearch" autocomplete="off">
+              <div class="comparison-choices"></div>
+            </div>
+          </details>
+        </div>
+        <div id="comparisonRows" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="footer-brand" href="./">Civil Atlas <span>© 2026</span></a>
+    <button id="methodButton" data-i18n="methodLink"></button>
+  </footer>
+  <dialog id="aboutDialog" aria-labelledby="aboutTitle">
+    <button id="closeDialog" class="close-dialog" data-i18n-aria="close">×</button>
+    <h2 id="aboutTitle" data-i18n="aboutHeading"></h2>
+    <p data-i18n="aboutIntro"></p>
+    <p data-i18n="aboutCompiler"></p>
+    <h3 data-i18n="aboutCoverageHeading"></h3>
+    <p id="coverageText"></p>
+    <p data-i18n="aboutTitles"></p>
+    <h3 data-i18n="aboutChecksHeading"></h3>
+    <p data-i18n="aboutAccessLimits"></p>
+    <p data-i18n="aboutChecks"></p>
+    <div id="aboutHealthLegend"></div>
+    <h3 data-i18n="aboutGeographyHeading"></h3>
+    <p data-i18n="aboutGeography"></p>
+    <a class="download-link" href="data.json" download="civil-atlas-data.json" data-i18n="download"></a>
+  </dialog>
+  <noscript><p class="wrap">Включите JavaScript / Enable JavaScript. <a href="data.json">JSON catalog</a></p></noscript>
+  <script src="locales.js?v=20261207-compiler" defer></script>
+  <script src="app.js?v=20261207-pickers" defer></script>
+</body>
+</html>

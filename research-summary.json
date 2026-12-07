@@ -1,0 +1,464 @@
+{
+  "checkedAt": "2026-11-23",
+  "extraJurisdictions": [
+    "XK",
+    "CYP-N",
+    "ABK",
+    "SOS",
+    "PMR",
+    "CK",
+    "NU",
+    "SMOM",
+    "SOL"
+  ],
+  "structureJurisdictions": [
+    "RU",
+    "VA",
+    "SS",
+    "XK",
+    "CYP-N",
+    "ABK",
+    "SOS",
+    "PMR",
+    "CK",
+    "NU",
+    "SMOM",
+    "SOL",
+    "DE",
+    "FR",
+    "CH",
+    "GB",
+    "GB-EAW",
+    "GB-SCT",
+    "GB-NIR",
+    "CA",
+    "CA-QC",
+    "AU",
+    "IN",
+    "ZA",
+    "GE",
+    "KZ",
+    "UZ",
+    "AM",
+    "LV",
+    "AZ",
+    "FI",
+    "MX",
+    "NL",
+    "JP",
+    "SK",
+    "IE",
+    "MA"
+  ],
+  "reviewedSourceUrls": [
+    {
+      "url": "https://www.vatican.va/roman_curia/labour_office/docs/documents/ulsa_b16_1_it.html",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/bgb/BJNR001950896.html",
+      "status": "confirmed",
+      "amendmentDate": "2026-07-23",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/hgb/",
+      "status": "confirmed",
+      "amendmentDate": "2026-02-04",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.gesetze-im-internet.de/kschg/",
+      "status": "confirmed",
+      "amendmentDate": "2021-06-14",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-11-02",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379/",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-11-02",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-11-02",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-11-02",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074069/",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-11-02",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20230901-de-pdf-a-9.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": "2023-09-01",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1996/18/contents",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/contents",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/contents",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1964/41/contents",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/browse/ni",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-10-15",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.indiacode.nic.in/handle/123456789/2187",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.justice.gov.za/legislation/legislation_main.htm",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.justice.gov.za/legislation/acts/1998-120.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://matsne.gov.ge/ka/document/view/31702",
+      "status": "confirmed",
+      "amendmentDate": null,
+      "editionDate": "2026-06-25",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://matsne.gov.ge/en/document/view/31702",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://adilet.zan.kz/rus/docs/K940001000_",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://adilet.zan.kz/rus/docs/K990000409_",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://lex.uz/docs/111181",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://lex.uz/docs/180550",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://arlis.am/ru/acts/216420",
+      "status": "unconfirmed",
+      "amendmentDate": "2025-03-05",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.arlis.am/hy/acts/225008",
+      "status": "unconfirmed",
+      "amendmentDate": "2025-07-03",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/en/en/id/225418-the-civil-law",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": "2025-01-01",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/id/225418-civillikums",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://e-qanun.az/framework/1",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://e-qanun.az/framework/46944",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/id/90223",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/id/90222",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/id/90221",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://likumi.lv/ta/id/90220",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://docs.southsudanngoforum.org/sites/default/files/2017-09/Contract%20Act%202008%20-%20Southern%20Sudan.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.mofp.gov.ss/laws/LandAct2009.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2828",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.mb.gov.ct.tr/sites/default/files/mevzuat/43-2020.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.mb.gov.ct.tr/tr/node/3856",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.president.apsny.land/en/documents/kodeksy-respubliki-abkhaziya",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://parliamentrso.org/node/5470",
+      "status": "unconfirmed",
+      "amendmentDate": "2023-12-08",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://parliamentrso.org/taxonomy/term/2",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://president.gospmr.org/pravovye-akty/zakoni",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://parliamentci.wpenginepowered.com/wp-content/uploads/2022/06/Family-Protection-and-Support-No.-11.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://parliamentci.wpenginepowered.com/wp-content/uploads/2022/06/Personal-Property-Securities-2017-No.-19.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://parliament.gov.ck/parliamentary-business/acts/acts-library/",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.gov.nu/media/pages/information/6fd3b57f6f-1725838398/family-relationships-act-2022-1.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.gov.nu/media/pages/information/51f88605f2-1779840449/niue-legislation-supplement-2021-2024-part-1.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": "2024-12-31",
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.orderofmalta.int/wp-content/uploads/2026/06/Carta-Costituzionale-e-Codice-Ordine-di-Malta-2026.pdf",
+      "status": "unconfirmed",
+      "amendmentDate": "2026-04-10",
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.osagsomalia.com/en/resources/bulletin-contents/details/legislation/1973/xeerka-madaniga-soomaliyeed-pdf/",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    },
+    {
+      "url": "https://www.trans-lex.org/603200/",
+      "status": "unconfirmed",
+      "amendmentDate": null,
+      "editionDate": null,
+      "checkedAt": "2026-11-02"
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Западная Сахара / Сахарская Арабская Демократическая Республика (EH / SADR)",
+      "reason": "В этом проходе не найден и не прочитан достаточно надёжный первичный гражданско-правовой акт органов SADR с понятной сферой применения. Конституционные и политические материалы не заменены предположительным гражданским кодексом; марокканское либо испанское право не приписано автоматически всей спорной территории. Исключение из готовой подборки не означает отсутствия у SADR законодательства. Статус ООН: несамоуправляющаяся территория с 1963 года; SADR не следует отождествлять со всей фактически управляемой территориейEH.",
+      "reasonEn": "No sufficiently reliable primary private-law instrument issued by SADR authorities with a clear scope was located and read in this pass. Constitutional or political materials were not presented as a presumed civil code, and Moroccan or Spanish law was not automatically assigned to the entire disputed territory. Exclusion from this ready collection does not imply absence of SADR legislation. UN status: Non-Self-Governing Territory since 1963; SADR must not be equated with all de facto administered parts ofEH.",
+      "evidenceUrl": "https://www.un.org/dppa/decolonization/en/nsgt/western-sahara"
+    }
+  ],
+  "retiredSources": [
+    {
+      "url": "https://mojca.gov.ss/wp-content/uploads/2023/02/ACTS-SUPPLEMENT.pdf",
+      "reason": "Недоступный неидентифицированный выпуск Acts Supplement заменён двумя прочитанными актами. Прямая проверка официального PDF остановилась на истёкшем TLS-сертификате; проверка сертификата не обходилась."
+    }
+  ],
+  "references": [
+    {
+      "title": "UN membership — 193 Member States",
+      "url": "https://www.un.org/en/about-us"
+    },
+    {
+      "title": "UN non-member observer states",
+      "url": "https://www.un.org/en/about-us/non-member-states"
+    }
+  ]
+}
