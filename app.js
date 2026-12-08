@@ -4,17 +4,29 @@ const viewLinks=$$('.masthead nav a[data-view]');
 let initialLanguage='ru';try{initialLanguage=new URL(location.href).searchParams.get('lang')||localStorage.getItem('civilAtlas.language')||'ru';}catch{}
 const comparisonDefaults=['FR','DE','IT'];
 const comparisonKeys=['left','right','third'];
-const state={comparison:[...comparisonDefaults],letter:'',language:Object.hasOwn(window.CIVIL_ATLAS_LOCALES,initialLanguage)?initialLanguage:'ru',countries:[],entries:[],map:[],mapLabels:[],worldMap:[],mapCountries:[],familyData:null,selected:'RU',region:'Все страны',query:'',limit:12,view:'map',focus:'',camera:[0,0,1000,460],zoom:1,sceneKey:'',openCountries:new Set()};
+const state={comparison:[...comparisonDefaults],letter:'',language:Object.hasOwn(window.CIVIL_ATLAS_LOCALES,initialLanguage)?initialLanguage:'ru',countries:[],entries:[],map:[],mapLabels:[],worldMap:[],mapCountries:[],familyData:null,selected:'',region:'Все страны',query:'',limit:12,view:'map',focus:'',pacific:false,camera:[0,0,1000,460],zoom:1,sceneKey:'',openCountries:new Set()};
 const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=s=>String(s||'').toLocaleLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const searchTokens=query=>normalize(query).match(/[\p{L}\p{N}]+/gu)||[];
 const t=(key,vars={})=>{let value=window.CIVIL_ATLAS_LOCALES[state.language][key]||key;for(const [k,v] of Object.entries(vars))value=value.replaceAll('{'+k+'}',String(v));return value;};
 const label=e=>e?.labels?.[state.language]||e?.name||'';
-const note=e=>e?.notes?.[state.language]||'';
 const getEntry=id=>state.entries.find(c=>c.id===id);
 const getCountry=e=>state.countries.find(c=>c.id===(e.parentId||e.sovereignId||e.id));
 const flag=iso=>/^[A-Z]{2}$/.test(iso||'')?[...iso].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join(''):'◎';
+// Kosovo uses XK in the catalog but has no delegated country-code domain.
+const countryDomain=iso=>iso==='GB'?'.uk':/^[A-Z]{2}$/.test(iso||'')&&iso!=='XK'?'.'+iso.toLowerCase():'';
 const regionKeys={'Европа':'Europe','Азия':'Asia','Америка':'America','Африка':'Africa','Океания':'Oceania'};
+// Geographic frames [west, south, east, north] keep overseas areas from setting the zoom.
+const regionFrames={
+ 'Европа':[-26,34,60,74],
+ 'Азия':[26,-12,180,76],
+ 'Америка':[-172,-57,-27,83],
+ 'Африка':[-27,-36,58,39],
+ 'Океания':[110,-54,210,16]
+};
+const longitudeScale=2.78;
+const worldPeriod=360*longitudeScale;
+const pacificCut=120;
 const nonUNGroup='non-un';
 const regionLabel=r=>r==='Все страны'?t('allCountries'):r===nonUNGroup?t('nonUNShort'):t(regionKeys[r]);
 const familyKeys={civil:'familyCivil',common:'familyCommon',mixed:'familyMixed',islamic:'familyIslamic',customary:'familyCustomary',canon:'familyCanon',uncertain:'familyUncertain'};
@@ -75,7 +87,7 @@ function applyLocale(){
  for(const el of $$('[data-i18n]'))el.textContent=t(el.dataset.i18n);
  for(const el of $$('[data-i18n-placeholder]'))el.placeholder=t(el.dataset.i18nPlaceholder);
  for(const el of $$('[data-i18n-aria]'))el.setAttribute('aria-label',t(el.dataset.i18nAria));
- $('#aboutFamilySources').href=`./family-evidence.html?lang=${state.language}`;
+ for(const link of $$('[data-family-evidence-link]'))link.href=`./family-evidence.html?lang=${state.language}`;
  $('#aboutHealthLegend').innerHTML=healthLegendHTML();
  renderCoverage();
 }
@@ -154,12 +166,13 @@ const editionLabel=source=>source.editionType==='snapshot'?t('sourceSnapshot'):s
 const sourceFileType=source=>/\.pdf(?:$|[?#])/i.test(source.url)?'PDF':'';
 function alternativeHTML(s){
  const items=s.alternatives||[];if(!items.length)return '';
- const kindKeys={document:'altDocument',portal:'altPortal',translation:'altTranslation',historical:'altHistorical','same-publisher':'altSamePublisher'};
+ const kindKeys={portal:'altPortal',translation:'altTranslation',historical:'altHistorical','same-publisher':'altSamePublisher'};
  const links=items.map(a=>{
-  const type=[editionLabel(a)||t(kindKeys[a.kind]||'altDocument'),sourceFileType(a)].filter(Boolean).join(' · ');
-  return `<li><a href="${safeLink(a.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHTML(a.provider)}</span> <small>${escapeHTML(type)}</small></a>${healthDotHTML(a)}</li>`;
+  const kindLabel=kindKeys[a.kind]?t(kindKeys[a.kind]):'';
+  const type=[editionLabel(a)||kindLabel,sourceFileType(a)].filter(Boolean).join(' · ');
+  return `<li><a href="${safeLink(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(a.provider)}</a>${type?` <small>${escapeHTML(type)}</small>`:''}${healthDotHTML(a)}</li>`;
  }).join('');
- return `<div class="source-alternatives"><p>${t('altHeading')}</p><ul>${links}</ul></div>`;
+ return `<div class="source-alternatives"><p>${t('altHeading')}</p><ul class="source-list">${links}</ul></div>`;
 }
 function jurisdictionStatusHTML(c){
  if(!c.statusLabels)return '';
@@ -167,12 +180,17 @@ function jurisdictionStatusHTML(c){
 }
 function sourceHTML(s,{fullTitle=false}={}){
  const kind=t(({code:'kindCode',law:'kindLaw',portal:'kindPortal'})[s.kind]||'kindLaw');
- const provider=s.localized?.provider?.[state.language]||s.provider;const language=s.localized?.language?.[state.language]||s.language;
- const meta=[provider,language,editionLabel(s)].filter(Boolean).join(' · ');
+ const href=safeLink(s.url);
+ const provider=s.localized?.provider?.[state.language]||s.provider;
+ const language=s.localized?.language?.[state.language]||s.language||'';
+ const languageName=state.language==='ru'?language.toLocaleLowerCase('ru'):language;
+ const edition=editionLabel(s);
+ const sourceMeta=`${languageName?`<p class="source-meta">${escapeHTML(t('sourceLanguages',{language:languageName}))}</p>`:''}
+ <ul class="source-list"><li><a href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(provider)}</a>${edition?` · ${escapeHTML(edition)}`:''}</li></ul>`;
  const part=fullTitle?null:s.presentation;
  const title=part&&!part.overview?(part.partOriginal?`<bdi dir="auto">${escapeHTML(part.partOriginal)}</bdi><span class="translated-title"> (${escapeHTML(part.part[state.language])})</span>`:escapeHTML(part.part[state.language])):documentTitle(s);
  const accessibleTitle=part?escapeHTML((part.group.title[state.language]||part.group.originalTitle)+' · '+part.part[state.language]):'';
- return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${safeLink(s.url)}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language])}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary>${meta?`<p class="source-meta">${escapeHTML(meta)}</p>`:''}${alternativeHTML(s)}</details></article>`;
+ return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${href}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language])}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary>${sourceMeta}${alternativeHTML(s)}</details></article>`;
 }
 function inventoryHTML(c){
  const groups=new Map();
@@ -190,15 +208,6 @@ function inventoryHTML(c){
  };
  return `<section class="act-inventory"><h3>${t('inventory')}</h3>${ordered.length?ordered.map(groupHTML).join(''):`<p class="inventory-empty">${t('noSource')}</p>`}</section>`;
 }
-function familyHTML(c){
- const family=c.family||{};const sources=(family.sourceIds||[]).map(id=>state.familyData?.sources.find(s=>s.id===id)).filter(Boolean);
- const detailNote=familyId(c)==='uncertain'?family[state.language==='en'?'noteEn':'note']:'';
- return `<details class="family-details"><summary>${familyBadge(c)}</summary>${familyId(c)==='mixed'?`<p>${visualComponents(c).map(componentLabel).map(escapeHTML).join(' · ')}</p>`:''}${detailNote?`<p>${escapeHTML(detailNote)}</p>`:''}<div class="family-source-links">${sources.slice(0,3).map(s=>`<a href="${safeLink(s.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.title)} ↗</a>`).join('')}${familyEvidenceLink(c.id)}</div></details>`;
-}
-function familyEvidenceLink(id){
- const fragment=id?`#${encodeURIComponent(id)}`:'';
- return `<a href="./family-evidence.html?lang=${state.language}${fragment}">${escapeHTML(t(id?'familyEvidenceRecord':'familyEvidenceIndex'))}</a>`;
-}
 function renderDetail(){
  const c=getEntry(state.selected);
  if(!c){
@@ -207,9 +216,8 @@ function renderDetail(){
   return;
  }
  const parent=getCountry(c);const choices=[...(parent?.subdivisions||[]),...state.countries.filter(x=>x.sovereignId===parent?.id)];
- const secondaryName=state.language==='ru'?c.english:c.shortLabels?.en||c.english;
- const countryContext=(choices.length||c.relatedIds?.length)?note(c):'';
- $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))} / ${c.id}</span><span class="flag" aria-hidden="true">${flag(c.iso2)}</span></div><h2>${escapeHTML(label(c))}</h2>${secondaryName&&secondaryName!==label(c)?`<p class="native-name">${escapeHTML(secondaryName)}</p>`:''}${familyHTML(c)}${jurisdictionStatusHTML(c)}${countryContext?`<p class="jurisdiction-intro">${escapeHTML(countryContext)}</p>`:''}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}</div><div class="detail-documents">${inventoryHTML(c)}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
+ const domain=countryDomain(c.iso2);
+ $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))}</span></div><h2>${escapeHTML(label(c))}</h2><p class="detail-identity"><span class="flag" aria-hidden="true">${flag(c.iso2)}</span>${domain?`<span aria-hidden="true">/</span><span>${domain}</span>`:''}</p>${familyBadge(c)}${jurisdictionStatusHTML(c)}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}</div><div class="detail-documents">${inventoryHTML(c)}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
  $('#detail').scrollTop=0;
 }
 const comparisonPickers=$$('.comparison-picker');
@@ -302,21 +310,36 @@ function renderLegend(){
   return `<p><strong>${escapeHTML(legendLabel(id))}.</strong> ${escapeHTML(definition[state.language])}${citations?` <small class="family-definition-sources">${citations}</small>`:''}</p>`;
  }).join('');
  const references=methodology.references.map(id=>sources.find(source=>source.id===id));
- $('#classificationSources').innerHTML=`<p>${familyEvidenceLink()}</p>`+references.map(source=>
+ $('#classificationSources').innerHTML=references.map(source=>
   `<p><a href="${safeLink(source.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)}</a>${source.copyright?` · ${escapeHTML(source.copyright)}`:''} · <a href="${safeLink(source.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.license)}</a></p>`
  ).join('')+`<p>${t('familyAdaptation')} <a href="${safeLink(methodology.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(methodology.license)}</a></p>`;
 }
+function scenePath(feature){
+ if(!state.pacific||feature.bounds[0]>=pacificCut)return feature.path;
+ // The map stores each polygon as its own M…Z subpath.
+ return feature.path.replace(/M[^Z]+Z/g,polygon=>Number.parseFloat(polygon.slice(1))<pacificCut
+  ?polygon.replace(/([ML])(-?[\d.]+),/g,(_match,command,x)=>command+(Number(x)+worldPeriod).toFixed(3)+',')
+  :polygon);
+}
+function pathBounds(path){
+ let left=Infinity,top=Infinity,right=-Infinity,bottom=-Infinity;
+ for(const [,x,y] of path.matchAll(/[ML](-?[\d.]+),(-?[\d.]+)/g)){
+  left=Math.min(left,Number(x));right=Math.max(right,Number(x));
+  top=Math.min(top,Number(y));bottom=Math.max(bottom,Number(y));
+ }
+ return [left,top,right-left,bottom-top];
+}
 function pathHTML(f,{cluster=false}={}){
- const c=getEntry(f.id);return `<path d="${f.path}" data-id="${f.id}" data-level="${f.level}" class="law-area ${cluster?'country-cluster':''} ${f.level==='subdivision'?'regional':''}" style="${paletteStyle(c,cluster)}" tabindex="0" role="button" aria-label="${escapeHTML(label(c)+' · '+familyDescription(c))}"><title>${escapeHTML(label(c)+' · '+familyDescription(c))}</title></path>`;
+ const c=getEntry(f.id);return `<path d="${scenePath(f)}" data-id="${f.id}" data-level="${f.level}" class="law-area ${cluster?'country-cluster':''} ${f.level==='subdivision'?'regional':''}" style="${paletteStyle(c,cluster)}" tabindex="0" role="button" aria-label="${escapeHTML(label(c)+' · '+familyDescription(c))}"><title>${escapeHTML(label(c)+' · '+familyDescription(c))}</title></path>`;
 }
 function drawScene(){
- const key=state.focus+'|'+state.language;if(key===state.sceneKey)return;
+ const key=state.focus+'|'+state.language+'|'+state.pacific;if(key===state.sceneKey)return;
  const regional=state.focus&&getEntry(state.focus)?.subdivisions.length;
  const background=state.worldMap.filter(f=>!(regional&&f.id===state.focus));
  const shapes=regional?[...background,...state.map.filter(f=>f.parentId===state.focus)]:background;
  renderPatterns();$('#mapCountries').innerHTML=shapes.map(f=>pathHTML(f,{cluster:f.level==='country'&&f.hasRegions})).join('');
  const outline=regional?state.mapCountries.find(f=>f.id===state.focus):null;
- $('#mapOutlines').innerHTML=outline?`<path d="${outline.path}" class="country-union-outline"/>`:'';
+ $('#mapOutlines').innerHTML=outline?`<path d="${scenePath(outline)}" class="country-union-outline"/>`:'';
  state.sceneKey=key;
 }
 const mapLabelNames={CN:{ru:'Китай',en:'China'},GL:{ru:'Гренландия',en:'Greenland'},ZA:{ru:'ЮАР',en:'South Africa'}};
@@ -341,11 +364,12 @@ function renderMapLabels(){
   if(!entry||!topLevelLabel||!matches(entry))return '';
   const name=mapLabelNames[point.id]?.[state.language]||label(entry);
   const halfWidth=fontSize*(name.length*.27+.5);
-  const bounds=[point.x-halfWidth,point.y-fontSize*.7,point.x+halfWidth,point.y+fontSize*.7];
+  const labelX=state.pacific&&point.x<pacificCut?point.x+worldPeriod:point.x;
+  const bounds=[labelX-halfWidth,point.y-fontSize*.7,labelX+halfWidth,point.y+fontSize*.7];
   if(bounds[0]<x||bounds[1]<y||bounds[2]>x+w||bounds[3]>y+h)return '';
   if(positions.some(([left,top,right,bottom])=>bounds[0]<right&&bounds[2]>left&&bounds[1]<bottom&&bounds[3]>top))return '';
   positions.push(bounds);
-  return `<text x="${point.x}" y="${point.y}" font-size="${fontSize}"${point.id===state.selected?' class="map-label-selected"':''}>${escapeHTML(name)}</text>`;
+  return `<text x="${labelX}" y="${point.y}" font-size="${fontSize}"${point.id===state.selected?' class="map-label-selected"':''}>${escapeHTML(name)}</text>`;
  }).join('');
 }
 function renderMap(){
@@ -367,6 +391,9 @@ function renderMap(){
  if(selectedParent)selectionPath=unionOutline.getAttribute('d');
  if(unionOutline)unionOutline.classList.toggle('hidden-outline',!!selectedParent);
  const stroke=$('#mapSelection');
+ const territorialSelection=selected?.id==='RU'||selected?.id==='UA';
+ stroke.classList.toggle('territorial-selection',territorialSelection);
+ $('#mapTerritorialBoundary').classList.toggle('is-selected',territorialSelection);
  if(selectionPath)stroke.setAttribute('d',selectionPath);
  else stroke.removeAttribute('d');
  $('#mapCatalogNotice').hidden=selected?.mapAvailable!==false;
@@ -380,11 +407,33 @@ function renderMap(){
 }
 function render(){renderRegions();renderCards();renderMap();}
 function paddedBounds(b){let[x,y,w,h]=b;w=Math.max(w,.35)*1.17;h=Math.max(h,.35)*1.17;const ratio=1000/460;if(w/h<ratio)w=h*ratio;else h=w/ratio;return[x+b[2]/2-w/2,y+b[3]/2-h/2,w,h];}
-function focusMap(id){const e=getEntry(id);if(!e)return;const focusId=e.parentId||e.id;const f=state.mapCountries.find(c=>c.id===focusId)||state.worldMap.find(c=>c.id===focusId);if(!f){worldView();return;}state.focus=focusId;state.camera=paddedBounds(f.bounds);state.zoom=1;updateCamera();renderMap();}
-function worldView(){state.focus='';state.camera=[0,0,1000,460];state.zoom=1;updateCamera();renderMap();}
+function focusMap(id){
+ const entry=getEntry(id);if(!entry)return;
+ const focusId=entry.parentId||entry.id;
+ const feature=state.mapCountries.find(f=>f.id===focusId)||state.worldMap.find(f=>f.id===focusId);
+ if(!feature){worldView();return;}
+ state.focus=focusId;
+ state.pacific=focusId==='RU'||(entry.region==='Океания'&&(state.pacific||feature.bounds[2]>worldPeriod/2));
+ const bounds=state.pacific&&feature.bounds[0]<pacificCut?pathBounds(scenePath(feature)):feature.bounds;
+ state.camera=paddedBounds(bounds);
+ state.zoom=1;updateCamera();renderMap();
+}
+function focusRegion(region){
+ const frame=regionFrames[region];
+ if(!frame){worldView();return;}
+ const [west,south,east,north]=frame;
+ const x=(west+180)*longitudeScale,y=(84-north)*longitudeScale;
+ const w=(east-west)*longitudeScale,h=(north-south)*longitudeScale;
+ state.focus='';
+ state.pacific=region==='Океания';
+ state.camera=[x-w*.05,y-h*.05,w*1.1,h*1.1];
+ state.zoom=Math.min(1000/state.camera[2],460/state.camera[3]);
+ updateCamera();
+}
+function worldView(){state.focus='';state.pacific=false;state.camera=[0,0,1000,460];state.zoom=1;updateCamera();renderMap();}
 function clearMapSelection(){
  state.selected='';
- worldView();renderDetail();renderCards();
+ renderMap();renderDetail();renderCards();
 }
 function updateURL({push=false,country=false}={}){
  const url=new URL(location.href);
@@ -462,10 +511,14 @@ function updateCamera(){updateHatchTransform();$('#worldMap').setAttribute('view
 function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),scale=state.zoom/next;const[x,y,w,h]=state.camera;state.camera=[x+w*(1-scale)/2,y+h*(1-scale)/2,w*scale,h*scale];state.zoom=next;updateCamera();}
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
- const getJSON=f=>fetch(f+'?v=20261208-slim-cards').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
- [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);
+ const getJSON=(f,version='20261208-language-label')=>fetch(f+'?v='+version).then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
+ [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json','20261209-map-notes'),getJSON('families.json')]);
  state.countries=state.entries.filter(entry=>!entry.parentId);
  state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
+ $('#territorialBoundaryGeometry').setAttribute('d',mapData.territorialBoundary||'');
+ $('#mapTerritorialBoundaryJoin').setAttribute('d',mapData.territorialBoundaryJoin||'');
+ $('#crimeaGeometry').setAttribute('d',mapData.crimeaBoundary||'');
+ $('#mapRussiaHoverTerritories').setAttribute('d',mapData.russiaHoverTerritories||'');
  buildComparisonGroups();applyLocale();routeFromURL({initial:true});render();renderDetail();renderLegend();updateCamera();
  }catch(err){$('#countryGrid').innerHTML=`<p class="error">${t('loadError')}</p>`;$('#detail').innerHTML=`<p class="error">${t('loadError')}</p>`;console.error(err);}}
 $('#languageSelect').addEventListener('change',e=>{
@@ -527,7 +580,17 @@ $('#coverageBreakdown').addEventListener('click',e=>{const a=e.target.closest('[
 $('#search').addEventListener('input',e=>{state.query=e.target.value;state.letter='';state.limit=12;showSearchResults();resetFocusIfNeeded();render();updateURL();});
 $('#search').addEventListener('keydown',e=>{if(e.key==='Enter'){showSearchResults();scrollToSection($('#catalog'));}});
 $('#mapExplainer').addEventListener('click',e=>{const b=e.target.closest('[data-map-note]');if(!b)return;const open=b.getAttribute('aria-expanded')!=='true';for(const button of $$('[data-map-note]')){const active=button===b&&open;button.setAttribute('aria-expanded',String(active));$('#'+button.dataset.mapNote).hidden=!active;}});
-$('#regions').addEventListener('click',e=>{const b=e.target.closest('[data-region]');if(b){state.region=b.dataset.region;state.letter='';state.limit=12;resetFocusIfNeeded();render();if(state.view==='list')updateURL();}});
+$('#regions').addEventListener('click',event=>{
+ const button=event.target.closest('[data-region]');if(!button)return;
+ const keyboard=event.detail===0;
+ state.region=button.dataset.region;
+ state.letter='';state.limit=12;
+ if(state.view==='map')focusRegion(state.region);
+ else resetFocusIfNeeded();
+ render();
+ if(state.view==='list')updateURL();
+ if(keyboard)$('#regions [aria-pressed="true"]')?.focus({preventScroll:true});
+});
 $('#alphabet').addEventListener('click',event=>{
  const button=event.target.closest('button[data-letter]');
  if(!button)return;
@@ -596,10 +659,10 @@ map.addEventListener('pointermove',event=>{
 map.addEventListener('pointerleave',()=>{mapTooltip.hidden=true;});
 function activateMapPath(p){const item=getEntry(p.dataset.id),parent=item.parentId||item.id;selectEntry(item.id,{scroll:false,focus:state.focus!==parent});$('#tooltip').hidden=true;}
 map.addEventListener('click',event=>{
- const path=event.target.closest('[data-id]');
+ const path=event.target.closest('#mapCountries [data-id]');
  if(path&&(!suppressMapClick||event.detail===0))activateMapPath(path);
 });
-map.addEventListener('keydown',e=>{const p=e.target.closest('[data-id]');if(p&&['Enter',' '].includes(e.key)){e.preventDefault();activateMapPath(p);}});
+map.addEventListener('keydown',e=>{const p=e.target.closest('#mapCountries [data-id]');if(p&&['Enter',' '].includes(e.key)){e.preventDefault();activateMapPath(p);}});
 window.addEventListener('hashchange',()=>routeFromURL());
 const dialog=$('#aboutDialog');for(const id of['aboutButton','methodButton'])$('#'+id).addEventListener('click',()=>dialog.showModal());$('#closeDialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!dialog.open){e.preventDefault();if(state.view==='compare'){setView('list');updateURL({push:true});}$('#search').focus();}});
 const mapLayout=$('#mapLayout'),mapDivider=$('#mapSplit'),mapPane=$('#mapPane');

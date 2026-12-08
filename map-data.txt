@@ -1,0 +1,14 @@
+Map data / Данные карты
+
+Natural Earth
+https://www.naturalearthdata.com/
+Public domain
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Ukraine — Subnational Administrative Boundaries (COD-AB), ADM1
+State Scientific Production Enterprise Kartographia and OCHA Ukraine
+https://data.humdata.org/dataset/cod-ab-ukr
+Creative Commons Attribution 3.0 IGO
+https://creativecommons.org/licenses/by/3.0/igo/
+
+Civil Atlas combines, simplifies and projects these map data.

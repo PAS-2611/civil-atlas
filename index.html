@@ -7,7 +7,7 @@
   <meta name="description" content="Civil Atlas: civil and related legislation, legal families and regional jurisdictions worldwide. Russian and English.">
   <title>Civil Atlas — гражданское право мира</title>
   <link rel="icon" href="favicon.svg?v=atlas-book" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261208-slim-cards">
+  <link rel="stylesheet" href="styles.css?v=20261209-map-notes">
 </head>
 <body data-view="map">
   <div class="masthead">
@@ -51,11 +51,22 @@
                   <pattern id="grid" width="83.33" height="83.33" patternUnits="userSpaceOnUse">
                     <path d="M83.33 0H0V83.33" fill="none" stroke="#c2d0c7" stroke-width=".6" stroke-dasharray="2 5"/>
                   </pattern>
+                  <path id="territorialBoundaryGeometry" fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+                  <path id="crimeaGeometry" fill-rule="evenodd" vector-effect="non-scaling-stroke"/>
+                  <mask id="territorialSelectionMask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="1130" height="468">
+                    <rect x="-4" y="-4" width="1130" height="468" fill="white"/>
+                    <use href="#territorialBoundaryGeometry" fill="black" stroke="black" stroke-width="2.5"/>
+                  </mask>
                 </defs>
                 <rect width="1000" height="460" fill="url(#grid)" opacity=".55"/>
                 <g id="mapCountries"></g>
+                <path id="mapRussiaHoverTerritories" aria-hidden="true"/>
                 <g id="mapOutlines" aria-hidden="true"></g>
                 <path id="mapSelection" aria-hidden="true"/>
+                <path id="mapTerritorialBoundaryJoin" aria-hidden="true"/>
+                <use id="mapTerritorialBoundary" href="#territorialBoundaryGeometry" aria-hidden="true"/>
+                <use class="map-neutral-area" href="#territorialBoundaryGeometry" aria-hidden="true"/>
+                <use class="map-neutral-area" id="mapCrimeaTarget" href="#crimeaGeometry" data-id="RU" aria-hidden="true"/>
                 <g id="mapLabels" aria-hidden="true"></g>
               </svg>
               <div id="tooltip" class="tooltip" hidden></div>
@@ -74,7 +85,7 @@
           <div class="wall-caption wrap">
             <span id="mapTitle"></span>
             <small id="mapHint" hidden></small>
-            <small class="map-credit" data-i18n="mapAttribution"></small>
+            <small class="map-credit"><a href="./map-data.txt" target="_blank" rel="noopener noreferrer" data-i18n="mapAttribution"></a></small>
           </div>
         </div>
         <div id="mapSplit" class="map-split" role="separator" aria-orientation="vertical"
@@ -108,6 +119,7 @@
         <div id="classificationPanel" class="map-note-panel" hidden>
           <p data-i18n="familyMethodNote"></p>
           <div id="familyDefinitions" class="family-definitions"></div>
+          <p class="classification-index-link"><strong><a href="./family-evidence.html" data-family-evidence-link data-i18n="familyEvidenceIndex"></a></strong></p>
           <div id="classificationSources" class="family-source-links"></div>
         </div>
         <div id="mapReadingPanel" class="map-note-panel" hidden>
@@ -163,7 +175,10 @@
   </main>
   <footer class="wrap">
     <a class="footer-brand" href="./">Civil Atlas <span>© 2026</span></a>
-    <button id="methodButton" data-i18n="methodLink"></button>
+    <div class="footer-actions">
+      <a href="./family-evidence.html" data-family-evidence-link data-i18n="familyEvidenceIndex"></a>
+      <button id="methodButton" data-i18n="methodLink"></button>
+    </div>
   </footer>
   <dialog id="aboutDialog" aria-labelledby="aboutTitle">
     <button id="closeDialog" class="close-dialog" data-i18n-aria="close">×</button>
@@ -171,7 +186,7 @@
     <p data-i18n="aboutIntro"></p>
     <h3 data-i18n="aboutGeographyHeading"></h3>
     <p data-i18n="aboutGeography"></p>
-    <p><span data-i18n="aboutClassification"></span> <a id="aboutFamilySources" data-i18n="aboutClassificationLink"></a>.</p>
+    <p><span data-i18n="aboutClassification"></span> <a href="./family-evidence.html" data-family-evidence-link data-i18n="aboutClassificationLink"></a>.</p>
     <h3 data-i18n="aboutChecksHeading"></h3>
     <p data-i18n="aboutChecks"></p>
     <p data-i18n="aboutAccessLimits"></p>
@@ -181,7 +196,7 @@
     <p data-i18n="aboutCompiler"></p>
   </dialog>
   <noscript><p class="wrap">Включите JavaScript / Enable JavaScript.</p></noscript>
-  <script src="locales.js?v=20261208-slim-cards" defer></script>
-  <script src="app.js?v=20261208-slim-cards" defer></script>
+  <script src="locales.js?v=20261209-map-notes" defer></script>
+  <script src="app.js?v=20261209-map-notes" defer></script>
 </body>
 </html>
