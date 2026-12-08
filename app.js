@@ -13,7 +13,6 @@ const label=e=>e?.labels?.[state.language]||e?.name||'';
 const note=e=>e?.notes?.[state.language]||'';
 const getEntry=id=>state.entries.find(c=>c.id===id);
 const getCountry=e=>state.countries.find(c=>c.id===(e.parentId||e.sovereignId||e.id));
-const allSources=c=>[...c.sources,...c.subdivisions.flatMap(s=>s.sources)];
 const flag=iso=>/^[A-Z]{2}$/.test(iso||'')?[...iso].map(c=>String.fromCodePoint(127397+c.charCodeAt(0))).join(''):'◎';
 const regionKeys={'Европа':'Europe','Азия':'Asia','Америка':'America','Африка':'Africa','Океания':'Oceania'};
 const nonUNGroup='non-un';
@@ -76,8 +75,8 @@ function applyLocale(){
  for(const el of $$('[data-i18n]'))el.textContent=t(el.dataset.i18n);
  for(const el of $$('[data-i18n-placeholder]'))el.placeholder=t(el.dataset.i18nPlaceholder);
  for(const el of $$('[data-i18n-aria]'))el.setAttribute('aria-label',t(el.dataset.i18nAria));
+ $('#aboutFamilySources').href=`./family-evidence.html?lang=${state.language}`;
  $('#aboutHealthLegend').innerHTML=healthLegendHTML();
- $('#coverageText').textContent=t('aboutCoverage',{entries:state.entries.length,sources:state.countries.reduce((n,c)=>n+allSources(c).length,0)});
  renderCoverage();
 }
 function coverageName(c){const key={VA:'coverageHolySee',HK:'coverageHongKong',MO:'coverageMacao',PR:'coveragePuertoRico',GL:'coverageGreenland',SMOM:'coverageMaltaOrder'}[c.id];return key?t(key):label(c);}
@@ -143,7 +142,7 @@ function renderCards(){
  }).join(''):`<div class="empty-state"><h3>${t('noResults')}</h3><p>${t('noResultsHelp')}</p><button id="resetSearch">${t('resetSearch')}</button></div>`;
  $('#showMore').hidden=!hiddenCount;
 }
-function safeLink(url){try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)?escapeHTML(u.href):'#';}catch{return '#';}}
+function safeLink(url,base){try{const u=new URL(url,base);return ['https:','http:'].includes(u.protocol)?escapeHTML(u.href):'#';}catch{return '#';}}
 function documentTitle(s){
  const original=s.originalTitle||s.title;const translated=s.titleTranslations?.[state.language]||original;const sourceLanguage=s.localized?.language?.en;const sameLanguage=(state.language==='ru'&&sourceLanguage==='Russian')||(state.language==='en'&&sourceLanguage==='English');
  return `<bdi dir="auto">${escapeHTML(original)}</bdi>${!sameLanguage&&normalize(original)!==normalize(translated)?`<span class="translated-title"> (${escapeHTML(translated)})</span>`:''}`;
@@ -161,11 +160,6 @@ function alternativeHTML(s){
   return `<li><a href="${safeLink(a.url)}" target="_blank" rel="noopener noreferrer"><span>${escapeHTML(a.provider)}</span> <small>${escapeHTML(type)}</small></a>${healthDotHTML(a)}</li>`;
  }).join('');
  return `<div class="source-alternatives"><p>${t('altHeading')}</p><ul>${links}</ul></div>`;
-}
-function legalStructureHTML(c){
- const s=c.legalStructure;if(!s)return '';
- const paragraphs=s.summary[state.language].split(/\n+/).map(text=>`<p>${escapeHTML(text)}</p>`).join('');
- return `<details class="legislation-structure"><summary>${t('legislationStructure')}</summary>${paragraphs}<div class="structure-references">${(s.references||[]).map(r=>`<a href="${safeLink(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(r.title)} ↗</a>`).join('')}</div></details>`;
 }
 function jurisdictionStatusHTML(c){
  if(!c.statusLabels)return '';
@@ -198,8 +192,12 @@ function inventoryHTML(c){
 }
 function familyHTML(c){
  const family=c.family||{};const sources=(family.sourceIds||[]).map(id=>state.familyData?.sources.find(s=>s.id===id)).filter(Boolean);
- const detailNote=state.language==='en'?family.noteEn:family.note;
- return `<details class="family-details"><summary>${familyBadge(c)}</summary>${familyId(c)==='mixed'?`<p>${visualComponents(c).map(componentLabel).map(escapeHTML).join(' · ')}</p>`:''}${detailNote?`<p>${escapeHTML(detailNote)}</p>`:''}<div class="family-source-links">${sources.slice(0,3).map(s=>`<a href="${safeLink(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.title)} ↗</a>`).join('')}</div></details>`;
+ const detailNote=familyId(c)==='uncertain'?family[state.language==='en'?'noteEn':'note']:'';
+ return `<details class="family-details"><summary>${familyBadge(c)}</summary>${familyId(c)==='mixed'?`<p>${visualComponents(c).map(componentLabel).map(escapeHTML).join(' · ')}</p>`:''}${detailNote?`<p>${escapeHTML(detailNote)}</p>`:''}<div class="family-source-links">${sources.slice(0,3).map(s=>`<a href="${safeLink(s.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.title)} ↗</a>`).join('')}${familyEvidenceLink(c.id)}</div></details>`;
+}
+function familyEvidenceLink(id){
+ const fragment=id?`#${encodeURIComponent(id)}`:'';
+ return `<a href="./family-evidence.html?lang=${state.language}${fragment}">${escapeHTML(t(id?'familyEvidenceRecord':'familyEvidenceIndex'))}</a>`;
 }
 function renderDetail(){
  const c=getEntry(state.selected);
@@ -211,7 +209,7 @@ function renderDetail(){
  const parent=getCountry(c);const choices=[...(parent?.subdivisions||[]),...state.countries.filter(x=>x.sovereignId===parent?.id)];
  const secondaryName=state.language==='ru'?c.english:c.shortLabels?.en||c.english;
  const countryContext=(choices.length||c.relatedIds?.length)?note(c):'';
- $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))} / ${c.id}</span><span class="flag" aria-hidden="true">${flag(c.iso2)}</span></div><h2>${escapeHTML(label(c))}</h2>${secondaryName&&secondaryName!==label(c)?`<p class="native-name">${escapeHTML(secondaryName)}</p>`:''}${familyHTML(c)}${jurisdictionStatusHTML(c)}${countryContext?`<p class="jurisdiction-intro">${escapeHTML(countryContext)}</p>`:''}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}${legalStructureHTML(c)}</div><div class="detail-documents">${inventoryHTML(c)}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
+ $('#detail').innerHTML=`<div class="detail-profile"><div class="detail-top"><span class="detail-region">${escapeHTML(regionLabel(c.region))} / ${c.id}</span><span class="flag" aria-hidden="true">${flag(c.iso2)}</span></div><h2>${escapeHTML(label(c))}</h2>${secondaryName&&secondaryName!==label(c)?`<p class="native-name">${escapeHTML(secondaryName)}</p>`:''}${familyHTML(c)}${jurisdictionStatusHTML(c)}${countryContext?`<p class="jurisdiction-intro">${escapeHTML(countryContext)}</p>`:''}${choices.length?`<label class="jurisdiction" for="subdivision">${t('selectJurisdiction')} <span class="jurisdiction-total">(${choices.length+1})</span></label><select class="sub-select" id="subdivision"><option value="${parent.id}" ${parent.id===c.id?'selected':''}>${escapeHTML(label(parent))} — ${t('overview')}</option>${choices.map(s=>`<option value="${s.id}" ${s.id===c.id?'selected':''}>${escapeHTML(label(s))}</option>`).join('')}</select>`:''}${c.legalBasis?`<details class="legal-basis"><summary>${t('whySplit')}</summary><p>${escapeHTML(c.legalBasisLabels?.[state.language]||'')}</p><a href="${safeLink(c.legalBasis.url)}" target="_blank" rel="noopener noreferrer">${t('familySources')} ↗</a></details>`:''}</div><div class="detail-documents">${inventoryHTML(c)}${c.isOverview?`<div class="jurisdiction-links"><h3>${t('regions')}</h3>${choices.map(s=>`<button data-entry="${s.id}">${escapeHTML(label(s))}<span>↗</span></button>`).join('')}</div>`:''}${c.relatedIds?.length?`<div class="jurisdiction-links"><h3>${t('otherSystems')}</h3>${c.relatedIds.map(id=>`<button data-entry="${id}">${escapeHTML(label(getEntry(id)))}<span>↗</span></button>`).join('')}</div>`:''}</div>`;
  $('#detail').scrollTop=0;
 }
 const comparisonPickers=$$('.comparison-picker');
@@ -289,15 +287,23 @@ function comparisonFromURL(params){
  });
 }
 function renderLegend(){
- const descriptions={civil:'familyCivilDesc',common:'familyCommonDesc',mixed:'familyMixedDesc',islamic:'familyIslamicDesc',customary:'familyCustomaryDesc',canon:'familyCanonDesc',hindu:'familyHinduDesc',buddhist:'familyBuddhistDesc',jewish:'familyJewishDesc',uncertain:'familyUncertainDesc'};
  const legendIds=[...Object.keys(familyKeys),'jewish','hindu','buddhist'];
  const legendLabel=id=>familyKeys[id]?t(familyKeys[id]):componentLabel(id);
  $('#familyLegend').innerHTML=legendIds.map(id=>`<div class="legend-item" style="${paletteStyle(id==='mixed'?{family:{family:'mixed',components:['civil','common']}}:{family:{family:id,components:[id]}})}"><i aria-hidden="true"></i><div><strong>${legendLabel(id)}</strong></div></div>`).join('');
- $('#familyDefinitions').innerHTML=legendIds.map(id=>`<p><strong>${legendLabel(id)}.</strong> ${t(descriptions[id])}</p>`).join('');
- const {methodology,sources}=state.familyData;
+ const {methodology,sources,definitions}=state.familyData;
+ const sourceIndex=new Map(sources.map(source=>[source.id,source]));
+ $('#familyDefinitions').innerHTML=Object.keys(definitions).map(id=>{
+  const definition=definitions[id];
+  const citations=definition.sourceIds.map(sourceId=>{
+   const source=sourceIndex.get(sourceId);
+   const title=source.shortTitle?.[state.language]||source.title;
+   return `<a href="${safeLink(source.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(title)}</a>`;
+  }).join(' · ');
+  return `<p><strong>${escapeHTML(legendLabel(id))}.</strong> ${escapeHTML(definition[state.language])}${citations?` <small class="family-definition-sources">${citations}</small>`:''}</p>`;
+ }).join('');
  const references=methodology.references.map(id=>sources.find(source=>source.id===id));
- $('#classificationSources').innerHTML=references.map(source=>
-  `<p><a href="${safeLink(source.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)}</a>${source.copyright?` · ${escapeHTML(source.copyright)}`:''} · <a href="${safeLink(source.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.license)}</a></p>`
+ $('#classificationSources').innerHTML=`<p>${familyEvidenceLink()}</p>`+references.map(source=>
+  `<p><a href="${safeLink(source.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)}</a>${source.copyright?` · ${escapeHTML(source.copyright)}`:''} · <a href="${safeLink(source.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.license)}</a></p>`
  ).join('')+`<p>${t('familyAdaptation')} <a href="${safeLink(methodology.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(methodology.license)}</a></p>`;
 }
 function pathHTML(f,{cluster=false}={}){
@@ -456,7 +462,7 @@ function updateCamera(){updateHatchTransform();$('#worldMap').setAttribute('view
 function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),scale=state.zoom/next;const[x,y,w,h]=state.camera;state.camera=[x+w*(1-scale)/2,y+h*(1-scale)/2,w*scale,h*scale];state.zoom=next;updateCamera();}
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
- const getJSON=f=>fetch(f+'?v=20261207-ru-commerce').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
+ const getJSON=f=>fetch(f+'?v=20261208-slim-cards').then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
  [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json'),getJSON('families.json')]);
  state.countries=state.entries.filter(entry=>!entry.parentId);
  state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;

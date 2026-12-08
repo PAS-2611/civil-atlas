@@ -60,7 +60,7 @@
 @media(min-width:1600px){.map-layout{grid-template-columns:minmax(0,1fr) 400px}.detail{max-height:550px}}
 @media(max-width:760px){.map-explainer{padding:13px 14px 8px}.legend-heading{margin-bottom:10px}.legend-heading h2{font-size:20px;margin:0}.family-legend{gap:9px 12px}.legend-item strong{font-size:11px}.map-note-controls{gap:2px 15px;margin-top:8px}.map-note-toggle{font-size:11px}.detail{max-height:600px}.source-details>summary{min-height:28px;display:list-item;align-content:center}.source-item .document-description{font-size:12px}.search-row select{font-size:11px;height:38px;max-width:100%}.act-area>summary{font-size:12px}.document-group>summary{font-size:14px}.map-note-panel,.family-definitions p{font-size:12px}}
 
-.non-un-group{border-top:1px solid var(--border);padding-top:23px}.non-un-group .continent-heading{font-size:24px;line-height:1.35;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}.catalog-group-note{font-size:12px;line-height:1.7;color:#77846e;max-width:950px;margin:0 0 15px}.country-root .jurisdiction-status-label{display:inline-block;margin-top:7px;background:#eef2e7;border-radius:3px;padding:3px 6px;color:#5f7552;font-size:10px;line-height:1.5}.jurisdiction-status,.legislation-structure{font-size:11px;line-height:1.7;color:#718267;margin:10px 0;padding:8px 0;border-top:1px solid #e2e8d9}.jurisdiction-status summary,.legislation-structure summary{cursor:pointer;color:#5d794d}.jurisdiction-status p,.legislation-structure p{font-size:12px;line-height:1.7;margin:8px 0}.jurisdiction-status a,.structure-references a{display:block;font-size:11px;line-height:1.6;color:#587749;text-decoration:underline;text-underline-offset:2px;margin:5px 0;overflow-wrap:anywhere}.legislation-structure small{display:block;font-size:10px;color:#8a957e;margin-top:8px}.map-catalog-notice{position:absolute;left:18px;top:50px;max-width:min(310px,calc(100% - 72px));padding:12px 14px;background:#fafcf4ed;border:1px solid #d7e1cb;border-radius:5px;color:#62765a;font-size:12px;line-height:1.6;box-shadow:0 3px 12px #253e2910;pointer-events:none;z-index:2}
+.non-un-group{border-top:1px solid var(--border);padding-top:23px}.non-un-group .continent-heading{font-size:24px;line-height:1.35;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}.catalog-group-note{font-size:12px;line-height:1.7;color:#77846e;max-width:950px;margin:0 0 15px}.country-root .jurisdiction-status-label{display:inline-block;margin-top:7px;background:#eef2e7;border-radius:3px;padding:3px 6px;color:#5f7552;font-size:10px;line-height:1.5}.jurisdiction-status{font-size:11px;line-height:1.7;color:#718267;margin:10px 0;padding:8px 0;border-top:1px solid #e2e8d9}.jurisdiction-status summary{cursor:pointer;color:#5d794d}.jurisdiction-status p{font-size:12px;line-height:1.7;margin:8px 0}.jurisdiction-status a{display:block;font-size:11px;line-height:1.6;color:#587749;text-decoration:underline;text-underline-offset:2px;margin:5px 0;overflow-wrap:anywhere}.map-catalog-notice{position:absolute;left:18px;top:50px;max-width:min(310px,calc(100% - 72px));padding:12px 14px;background:#fafcf4ed;border:1px solid #d7e1cb;border-radius:5px;color:#62765a;font-size:12px;line-height:1.6;box-shadow:0 3px 12px #253e2910;pointer-events:none;z-index:2}
 @media(max-width:760px){.non-un-group .continent-heading{font-size:22px}.catalog-group-note{font-size:12px}.map-catalog-notice{left:12px;top:40px;font-size:11px;padding:9px 11px}.filter-row button{font-size:10px}}
 
 /* The coverage total expands into mutually exclusive catalog categories. */
@@ -329,10 +329,8 @@ summary:focus-visible {
 .family-details .family-badge,
 .family-details p,
 .family-source-links,
-.legislation-structure summary,
 .jurisdiction-status summary{ font-size: .875rem; color: var(--muted); }
 .family-source-links a,
-.structure-references a,
 .jurisdiction-status a{ font-size: .8125rem; color: var(--green); }
 
 .jurisdiction { font-size: .875rem; color: var(--ink); }
@@ -377,7 +375,6 @@ summary:focus-visible {
 .source-link:hover .document-title { text-decoration: underline; text-underline-offset: 3px; }
 .source-kind { color: var(--muted); font-size: .72rem; }
 .source-item .document-description,
-.legislation-structure p,
 .jurisdiction-status p{ color: var(--muted); font-size: .875rem; line-height: 1.55; }
 .source-details > summary {
   color: var(--green);
@@ -404,19 +401,6 @@ summary:focus-visible {
 .health-orange { background: #a96a1e; }
 .health-red { background: #ab514b; }
 .jurisdiction-links button { font-size: .875rem; min-height: 40px; }
-.legislation-structure {
-  background: #f5f8f2;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 8px 11px;
-}
-.legislation-structure summary { color: var(--green); padding: 2px 0; }
-.structure-references {
-  border-top: 1px solid var(--border);
-  margin-top: 10px;
-  padding-top: 4px;
-}
-.legislation-structure small { color: var(--muted); font-size: .75rem; }
 
 .map-explainer {
   background: #f7faf4;
@@ -822,8 +806,7 @@ body[data-view="list"] .workspace { margin-top: 16px; }
 .jurisdiction-total { color: var(--muted); font-weight: normal; }
 .detail h2 { font-size: clamp(1.95rem, 4vw, 3.05rem); line-height: 1.07; }
 .detail-top { margin-bottom: 5px; }
-.detail .family-details,
-.detail .legislation-structure {
+.detail .family-details {
   background: transparent;
   border: 0;
   border-top: 1px solid var(--border);
@@ -1077,3 +1060,85 @@ footer.wrap { border-top: 1px solid var(--border); }
     min-height: clamp(128px, calc(100dvh - 192px), 280px);
   }
 }
+
+.family-definition-sources {
+  display: block;
+  margin-top: .2rem;
+  font-size: .82rem;
+}
+.family-definition-sources a,
+.family-evidence a {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
+.family-evidence {
+  max-width: 60rem;
+  padding-block: 2rem 4rem;
+}
+.family-evidence h1 {
+  margin: 1.15rem 0 .65rem;
+  font: normal clamp(1.8rem, 5vw, 2.8rem)/1.13 Georgia, serif;
+}
+.family-evidence p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.family-evidence header p { max-width: 43rem; }
+.evidence-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1.25rem;
+  margin: 1.4rem 0 .7rem;
+}
+.evidence-controls input[type="search"] {
+  width: min(100%, 22rem);
+  padding: .65rem .75rem;
+  font: inherit;
+  background: var(--white);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: .25rem;
+}
+.evidence-controls label {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+#evidenceCount, #evidenceLicense {
+  margin: .7rem 0;
+  font-size: .875rem;
+}
+.evidence-entry {
+  border-top: 1px solid var(--border);
+  scroll-margin-block-start: 1rem;
+}
+.evidence-entry:last-child { border-bottom: 1px solid var(--border); }
+.evidence-entry summary {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) auto;
+  align-items: baseline;
+  gap: .75rem;
+  padding: .8rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+.evidence-entry summary::-webkit-details-marker { display: none; }
+.evidence-entry summary::after { content: '+'; }
+.evidence-entry[open] summary::after { content: '−'; }
+.evidence-entry summary span { font-size: .875rem; }
+.evidence-body {
+  padding: 0 1.35rem 1rem 0;
+}
+.evidence-body > :is(p, ul) { margin: 0 0 .6rem; }
+.evidence-body .evidence-basis,
+.evidence-body .evidence-difference,
+.evidence-body small {
+  font-size: .875rem;
+}
+.evidence-body ul { padding-inline-start: 1.2rem; }
+.evidence-body li + li { margin-top: .35rem; }
+.evidence-body small { display: block; }
+.evidence-atlas-link { font-size: .875rem; }

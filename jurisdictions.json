@@ -674,18 +674,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданский кодекс регулирует имущество, обязательства и наследование. К семейным и трудовым отношениям гражданское законодательство применяется, если специальные законы не устанавливают иные правила. Права и обязанности опекунов и попечителей определяет Семейный кодекс.",
-        "en": "The Civil Code covers property, obligations and succession. Civil law applies to family and employment relations where specific legislation does not provide otherwise. The Family Code sets out the rights and duties of guardians and curators."
-      },
-      "references": [
-        {
-          "title": "Հայաստանի Հանրապետության քաղաքացիական օրենսգիրք",
-          "url": "https://www.arlis.am/hy/acts/233594"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.arlis.am/hy/acts/233594",
@@ -780,22 +768,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Единого гражданского кодекса Австралии нет: частноправовые вопросы регулируют common law и отдельные федеральные, штатные и территориальные акты. Например, федеральное корпоративное законодательство применяется в своей сфере, а вопросы имущества и завещаний требуют обращения к законодательству штата или территории.",
-        "en": "Australia has no single civil code: private-law matters are governed by common law and separate Commonwealth, state and territory statutes. Federal company legislation governs its own field, while property and wills require state or territory legislation."
-      },
-      "references": [
-        {
-          "title": "The legal system — National Library of Australia",
-          "url": "https://www.library.gov.au/research/research-guides-0/australian-legislation-research-guide/legal-system"
-        },
-        {
-          "title": "Corporations Act 2001",
-          "url": "https://www.legislation.gov.au/C2004A00818/latest/text"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legislation.gov.au/",
@@ -2329,22 +2301,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданский кодекс содержит общие правила о лицах, имуществе и обязательствах. К семейным и трудовым отношениям нормы гражданского законодательства применяются, если специальные законы не устанавливают иные правила (ст. 2).",
-        "en": "The Civil Code sets out general rules on persons, property and obligations. Under Article 2, civil legislation applies to family and employment relations where specific legislation does not provide otherwise."
-      },
-      "references": [
-        {
-          "title": "Azərbaycan Respublikasının Mülki Məcəlləsi",
-          "url": "https://frameworks.e-qanun.az/46/f_46944.html"
-        },
-        {
-          "title": "Azərbaycan Respublikası Mülki Məcəlləsinin təsdiq edilməsi haqqında qanun",
-          "url": "https://frameworks.e-qanun.az/0/c_f_1.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://frameworks.e-qanun.az/0/c_f_1.html",
@@ -2506,14 +2462,18 @@
     "family": {
       "family": "mixed",
       "components": [
+        "civil",
         "islamic",
         "common",
-        "civil"
+        "customary"
       ],
       "sourceIds": [
+        "bh-civil-law",
         "fb-bh"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Основа частноправового регулирования — Гражданский кодекс. Его статья 1 предписывает обращаться к обычаю при отсутствии применимой нормы закона. Factbook отмечает также исламскую и английскую традиции.",
+      "noteEn": "The Civil Code is the basis of private law. Article 1 directs judges to apply custom where no statutory provision applies. Factbook also identifies Islamic and English legal traditions."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -2577,14 +2537,16 @@
       "family": "mixed",
       "components": [
         "common",
-        "islamic"
+        "islamic",
+        "hindu"
       ],
       "sourceIds": [
+        "bd-family-law",
         "bd-personal",
         "fb-bd"
       ],
-      "note": "Закон предусматривает применение мусульманского личного права, в частности в ряде семейных и наследственных отношений.",
-      "noteEn": "The Act provides for Muslim personal law in certain family and succession matters.",
+      "note": "Общее право и законодательство действуют наряду с мусульманским и индусским личным правом. Справка GOV.UK отдельно подтверждает применение индусского семейного права. Упоминание буддистов в архивном профиле относится к сфере действия индусского личного права.",
+      "noteEn": "Common law and legislation coexist with Muslim and Hindu personal law. GOV.UK guidance independently confirms that Hindu family law applies. The archived profile mentions Buddhists in describing the scope of Hindu personal law.",
       "classificationBasis": "editorial-reading"
     },
     "legalBasisLabels": null,
@@ -3183,7 +3145,8 @@
         "buddhist"
       ],
       "sourceIds": [
-        "fb-bt"
+        "fb-bt",
+        "bt-constitution"
       ],
       "classificationBasis": "editorial-reading"
     },
@@ -3249,12 +3212,15 @@
       "family": "mixed",
       "components": [
         "civil",
-        "canon"
+        "customary"
       ],
       "sourceIds": [
+        "bo-constitution",
         "fb-bo"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Континентальная традиция служит основой. В статьях 179 и 190–192 Конституция признаёт юрисдикцию коренных народов и применение их собственных норм. Factbook упоминает каноническое право среди исторических влияний; самостоятельное действующее регулирование частного права этим не подтверждается.",
+      "noteEn": "Civil law is the foundation. Articles 179 and 190–192 of the Constitution recognize Indigenous jurisdiction and the application of its own norms. Factbook lists canon law among historical influences; that description does not establish a separate body of current private law."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -4654,7 +4620,8 @@
       ],
       "sourceIds": [
         "ca-justice",
-        "bogdanovskaya"
+        "bogdanovskaya",
+        "merzlyakova"
       ],
       "note": "Частное право Квебека опирается на континентальную традицию. В остальных провинциях и территориях действует общее право.",
       "noteEn": "Québec private law follows the civil law tradition. The other provinces and territories follow common law.",
@@ -4668,22 +4635,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Частное право Канады зависит от провинции или территории. В Квебеке его основой служит гражданское право, в остальных провинциях и территориях — common law и местные законы. Федеральные акты действуют в своей сфере и не заменяют провинциальные нормы об имуществе, договорах и ответственности.",
-        "en": "Canadian private law depends on the province or territory. Quebec uses civil law; the other provinces and territories use common law and local statutes. Federal Acts govern their own subject areas and do not replace provincial rules on property, contracts and liability."
-      },
-      "references": [
-        {
-          "title": "The Fundamentals of Bijuralism",
-          "url": "https://canada.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html"
-        },
-        {
-          "title": "Canada Business Corporations Act",
-          "url": "https://laws-lois.justice.gc.ca/eng/acts/C-44/"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://laws-lois.justice.gc.ca/eng/",
@@ -4953,34 +4904,6 @@
           "classificationBasis": "editorial-reading"
         },
         "mapAvailable": true,
-        "legalStructure": {
-          "summary": {
-            "ru": "Гражданский кодекс Квебека — основа общего частного права провинции; он применяется вместе со специальными провинциальными и применимыми федеральными законами. Он не является гражданским кодексом всей Канады. Трудовые стандарты, коллективные трудовые отношения и компании регулируются также отдельными актами.",
-            "en": "The Civil Code of Québec is the province’s general private-law foundation, supplemented by specific provincial and applicable federal legislation. It is not a civil code for all Canada. Separate Acts also govern employment standards, collective labour relations and companies."
-          },
-          "references": [
-            {
-              "title": "The Fundamentals of Bijuralism",
-              "url": "https://canada.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html"
-            },
-            {
-              "title": "Civil Code of Québec",
-              "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991"
-            },
-            {
-              "title": "Act respecting labour standards",
-              "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1"
-            },
-            {
-              "title": "Labour Code",
-              "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-27"
-            },
-            {
-              "title": "Business Corporations Act",
-              "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1?cible=&langCont=en"
-            }
-          ]
-        },
         "sources": [
           {
             "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991",
@@ -6061,34 +5984,6 @@
     },
     "relatedIds": [],
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданский кодекс Квебека — основа общего частного права провинции; он применяется вместе со специальными провинциальными и применимыми федеральными законами. Он не является гражданским кодексом всей Канады. Трудовые стандарты, коллективные трудовые отношения и компании регулируются также отдельными актами.",
-        "en": "The Civil Code of Québec is the province’s general private-law foundation, supplemented by specific provincial and applicable federal legislation. It is not a civil code for all Canada. Separate Acts also govern employment standards, collective labour relations and companies."
-      },
-      "references": [
-        {
-          "title": "The Fundamentals of Bijuralism",
-          "url": "https://canada.justice.gc.ca/eng/csj-sjc/harmonization/services_information/fundamentals-fondements.html"
-        },
-        {
-          "title": "Civil Code of Québec",
-          "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991"
-        },
-        {
-          "title": "Act respecting labour standards",
-          "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1"
-        },
-        {
-          "title": "Labour Code",
-          "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-27"
-        },
-        {
-          "title": "Business Corporations Act",
-          "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-31.1?cible=&langCont=en"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991",
@@ -8208,13 +8103,16 @@
     "family": {
       "family": "mixed",
       "components": [
-        "civil",
-        "common"
+        "common",
+        "civil"
       ],
       "sourceIds": [
+        "cy-justice",
         "fb-cy"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Заливка показывает общее право. Европейский портал электронного правосудия описывает английскую основу судебной системы и применение принципов общего права и права справедливости. Континентальная составляющая показана по страновому профилю.",
+      "noteEn": "The fill shows common law. The European e-Justice Portal describes the English foundation of the judicial system and the application of common law and equity. The country profile identifies a civil-law component."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -8886,6 +8784,7 @@
         "islamic"
       ],
       "sourceIds": [
+        "syukiyainen",
         "fb-eg",
         "chirkin"
       ],
@@ -9267,14 +9166,17 @@
     "family": {
       "family": "mixed",
       "components": [
-        "common",
         "civil",
         "customary"
       ],
       "sourceIds": [
+        "sz-judiciary",
+        "sz-research",
         "fb-sz"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Судебная власть Эсватини выделяет романо-голландское право и обычное право свази. Статья 252 Конституции называет романо-голландское право общим правом страны. В этом контексте «common law» обозначает действующее романо-голландское право.",
+      "noteEn": "Eswatini’s judiciary identifies Roman-Dutch law and Swazi customary law. Section 252 of the Constitution calls the received Roman-Dutch rules the common law of Eswatini. In this context “common law” refers to the Roman-Dutch tradition."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -9486,30 +9388,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "В Финляндии правила об имущественных сделках и о купле-продаже закреплены в отдельных законах. Брак и наследование тоже регулируются отдельными актами.",
-        "en": "Finland has separate statutes for property transactions and the sale of goods. Marriage and succession are also governed by their own statutes."
-      },
-      "references": [
-        {
-          "title": "Laki varallisuusoikeudellisista oikeustoimista",
-          "url": "https://www.finlex.fi/fi/lainsaadanto/1929/228"
-        },
-        {
-          "title": "Kauppalaki",
-          "url": "https://www.finlex.fi/fi/lainsaadanto/1987/355"
-        },
-        {
-          "title": "Avioliittolaki",
-          "url": "https://www.finlex.fi/fi/lainsaadanto/1929/234"
-        },
-        {
-          "title": "Perintökaari",
-          "url": "https://www.finlex.fi/fi/lainsaadanto/1965/40"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.finlex.fi/en",
@@ -9686,6 +9564,7 @@
         "civil"
       ],
       "sourceIds": [
+        "merzlyakova",
         "fb-fr"
       ],
       "classificationBasis": "editorial-reading"
@@ -9695,34 +9574,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Code civil содержит нормы о лицах, семье, имуществе и обязательствах. Для торговли, труда и защиты потребителей действуют отдельные кодексы.\n\nCode de l’action sociale et des familles посвящён социальной поддержке и защите семьи.",
-        "en": "The Code civil covers persons, family, property and obligations. Separate codes cover commerce, employment and consumer protection.\n\nThe Code de l’action sociale et des familles covers social support and protection of families."
-      },
-      "references": [
-        {
-          "title": "Code civil",
-          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
-        },
-        {
-          "title": "Code de commerce",
-          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379/"
-        },
-        {
-          "title": "Code du travail",
-          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
-        },
-        {
-          "title": "Code de la consommation",
-          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/"
-        },
-        {
-          "title": "Code de l'action sociale et des familles",
-          "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074069/"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/",
@@ -10088,18 +9939,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Единый Гражданский кодекс включает имущественные, семейные и личные неимущественные отношения. По статьям 1–2 он действует вместе с другими частноправовыми актами в рамках Конституции; семейное право не следует искать только в отдельном семейном кодексе.",
-        "en": "One Civil Code covers property, family and personal non-property relations. Articles 1–2 place it alongside other private-law statutes under the Constitution; family law should not be sought only in a separate family code."
-      },
-      "references": [
-        {
-          "title": "საქართველოს სამოქალაქო კოდექსი",
-          "url": "https://matsne.gov.ge/ka/document/view/31702"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://matsne.gov.ge/en/document/view/31702",
@@ -10186,6 +10025,7 @@
         "civil"
       ],
       "sourceIds": [
+        "merzlyakova",
         "fb-de"
       ],
       "classificationBasis": "editorial-reading"
@@ -10195,26 +10035,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданское уложение (BGB) охватывает общие положения, обязательства, вещные права, семью и наследование.\n\nТорговые, корпоративные и трудовые вопросы регулируются также отдельными законами, среди которых Торговое уложение (HGB).",
-        "en": "The Civil Code (BGB) covers general provisions, obligations, property rights, family and succession.\n\nSeparate statutes also govern commercial, company and employment matters, including the Commercial Code (HGB)."
-      },
-      "references": [
-        {
-          "title": "Bürgerliches Gesetzbuch",
-          "url": "https://www.gesetze-im-internet.de/bgb/BJNR001950896.html"
-        },
-        {
-          "title": "Handelsgesetzbuch",
-          "url": "https://www.gesetze-im-internet.de/hgb/"
-        },
-        {
-          "title": "Kündigungsschutzgesetz",
-          "url": "https://www.gesetze-im-internet.de/kschg/"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.gesetze-im-internet.de/bgb/BJNR001950896.html",
@@ -10877,13 +10697,16 @@
     "family": {
       "family": "mixed",
       "components": [
-        "civil",
-        "common"
+        "common",
+        "civil"
       ],
       "sourceIds": [
+        "gy-civil-law",
         "fb-gy"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Статья 3 Civil Law of Guyana Act закрепляет английское общее право как общее правило. Закон также сохраняет ряд положений и прав, восходящих к романо-голландскому праву.",
+      "noteEn": "Section 3 of the Civil Law of Guyana Act adopts English common law as the general rule. The Act also preserves certain provisions and rights derived from Roman-Dutch law."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -11353,13 +11176,16 @@
       "components": [
         "common",
         "hindu",
-        "islamic"
+        "islamic",
+        "civil"
       ],
       "sourceIds": [
-        "bogdanovskaya"
+        "pchelintseva",
+        "bogdanovskaya",
+        "hindu-marriage"
       ],
-      "note": "Прецедентная традиция сочетается с религиозными нормами личного статуса. См. с. 84.",
-      "noteEn": "The common law tradition coexists with religious personal law. See p. 84.",
+      "note": "Общее право сочетается с индусским и исламским регулированием личного статуса и континентальными институтами; правопорядок Гоа показан отдельно.",
+      "noteEn": "Common law coexists with Hindu and Islamic personal law and civil-law institutions. Goa’s jurisdiction is also shown separately.",
       "classificationBasis": "editorial-reading"
     },
     "legalBasisLabels": {
@@ -11370,26 +11196,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Единого гражданского кодекса для всей Индии нет. Общие договорные вопросы и личные/семейные отношения регулируются разными актами и применимыми персональными режимами; важны также различия штатов. Кодекс Уттаракханда и исторический кодекс Гоа нельзя выдавать за общенациональный действующий текст.",
-        "en": "India has no single nationwide civil code. General contract matters and personal or family relations are governed by different statutes and applicable personal-law regimes, with state differences also relevant. Uttarakhand’s code and Goa’s historical code must not be presented as a current nationwide text."
-      },
-      "references": [
-        {
-          "title": "Indian Contract Act, 1872",
-          "url": "https://www.indiacode.nic.in/handle/123456789/2187"
-        },
-        {
-          "title": "Uttarakhand — official amendments and government orders",
-          "url": "https://ucc.uk.gov.in/government-orders"
-        },
-        {
-          "title": "Hindu Succession Act, 1956 — official catalogue",
-          "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1713?view_type=browse"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
@@ -11460,6 +11266,7 @@
             "common"
           ],
           "sourceIds": [
+            "pchelintseva",
             "ga-code",
             "bogdanovskaya"
           ],
@@ -11547,7 +11354,8 @@
           ],
           "sourceIds": [
             "bogdanovskaya",
-            "uk-ucc"
+            "uk-ucc",
+            "pchelintseva"
           ],
           "note": "Общая традиция Индии сохраняется. Для части семейных и наследственных отношений штат ввёл собственное регулирование.",
           "noteEn": "India’s common law tradition continues. The state has its own enactment covering certain family and succession matters.",
@@ -11670,6 +11478,7 @@
         "common"
       ],
       "sourceIds": [
+        "pchelintseva",
         "ga-code",
         "bogdanovskaya"
       ],
@@ -11772,7 +11581,8 @@
       ],
       "sourceIds": [
         "bogdanovskaya",
-        "uk-ucc"
+        "uk-ucc",
+        "pchelintseva"
       ],
       "note": "Общая традиция Индии сохраняется. Для части семейных и наследственных отношений штат ввёл собственное регулирование.",
       "noteEn": "India’s common law tradition continues. The state has its own enactment covering certain family and succession matters.",
@@ -12188,22 +11998,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Наследование и сделки с недвижимостью регулируются отдельными законами. Комиссия по реформе права публикует их сводные тексты, а официальные первоначальные публикации доступны в Irish Statute Book.",
-        "en": "Succession and land transactions are governed by separate statutes. The Law Reform Commission publishes revised texts, and the original Acts are available in the Irish Statute Book."
-      },
-      "references": [
-        {
-          "title": "Succession Act 1965",
-          "url": "https://revisedacts.lawreform.ie/eli/1965/act/27/revised/en/html"
-        },
-        {
-          "title": "Land and Conveyancing Law Reform Act 2009",
-          "url": "https://revisedacts.lawreform.ie/eli/2009/act/27/revised/en/html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.irishstatutebook.ie/",
@@ -12368,10 +12162,15 @@
         "civil"
       ],
       "sourceIds": [
+        "il-rivlin",
         "bogdanovskaya",
-        "fb-il"
+        "fb-il",
+        "loc-israel",
+        "israel-codification"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Factbook указывает общее право и религиозные правила личного статуса. Э. Ривлин в McGill Law Journal подтверждает также континентальное влияние в частном праве. На карте эти традиции показаны вместе.",
+      "noteEn": "Factbook identifies common law and religious personal-status rules. E. Rivlin in the McGill Law Journal also documents civil-law influence in private law. The map shows these traditions together."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -12573,6 +12372,7 @@
         "civil"
       ],
       "sourceIds": [
+        "burmistrova",
         "fb-jp"
       ],
       "classificationBasis": "editorial-reading"
@@ -12582,22 +12382,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданский кодекс охватывает вещные права, обязательства, семейные отношения и наследование. С 1 апреля 2026 года изменились в том числе правила о родительских правах после развода.",
-        "en": "The Civil Code covers property rights, obligations, family and succession. Rules on parental authority after divorce were among the provisions amended with effect from 1 April 2026."
-      },
-      "references": [
-        {
-          "title": "民法 · e-Gov",
-          "url": "https://laws.e-gov.go.jp/law/129AC0000000089"
-        },
-        {
-          "title": "父母の離婚後等の子の養育に関する民法等の改正",
-          "url": "https://www.moj.go.jp/MINJI/minji07_00357.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://laws.e-gov.go.jp/law/129AC0000000089",
@@ -12747,22 +12531,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Общая часть ГК содержит общие положения, нормы о вещных правах и общие правила об обязательствах.\n\nОсобенная часть посвящена отдельным видам обязательств, интеллектуальной собственности, наследованию и международному частному праву.",
-        "en": "The General Part sets out the basic rules, property rights and general rules on obligations.\n\nThe Special Part covers specific obligations, intellectual property, succession and private international law."
-      },
-      "references": [
-        {
-          "title": "ГК Казахстана · Общая часть",
-          "url": "https://old.adilet.zan.kz/rus/docs/K940001000_/info"
-        },
-        {
-          "title": "ГК Казахстана · Особенная часть",
-          "url": "https://adilet.zan.kz/rus/docs/K990000409_"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://adilet.zan.kz/rus/docs/K940001000_",
@@ -13215,15 +12983,18 @@
     "family": {
       "family": "mixed",
       "components": [
-        "common",
         "civil",
-        "islamic"
+        "islamic",
+        "common"
       ],
       "sourceIds": [
+        "kw-oecd",
         "fb-kw",
         "chirkin"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "По обзору Глобального форума ОЭСР, основа права Кувейта — континентальная, с французской и египетской кодификацией. Исламские принципы и элементы английского общего права показаны штриховкой.",
+      "noteEn": "The OECD Global Forum describes Kuwait as a civil-law system with French and Egyptian influences. The hatching shows Islamic principles and elements of English common law."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -13484,22 +13255,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Civillikums состоит из введения и четырёх частей: семейное, наследственное, вещное и обязательственное право. Это части одного закона. Общая латышская публикация объединяет текст, а отдельные публикации частей дают более подробную историю редакций.",
-        "en": "The Civillikums comprises an introduction and four parts: family, inheritance, property and obligations. They are parts of one statute. The combined Latvian publication brings the text together; individual part publications provide fuller version histories."
-      },
-      "references": [
-        {
-          "title": "Civillikums",
-          "url": "https://likumi.lv/ta/id/225418-civillikums"
-        },
-        {
-          "title": "The Civil Law — outdated English translation",
-          "url": "https://likumi.lv/ta/en/en/id/225418-the-civil-law"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://likumi.lv/ta/en/en/id/225418-the-civil-law",
@@ -13836,13 +13591,17 @@
       "components": [
         "civil",
         "islamic",
-        "canon",
-        "jewish"
+        "canon"
       ],
       "sourceIds": [
+        "lb-personal-status",
+        "lb-euaa",
+        "lb-hrw",
         "fb-lb"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Основа — континентальное право. Мусульманские и христианские религиозные нормы действуют в вопросах личного статуса. Для еврейской общины такая компетенция предусмотрена законом, её современное применение требует уточнения.",
+      "noteEn": "Civil law is the foundation. Muslim and Christian religious rules apply in matters of personal status. The law provides jurisdiction for the Jewish community; its current application needs further verification."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -13916,12 +13675,16 @@
       "family": "mixed",
       "components": [
         "civil",
-        "common"
+        "common",
+        "customary"
       ],
       "sourceIds": [
+        "ls-oecd",
         "fb-ls"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Обзор ОЭСР подтверждает, что наряду с романо-голландской и английской традициями в местных судах применяется обычное право басото. В архивном описании указаны только первые две составляющие.",
+      "noteEn": "The OECD review confirms that local courts apply Basotho customary law alongside Roman-Dutch and English traditions. The archived description lists only the first two traditions."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -14053,7 +13816,9 @@
     "family": {
       "family": "uncertain",
       "components": [],
-      "sourceIds": [],
+      "sourceIds": [
+        "syukiyainen"
+      ],
       "note": "Сведений для уверенного определения состава правовых традиций пока недостаточно.",
       "noteEn": "Evidence is currently insufficient to establish the combination of legal traditions.",
       "classificationBasis": "unclassified"
@@ -15047,22 +14812,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Федеральный гражданский кодекс применяется по всей стране в делах федеральной компетенции (ст. 1). Местные гражданские дела регулируют кодексы штатов и города Мехико.",
-        "en": "The Federal Civil Code applies throughout Mexico in matters of federal jurisdiction (Article 1). State codes and the Mexico City code govern local civil matters."
-      },
-      "references": [
-        {
-          "title": "Código Civil Federal, artículo 1",
-          "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf"
-        },
-        {
-          "title": "Marco Legal de la Ciudad de México",
-          "url": "https://congresocdmx.gob.mx/archivos/articulos/marco-legal-cdmx-107-2.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CCF.pdf",
@@ -21353,18 +21102,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Кодекс обязательств и договоров содержит общие правила о сделках, договорах и ответственности. Вещные права регулирует отдельный Кодекс вещных прав (Закон № 39.08).",
-        "en": "The Code of Obligations and Contracts sets out general rules on transactions, contracts and liability. Real rights are covered by the separate Code of Real Rights (Act No. 39.08)."
-      },
-      "references": [
-        {
-          "title": "القانون المدني · Adala",
-          "url": "https://adala.justice.gov.ma/resources/1052"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://adala.justice.gov.ma/api/uploads/2026/07/29/%D8%B8%D9%87%D9%8A%D8%B1%20%D8%A8%D9%85%D8%AB%D8%A7%D8%A8%D8%A9%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF%20%D8%B5%D9%8A%D8%BA%D8%A9%20%D9%85%D8%AD%D9%8A%D9%86%D8%A9-1785316295256.pdf",
@@ -21838,26 +21575,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "В европейской части Нидерландов Гражданский кодекс опубликован по книгам. Книга 1 посвящена лицам и семье, книга 6 — общим правилам об обязательствах.\n\nНа Бонайре, Синт-Эстатиусе и Сабе действует отдельный Burgerlijk Wetboek BES.",
-        "en": "The Civil Code for the European Netherlands is published in books. Book 1 covers persons and family, and Book 6 sets out general rules on obligations.\n\nBonaire, Sint Eustatius and Saba have a separate Civil Code, the Burgerlijk Wetboek BES."
-      },
-      "references": [
-        {
-          "title": "Burgerlijk Wetboek Boek 1",
-          "url": "https://wetten.overheid.nl/BWBR0002656/"
-        },
-        {
-          "title": "Burgerlijk Wetboek Boek 6",
-          "url": "https://wetten.overheid.nl/BWBR0005289/"
-        },
-        {
-          "title": "Staatsblad 2024, 133 · Burgerlijk Wetboek BES",
-          "url": "https://zoek.officielebekendmakingen.nl/stb-2024-133.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://wetten.overheid.nl/BWBR0002656/",
@@ -22762,9 +22479,12 @@
         "civil"
       ],
       "sourceIds": [
+        "no-bar",
         "fb-no"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Архивный профиль называет систему смешанной. Норвежская адвокатская ассоциация относит Норвегию к континентальному праву: главным источником служит законодательство, а судебная практика используется при его толковании. Заливка следует этому описанию.",
+      "noteEn": "The archived profile describes a mixed system. The Norwegian Bar Association classifies Norway as civil law: legislation is the main source and precedent guides its interpretation. The map follows the latter description."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -23802,6 +23522,8 @@
         "civil"
       ],
       "sourceIds": [
+        "filonov",
+        "boldysh",
         "fb-ru"
       ],
       "classificationBasis": "editorial-reading"
@@ -23811,30 +23533,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "ГК состоит из четырёх частей. Первая содержит общие положения, нормы о вещных правах и общие правила об обязательствах. Вторая посвящена отдельным видам обязательств, третья — наследованию и международному частному праву, четвёртая — интеллектуальным правам.\n\nСемейный и Трудовой кодексы действуют отдельно.",
-        "en": "The Civil Code has four parts. Part One sets out general provisions, property rights and general rules on obligations. Part Two covers specific obligations, Part Three covers succession and private international law, and Part Four covers intellectual property.\n\nThe Family and Labour Codes are separate statutes."
-      },
-      "references": [
-        {
-          "title": "ГК РФ · часть первая",
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/"
-        },
-        {
-          "title": "ГК РФ · часть вторая",
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_9027/"
-        },
-        {
-          "title": "ГК РФ · часть третья",
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_34154/"
-        },
-        {
-          "title": "ГК РФ · часть четвёртая",
-          "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
@@ -25122,6 +24820,7 @@
         "islamic"
       ],
       "sourceIds": [
+        "syukiyainen",
         "fb-sa",
         "chirkin"
       ],
@@ -25670,22 +25369,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Действует Гражданский кодекс № 40/1964. Приведённая в атласе редакция применяется с 31 июля 2026 года по 30 июня 2027 года.\n\nНовый Гражданский кодекс № 260/2026 опубликован. Он вступит в силу 1 июля 2027 года (§ 1920).",
-        "en": "Civil Code No. 40/1964 is in force. The version linked in the atlas applies from 31 July 2026 to 30 June 2027.\n\nThe new Civil Code No. 260/2026 has been published. It takes effect on 1 July 2027 (Section 1920)."
-      },
-      "references": [
-        {
-          "title": "Občiansky zákonník · 40/1964 Zb.",
-          "url": "https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.print.html"
-        },
-        {
-          "title": "Občiansky zákonník · 260/2026 Z. z.",
-          "url": "https://static.slov-lex.sk/static/SK/ZZ/2026/260/vyhlasene_znenie.print.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.print.html",
@@ -25965,26 +25648,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Единого гражданского кодекса ЮАР нет. Частное право сочетает отдельные законы, судебную практику, Roman-Dutch common law и применимое обычное право. Обычное право применяется с учётом Конституции и регулирующих его законов; для брака и наследования особенно важен выбор применимого режима.",
-        "en": "South Africa has no single civil code. Private law combines individual statutes, case law, Roman-Dutch common law and applicable customary law. Customary law is subject to the Constitution and relevant legislation; identifying the applicable regime is particularly important in marriage and succession."
-      },
-      "references": [
-        {
-          "title": "Constitution, section 211",
-          "url": "https://www.justice.gov.za/constitution/chp12.html"
-        },
-        {
-          "title": "Justice Department — introduction to the legal system (historical overview)",
-          "url": "https://www.justice.gov.za/policy/african%20charter/afr-charter02.html"
-        },
-        {
-          "title": "Recognition of Customary Marriages Act 120 of 1998",
-          "url": "https://www.justice.gov.za/legislation/acts/1998-120.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.justice.gov.za/legislation/legislation_main.htm",
@@ -26086,22 +25749,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Найденные гражданско-правовые нормы распределены между отдельными актами: договорам посвящён Contract Act 2008, земельным и обычным правам — Land Act 2009. Эти тексты не составляют полный гражданский кодекс. Прочитанные первоначальные публикации не подтверждают отсутствие последующих изменений.",
-        "en": "The located private-law rules are distributed across separate statutes: the Contract Act 2008 addresses contracts, and the Land Act 2009 addresses land and customary rights. These texts do not form a complete civil code. Reading the original publications does not establish the absence of later amendments."
-      },
-      "references": [
-        {
-          "title": "Contract Act 2008 — Gazette copy",
-          "url": "https://docs.southsudanngoforum.org/sites/default/files/2017-09/Contract%20Act%202008%20-%20Southern%20Sudan.pdf"
-        },
-        {
-          "title": "Land Act 2009 — Ministry of Finance",
-          "url": "https://www.mofp.gov.ss/laws/LandAct2009.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://docs.southsudanngoforum.org/sites/default/files/2017-09/Contract%20Act%202008%20-%20Southern%20Sudan.pdf",
@@ -27673,6 +27320,7 @@
         "common"
       ],
       "sourceIds": [
+        "syukiyainen",
         "fb-sd"
       ],
       "classificationBasis": "editorial-reading"
@@ -27960,30 +27608,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "ZGB и OR следует читать вместе. ZGB охватывает лиц, семью, наследование и вещные права; OR — обязательства, договоры и компании. OR официально назван пятой частью ZGB, но опубликован отдельно и имеет собственную нумерацию. Трудовые отношения затрагивают также специальные законы.",
-        "en": "The ZGB and OR should be read together. The ZGB covers persons, family, succession and property; the OR covers obligations, contracts and companies. The OR is formally the fifth part of the ZGB but is published separately with its own numbering. Specific statutes also govern employment matters."
-      },
-      "references": [
-        {
-          "title": "Schweizerisches Zivilgesetzbuch",
-          "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de"
-        },
-        {
-          "title": "Obligationenrecht",
-          "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de"
-        },
-        {
-          "title": "Official OR text, historical version 2023-09-01",
-          "url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20230901/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20230901-de-pdf-a-9.pdf"
-        },
-        {
-          "title": "Arbeitsgesetz",
-          "url": "https://www.fedlex.admin.ch/eli/cc/1966/57_57_57/de"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de",
@@ -28533,10 +28157,13 @@
         "customary"
       ],
       "sourceIds": [
+        "tg-family-law",
         "tg-gazette",
         "fb-tg"
       ],
-      "classificationBasis": "editorial-reading"
+      "classificationBasis": "editorial-reading",
+      "note": "Архивный профиль выделяет обычное право. Тоголезские официальные публикации содержат гражданские и семейные кодифицированные нормы. На карте обычное право показано наряду с континентальной традицией.",
+      "noteEn": "The archived profile identifies customary law. Togo’s official gazette publishes codified civil and family legislation. The map shows customary law alongside the civil-law tradition."
     },
     "legalBasisLabels": null,
     "isOverview": false,
@@ -29249,6 +28876,7 @@
         "civil"
       ],
       "sourceIds": [
+        "syukiyainen",
         "fb-ae"
       ],
       "classificationBasis": "editorial-reading"
@@ -29331,7 +28959,8 @@
       ],
       "sourceIds": [
         "uk-core",
-        "bogdanovskaya"
+        "bogdanovskaya",
+        "merzlyakova"
       ],
       "note": "В Англии и Уэльсе и Северной Ирландии действует общее право. Шотландия сочетает общее и континентальное право.",
       "noteEn": "England and Wales and Northern Ireland follow common law. Scotland combines common law and civil law.",
@@ -29345,22 +28974,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "В Соединённом Королевстве три правовые юрисдикции — Англия и Уэльс, Шотландия и Северная Ирландия. Частное право в каждой опирается на законы и судебную практику.\n\nВ общебританских актах важно проверять территорию и дату вступления в силу конкретной нормы.",
-        "en": "The United Kingdom has three legal jurisdictions: England and Wales, Scotland, and Northern Ireland. Private law draws on statutes and case law in each jurisdiction.\n\nFor UK-wide legislation, check where and when the relevant provision applies."
-      },
-      "references": [
-        {
-          "title": "The justice system and the constitution",
-          "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-        },
-        {
-          "title": "Companies Act 2006",
-          "url": "https://www.legislation.gov.uk/ukpga/2006/46/contents"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legislation.gov.uk/",
@@ -29517,26 +29130,6 @@
           "classificationBasis": "editorial-reading"
         },
         "mapAvailable": true,
-        "legalStructure": {
-          "summary": {
-            "ru": "Для Англии и Уэльса частное право складывается из отдельных законов, common law и equity. Законодательство об имуществе и семье не объединено в гражданский кодекс. Акты Уэльса также требуют отдельной проверки применения, хотя Англия и Уэльс составляют одну юрисдикцию.",
-            "en": "In England and Wales, private law combines individual statutes, common law and equity. Property and family legislation is not consolidated in a civil code. Welsh legislation needs its own application checks, although England and Wales form one jurisdiction."
-          },
-          "references": [
-            {
-              "title": "Three legal systems",
-              "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-            },
-            {
-              "title": "Law of Property Act 1925",
-              "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/contents"
-            },
-            {
-              "title": "Children Act 1989",
-              "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents"
-            }
-          ]
-        },
         "sources": [
           {
             "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents",
@@ -29684,22 +29277,6 @@
           "classificationBasis": "editorial-reading"
         },
         "mapAvailable": true,
-        "legalStructure": {
-          "summary": {
-            "ru": "Северная Ирландия — отдельная юрисдикция с собственными законами и Orders in Council, наряду с применимыми актами парламента Великобритании и common law. Общий британский или английский акт нельзя автоматически считать действующим здесь.",
-            "en": "Northern Ireland is a separate jurisdiction with its own Acts and Orders in Council, alongside applicable UK Parliament legislation and common law. A UK or English statute must not automatically be assumed to apply here."
-          },
-          "references": [
-            {
-              "title": "Three legal systems",
-              "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-            },
-            {
-              "title": "Northern Ireland legislation by type",
-              "url": "https://www.legislation.gov.uk/browse/ni"
-            }
-          ]
-        },
         "sources": [
           {
             "url": "https://www.legislation.gov.uk/browse/ni",
@@ -29767,22 +29344,6 @@
           "classificationBasis": "editorial-reading"
         },
         "mapAvailable": true,
-        "legalStructure": {
-          "summary": {
-            "ru": "В Шотландии собственная система частного права: отдельные акты действуют вместе с судебной практикой и другими источниками Scots law. Наследственное право регулируется, в частности, Succession (Scotland) Act 1964 с последующими изменениями; английский имущественный закон не является его общей заменой.",
-            "en": "Scotland has its own private-law system: individual statutes operate alongside case law and other sources of Scots law. Succession legislation includes the Succession (Scotland) Act 1964 as amended; English property legislation is not a general substitute."
-          },
-          "references": [
-            {
-              "title": "Three legal systems",
-              "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-            },
-            {
-              "title": "Succession (Scotland) Act 1964",
-              "url": "https://www.legislation.gov.uk/ukpga/1964/41/contents"
-            }
-          ]
-        },
         "sources": [
           {
             "url": "https://www.legislation.gov.uk/ukpga/1964/41/contents",
@@ -29901,26 +29462,6 @@
     },
     "relatedIds": [],
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Для Англии и Уэльса частное право складывается из отдельных законов, common law и equity. Законодательство об имуществе и семье не объединено в гражданский кодекс. Акты Уэльса также требуют отдельной проверки применения, хотя Англия и Уэльс составляют одну юрисдикцию.",
-        "en": "In England and Wales, private law combines individual statutes, common law and equity. Property and family legislation is not consolidated in a civil code. Welsh legislation needs its own application checks, although England and Wales form one jurisdiction."
-      },
-      "references": [
-        {
-          "title": "Three legal systems",
-          "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-        },
-        {
-          "title": "Law of Property Act 1925",
-          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/contents"
-        },
-        {
-          "title": "Children Act 1989",
-          "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legislation.gov.uk/ukpga/1989/41/contents",
@@ -30083,22 +29624,6 @@
     },
     "relatedIds": [],
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Северная Ирландия — отдельная юрисдикция с собственными законами и Orders in Council, наряду с применимыми актами парламента Великобритании и common law. Общий британский или английский акт нельзя автоматически считать действующим здесь.",
-        "en": "Northern Ireland is a separate jurisdiction with its own Acts and Orders in Council, alongside applicable UK Parliament legislation and common law. A UK or English statute must not automatically be assumed to apply here."
-      },
-      "references": [
-        {
-          "title": "Three legal systems",
-          "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-        },
-        {
-          "title": "Northern Ireland legislation by type",
-          "url": "https://www.legislation.gov.uk/browse/ni"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legislation.gov.uk/browse/ni",
@@ -30181,22 +29706,6 @@
     },
     "relatedIds": [],
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "В Шотландии собственная система частного права: отдельные акты действуют вместе с судебной практикой и другими источниками Scots law. Наследственное право регулируется, в частности, Succession (Scotland) Act 1964 с последующими изменениями; английский имущественный закон не является его общей заменой.",
-        "en": "Scotland has its own private-law system: individual statutes operate alongside case law and other sources of Scots law. Succession legislation includes the Succession (Scotland) Act 1964 as amended; English property legislation is not a general substitute."
-      },
-      "references": [
-        {
-          "title": "Three legal systems",
-          "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/"
-        },
-        {
-          "title": "Succession (Scotland) Act 1964",
-          "url": "https://www.legislation.gov.uk/ukpga/1964/41/contents"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.legislation.gov.uk/ukpga/1964/41/contents",
@@ -30299,7 +29808,8 @@
       ],
       "sourceIds": [
         "lsu",
-        "bogdanovskaya"
+        "bogdanovskaya",
+        "merzlyakova"
       ],
       "note": "Обзор объединяет традицию общего права и смешанную систему Луизианы.",
       "noteEn": "This overview covers the common law tradition and Louisiana’s mixed system.",
@@ -39158,22 +38668,6 @@
     "unMembership": "member",
     "catalogGroup": "geographic",
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Один Гражданский кодекс опубликован в двух частях. Первая содержит общие положения, вещные права и общие правила обязательств; вторая — отдельные обязательства, интеллектуальную собственность, наследование и международное частное право. Части необходимо читать вместе, исключая ещё не вступившие изменения.",
-        "en": "One Civil Code is published in two parts. Part One contains general provisions, property and general obligations; Part Two covers specific obligations, intellectual property, succession and private international law. Read both parts together, excluding amendments not yet in force."
-      },
-      "references": [
-        {
-          "title": "Гражданский кодекс Республики Узбекистан. Часть первая",
-          "url": "https://lex.uz/docs/111181"
-        },
-        {
-          "title": "Гражданский кодекс Республики Узбекистан. Часть вторая",
-          "url": "https://lex.uz/docs/180550"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://lex.uz/docs/111181",
@@ -39374,7 +38868,8 @@
         "canon"
       ],
       "sourceIds": [
-        "va-law"
+        "va-law",
+        "vishnevsky"
       ],
       "note": "Статья 1 закона об источниках права отводит каноническому праву основное место в правопорядке Ватикана.",
       "noteEn": "Article 1 of the law on legal sources gives canon law the first place in the Vatican legal order.",
@@ -39403,18 +38898,6 @@
       }
     ],
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Применяются каноническое право и собственные законы Ватикана. Статья 4 закона LXXI принимает итальянский ГК 1942 года с изменениями до вступления этого закона в силу 1 января 2009 года и с оговорками. Брак регулируется каноническим правом, труд — специальными нормами. Современная редакция итальянского кодекса не применяется автоматически.",
-        "en": "Canon law and Vatican statutes apply. Article 4 of Law LXXI receives the Italian Civil Code of 1942, as amended up to the law’s commencement on 1 January 2009, subject to reservations. Marriage follows canon law and employment has special rules. Today’s Italian code does not apply automatically."
-      },
-      "references": [
-        {
-          "title": "Legge LXXI — artt. 1, 3–5, 13",
-          "url": "https://www.vatican.va/roman_curia/labour_office/docs/documents/ulsa_b16_1_it.html"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.vaticanstate.va/it/stato-e-governo/legislazione-e-normativa.html",
@@ -39653,6 +39136,7 @@
         "customary"
       ],
       "sourceIds": [
+        "syukiyainen",
         "fb-ye"
       ],
       "classificationBasis": "editorial-reading"
@@ -40616,22 +40100,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Проверенное покрытие основано на отдельном законе об обязательствах. План правительства 2025–2027 обозначает Civil Code как проект; в действующие кодексы он не включён без доказательства принятия.",
-        "en": "Verified coverage uses a separate obligations Act. The government’s 2025–2027 programme lists a draft Civil Code; it is not included as an operative code without evidence of enactment."
-      },
-      "references": [
-        {
-          "title": "Law 04/L-077 on obligational relationships",
-          "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2828"
-        },
-        {
-          "title": "Government legislative programme 2025–2027",
-          "url": "https://kryeministri.rks-gov.net/wp-content/uploads/2025/02/Programi-i-Projekligjeve-te-Qeverise-per-vitin-2025-2027-1.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=2828",
@@ -40724,18 +40192,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Проверенные материалы: отдельные отраслевые законы; ст.61 закона 43/2020 предусматривает дополнительное применение Sözleşmeler Yasası (Fasıl149). Действующий единый гражданский кодекс этой проверкой не установлен.",
-        "en": "Verified materials comprise sectoral Acts; Article 61 of Act 43/2020 preserves supplementary application of the Contracts Law (Chapter149). This audit did not establish an operative unified civil code."
-      },
-      "references": [
-        {
-          "title": "Act 43/2020, Articles 60–61 and71",
-          "url": "https://www.mb.gov.ct.tr/sites/default/files/mevzuat/43-2020.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.mb.gov.ct.tr/sites/default/files/mevzuat/43-2020.pdf",
@@ -40850,18 +40306,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Каталог местной администрации выделяет гражданский кодекс и его частиIII иIV. Это подтверждает структуру публикаций, но не полноту или актуальность текстов; в набор включён только портал.",
-        "en": "The local administration’s catalogue identifies a civil code and Parts III andIV. This confirms the publication structure rather than complete or current texts; only the portal is included."
-      },
-      "references": [
-        {
-          "title": "Local administration — legal codes catalogue",
-          "url": "https://www.president.apsny.land/en/documents/kodeksy-respubliki-abkhaziya"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.president.apsny.land/en/documents/kodeksy-respubliki-abkhaziya",
@@ -40948,22 +40392,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Официальный парламент публикует карточку первой части ГК и специальные законы. Доступный проверенный текст касается регистрации юридических лиц; кодекс без прочитанного вложения не выдан за полный текущий источник.",
-        "en": "The local parliament publishes a Civil Code Part One record and special Acts. The reviewed text concerns legal-entity registration; the unread code attachment is not represented as complete current text."
-      },
-      "references": [
-        {
-          "title": "Civil Code Part One — parliamentary record, unread DOC attachment",
-          "url": "https://parliamentrso.org/node/4932"
-        },
-        {
-          "title": "Legal-entity registration Act",
-          "url": "https://parliamentrso.org/node/5470"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://parliamentrso.org/node/5470",
@@ -41081,22 +40509,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Гражданский кодекс введён по частям; парламентские материалы ссылаются на частиI–IV. Включён портал подписанных актов для поиска поправок, а не неподтверждённая консолидация. Сам законопроект в действующие законы не включён.",
-        "en": "The Civil Code was introduced in parts, and parliamentary materials refer to Parts I–IV. The signed-acts portal is included for locating amendments, rather than an unverified consolidation. A bill is not included as enacted law."
-      },
-      "references": [
-        {
-          "title": "Supreme Council — bill references introducing Civil Code Parts I–IV",
-          "url": "https://vspmr.org/legislation/bills/viii-soziv/proekt-zakona-pridnestrovskoy-moldavskoy-respubliki-o-vnesenii-izmeneniya-i-dopolneniya-v-grajdanskiy-kodeks-pridnestrovskoy-moldavskoy-respubliki-.html"
-        },
-        {
-          "title": "Signed laws portal",
-          "url": "https://president.gospmr.org/pravovye-akty/zakoni"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://president.gospmr.org/pravovye-akty/zakoni",
@@ -41189,26 +40601,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Общее право и отраслевые местные акты; семейная защита и обеспечительные права урегулированы отдельными законами. В официальной библиотеке также имеется Companies Act 2017, разбитый на три PDF. Отдельный универсальный Civil Code не установлен.",
-        "en": "Common law and sectoral local statutes; family protection and security interests are governed by separate Acts. The official library also lists the Companies Act 2017 in three PDF parts. No universal Civil Code was established."
-      },
-      "references": [
-        {
-          "title": "Official Acts Library",
-          "url": "https://parliament.gov.ck/parliamentary-business/acts/acts-library/"
-        },
-        {
-          "title": "Ministry of Justice — legislation administered",
-          "url": "https://www.justice.gov.ck/about-us/"
-        },
-        {
-          "title": "Cook Islands government report to the UN: Family Protection and Support Act",
-          "url": "https://digitallibrary.un.org/record/3823070/files/CRC_C_COK_2-5-EN.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://parliamentci.wpenginepowered.com/wp-content/uploads/2022/06/Family-Protection-and-Support-No.-11.pdf",
@@ -41357,22 +40749,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Местные отраслевые законы и акты, действие которых специально сохранено в Ниуэ. Семейные отношения регулирует акт 2022 года; перечень прямо отражает его изменения прежнего Family Law Code 2007 и ряда иных законов. Старое название Family Law Code 2007 нельзя показывать как полный неизменный действующий семейный кодекс.",
-        "en": "Local sectoral statutes and enactments specifically retained in Niue. The 2022 Act governs family relationships; the table explicitly records its changes affecting the former Family Law Code 2007 and other legislation. The 2007 title must not be presented as a wholly unchanged current family code."
-      },
-      "references": [
-        {
-          "title": "Government legislation collection",
-          "url": "https://www.gov.nu/information/"
-        },
-        {
-          "title": "Legislation tables, including Family Relationships Act 2022",
-          "url": "https://www.gov.nu/media/pages/information/51f88605f2-1779840449/niue-legislation-supplement-2021-2024-part-1.pdf"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.gov.nu/media/pages/information/568442eb95-1764012784/family-relationships-act-2022-1.pdf",
@@ -41510,22 +40886,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": false,
-    "legalStructure": {
-      "summary": {
-        "ru": "Институциональный, преимущественно конституционный и канонический правопорядок. Ограниченные имущественные и трудовые положения распространяются на орден, его юридические лица, professi, членов и служащих в обозначенных статьями случаях. Арбитраж доступен внешним лицам по взаимному письменному согласию. Общего территориального гражданского кодекса не установлено.",
-        "en": "Institutional legal order, primarily constitutional and canonical. Limited property and labour provisions cover the Order, its legal persons, professed members, members and employees in specified cases. Outsiders may use arbitration by mutual written agreement. No general territorial civil code established."
-      },
-      "references": [
-        {
-          "title": "Current official Italian Charter and Code,2026",
-          "url": "https://www.orderofmalta.int/wp-content/uploads/2026/06/Carta-Costituzionale-e-Codice-Ordine-di-Malta-2026.pdf"
-        },
-        {
-          "title": "Official government page linking the 2026 text",
-          "url": "https://www.orderofmalta.int/government/"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.orderofmalta.int/wp-content/uploads/2026/06/Carta-Costituzionale-e-Codice-Ordine-di-Malta-2026.pdf",
@@ -41613,22 +40973,6 @@
     "legalBasisLabels": null,
     "isOverview": false,
     "mapAvailable": true,
-    "legalStructure": {
-      "summary": {
-        "ru": "Конституция 2001 года: ст.5 связывает законодательство с шариатом; ст.31 охраняет частную собственность; ст.130(5) условно сохраняет прежние совместимые законы до замены. Поэтому старый ГК 1973 года нельзя объявить автоматически целиком и неизменно применимым. Данная карточка подтверждает лишь ограниченные источники и необходимость проверки последующих местных актов.",
-        "en": "Constitution 2001: Article 5 anchors legislation in Sharia; Article 31 protects private property; Article 130(5) conditionally preserves compatible earlier laws pending replacement. The 1973 code therefore cannot be declared automatically applicable in its entirety and unchanged. This record provides limited sources and requires checking later local legislation."
-      },
-      "references": [
-        {
-          "title": "Constitution 2001, articles 5,31,130(5) — full text reproduced by ICLA, University of Pretoria",
-          "url": "https://www.icla.up.ac.za/images/constitutions/somaliland_constitution.pdf"
-        },
-        {
-          "title": "FAOLEX — Somali Civil Code 1973: subjects and provenance",
-          "url": "https://faolex.fao.org/en/documents/LEX-FAOC231851/somali-civil-code-som-1973"
-        }
-      ]
-    },
     "sources": [
       {
         "url": "https://www.osagsomalia.com/en/resources/bulletin-contents/details/legislation/1973/xeerka-madaniga-soomaliyeed-pdf/",
