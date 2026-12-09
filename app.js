@@ -299,16 +299,9 @@ function renderLegend(){
  const legendLabel=id=>familyKeys[id]?t(familyKeys[id]):componentLabel(id);
  $('#familyLegend').innerHTML=legendIds.map(id=>`<div class="legend-item" style="${paletteStyle(id==='mixed'?{family:{family:'mixed',components:['civil','common']}}:{family:{family:id,components:[id]}})}"><i aria-hidden="true"></i><div><strong>${legendLabel(id)}</strong></div></div>`).join('');
  const {methodology,sources,definitions}=state.familyData;
- const sourceIndex=new Map(sources.map(source=>[source.id,source]));
- $('#familyDefinitions').innerHTML=Object.keys(definitions).map(id=>{
-  const definition=definitions[id];
-  const citations=definition.sourceIds.map(sourceId=>{
-   const source=sourceIndex.get(sourceId);
-   const title=source.shortTitle?.[state.language]||source.title;
-   return `<a href="${safeLink(source.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(title)}</a>`;
-  }).join(' · ');
-  return `<p><strong>${escapeHTML(legendLabel(id))}.</strong> ${escapeHTML(definition[state.language])}${citations?` <small class="family-definition-sources">${citations}</small>`:''}</p>`;
- }).join('');
+ $('#familyDefinitions').innerHTML=Object.entries(definitions).map(([id,definition])=>
+  `<p><strong>${escapeHTML(legendLabel(id))}.</strong> ${escapeHTML(definition[state.language])}</p>`
+ ).join('');
  const references=methodology.references.map(id=>sources.find(source=>source.id===id));
  $('#classificationSources').innerHTML=references.map(source=>
   `<p><a href="${safeLink(source.url,document.baseURI)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.title)}</a>${source.copyright?` · ${escapeHTML(source.copyright)}`:''} · <a href="${safeLink(source.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(source.license)}</a></p>`

@@ -1093,12 +1093,6 @@ footer.wrap { border-top: 1px solid var(--border); }
   }
 }
 
-.family-definition-sources {
-  display: block;
-  margin-top: .2rem;
-  font-size: .82rem;
-}
-.family-definition-sources a,
 .family-evidence a {
   color: var(--green);
   text-decoration: underline;
