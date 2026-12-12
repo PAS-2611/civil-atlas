@@ -132,17 +132,17 @@
     },
     {
       "id": "abk-code",
-      "title": "Гражданский кодекс: публикация администрации де-факто в Абхазии",
+      "title": "Гражданский кодекс · Абхазия",
       "url": "https://www.president.apsny.land/en/documents/kodeksy-respubliki-abkhaziya/item/260-grazhdanskij-kodeks-respubliki-abkhaziya"
     },
     {
       "id": "sos-code",
-      "title": "Закон о введении частей I и II ГК: публикация парламента де-факто в Южной Осетии",
+      "title": "Закон о введении частей I и II ГК · Южная Осетия",
       "url": "https://parliamentrso.org/node/5466"
     },
     {
       "id": "pmr-code",
-      "title": "Гражданский кодекс: публикация парламента де-факто в Приднестровье",
+      "title": "Гражданский кодекс · Приднестровье",
       "url": "https://www.vspmr.org/legislation/laws/zakonodateljnie-akti-pridnestrovskoy-moldavskoy-respubliki-v-sfere-grajdanskogo-jilischnogo-semeynogo-prava/grajdanskiy-kodeks-pridnestrovskoy-moldavskoy-respubliki.html"
     },
     {
@@ -1723,28 +1723,36 @@
       "sourceIds": [
         "merzlyakova",
         "chirkin"
-      ]
+      ],
+      "fr": "Famille juridique dans laquelle la législation est la source principale des règles générales et les institutions fondamentales du droit privé sont organisées en codes.",
+      "es": "Familia jurídica en la que la legislación es la fuente principal de las normas generales y las instituciones fundamentales del derecho privado se sistematizan en códigos."
     },
     "common": {
       "ru": "Правовая семья, в которой правила формируются законодательством и судебной практикой, а правовые основания решений вышестоящих судов обязательны для нижестоящих в пределах соответствующей юрисдикции.",
       "en": "A legal family in which legislation and case law supply legal rules, and the legal reasoning of higher courts binds lower courts within the relevant jurisdiction.",
       "sourceIds": [
         "bogdanovskaya"
-      ]
+      ],
+      "fr": "Famille juridique dans laquelle la législation et la jurisprudence forment les règles de droit, et les motifs déterminants des décisions des juridictions supérieures lient les juridictions inférieures dans le ressort concerné.",
+      "es": "Familia jurídica en la que la legislación y la jurisprudencia dan forma a las normas, y los fundamentos decisivos de los fallos de tribunales superiores vinculan a los tribunales inferiores de la jurisdicción correspondiente."
     },
     "mixed": {
       "ru": "Правовая система, в которой самостоятельные правила или институты двух и более традиций действуют одновременно либо применяются в разных отраслях или территориях.",
       "en": "A legal system in which distinct rules or institutions from two or more traditions operate together or apply in different fields or territories.",
       "sourceIds": [
         "erpyleva"
-      ]
+      ],
+      "fr": "Système juridique dans lequel des règles ou des institutions de plusieurs traditions coexistent ou s’appliquent dans différents domaines ou territoires.",
+      "es": "Sistema jurídico en el que coexisten normas o instituciones de varias tradiciones, o en el que estas se aplican en ámbitos o territorios distintos."
     },
     "islamic": {
       "ru": "Религиозно-правовая традиция, основанная на шариате и его доктринальном толковании в фикхе. Нормы могут действовать через законодательство или применяться судом в установленной сфере.",
       "en": "A religious legal tradition grounded in Sharia and its doctrinal interpretation in fiqh. Its rules may operate through legislation or be applied by courts within a defined scope.",
       "sourceIds": [
         "syukiyainen"
-      ]
+      ],
+      "fr": "Tradition juridique religieuse fondée sur la charia et son interprétation doctrinale dans le fiqh. Ses règles peuvent être inscrites dans la législation ou appliquées par les tribunaux dans un domaine déterminé.",
+      "es": "Tradición jurídica religiosa basada en la sharía y su interpretación doctrinal en el fiqh. Sus normas pueden incorporarse a la legislación o ser aplicadas por los tribunales dentro de un ámbito definido."
     },
     "customary": {
       "ru": "Правовая традиция, в которой юридически обязательные правила возникают из устойчивых обычаев сообщества и применяются при разрешении споров.",
@@ -1752,7 +1760,9 @@
       "sourceIds": [
         "pliev-dzhikaeva",
         "ss-undp"
-      ]
+      ],
+      "fr": "Tradition juridique dans laquelle des règles obligatoires proviennent de coutumes établies au sein d’une communauté et s’appliquent au règlement des litiges.",
+      "es": "Tradición jurídica en la que las normas obligatorias proceden de costumbres arraigadas en una comunidad y se aplican a la resolución de controversias."
     },
     "canon": {
       "ru": "Правовая традиция, основанная на правилах и актах церковной власти, которые регулируют устройство церкви, её управление и отношения в пределах её компетенции.",
@@ -1760,7 +1770,9 @@
       "sourceIds": [
         "vishnevsky",
         "va-law"
-      ]
+      ],
+      "fr": "Tradition juridique fondée sur les règles et actes des autorités ecclésiastiques, qui régissent l’organisation de l’Église, son administration et les questions de sa compétence.",
+      "es": "Tradición jurídica basada en las normas y actos de las autoridades eclesiásticas, que regulan la organización de la Iglesia, su administración y los asuntos de su competencia."
     },
     "jewish": {
       "ru": "Религиозно-правовая традиция, основанная на галахе. В государственном правопорядке её нормы могут применяться к отдельным вопросам личного статуса.",
@@ -1768,7 +1780,9 @@
       "sourceIds": [
         "fb-il",
         "loc-israel"
-      ]
+      ],
+      "fr": "Tradition juridique religieuse fondée sur la halakha. Dans un ordre juridique étatique, certaines de ses règles peuvent s’appliquer aux questions de statut personnel.",
+      "es": "Tradición jurídica religiosa basada en la halajá. En un ordenamiento estatal, algunas de sus normas pueden aplicarse a cuestiones del estatuto personal."
     },
     "hindu": {
       "ru": "Религиозно-правовая традиция, основанная на индуистских нормативных текстах и обычаях. В современном праве отдельные её нормы закреплены в законодательстве о личном статусе.",
@@ -1776,7 +1790,9 @@
       "sourceIds": [
         "pchelintseva",
         "hindu-marriage"
-      ]
+      ],
+      "fr": "Tradition juridique religieuse fondée sur les textes normatifs et les coutumes hindous. La législation moderne relative au statut personnel codifie certaines de ses règles.",
+      "es": "Tradición jurídica religiosa basada en los textos normativos y las costumbres hindúes. La legislación moderna sobre el estatuto personal codifica algunas de sus normas."
     },
     "buddhist": {
       "ru": "Правовая традиция, в которой буддийские нормы и институты влияют на содержание права или устройство правопорядка в конкретной юрисдикции.",
@@ -1784,12 +1800,16 @@
       "sourceIds": [
         "fb-bt",
         "bt-constitution"
-      ]
+      ],
+      "fr": "Tradition juridique dans laquelle des principes et institutions bouddhistes influencent le contenu ou l’organisation du droit dans une juridiction donnée.",
+      "es": "Tradición jurídica en la que los principios y las instituciones budistas influyen en el contenido o la organización del derecho de una jurisdicción."
     },
     "uncertain": {
       "ru": "Статус записи, для которой доступных сведений недостаточно для обоснованного отнесения к правовой семье.",
       "en": "Status of an entry for which the available evidence is insufficient to identify a legal family.",
-      "sourceIds": []
+      "sourceIds": [],
+      "fr": "Statut d’une entrée pour laquelle les sources disponibles ne suffisent pas à déterminer la famille juridique.",
+      "es": "Estado de una ficha cuyas fuentes disponibles son insuficientes para determinar la familia jurídica."
     }
   },
   "reviews": {
@@ -1797,198 +1817,270 @@
       "basis": "direct",
       "difference": true,
       "ru": "А. В. Филонов рассматривает российское право в рамках романо-германской семьи и выделяет славянскую специфику. А. Ю. Болдыш отдельно рассматривает самостоятельность российской системы. Карта показывает континентальную традицию частного права.",
-      "en": "A. V. Filonov discusses Russian law within the Romano-Germanic family while identifying distinct Slavic features. A. Yu. Boldysh also considers Russia’s distinct legal system. The map shows its civil-law private-law tradition."
+      "en": "A. V. Filonov discusses Russian law within the Romano-Germanic family while identifying distinct Slavic features. A. Yu. Boldysh also considers Russia’s distinct legal system. The map shows its civil-law private-law tradition.",
+      "fr": "A. V. Filonov étudie le droit russe au sein de la famille romano-germanique et en relève les traits slaves. A. Yu. Boldysh examine également les particularités du système russe. La carte représente sa tradition civiliste en droit privé.",
+      "es": "A. V. Filonov analiza el derecho ruso dentro de la familia romano-germánica e identifica sus rasgos eslavos. A. Yu. Boldysh estudia también las particularidades del sistema ruso. El mapa muestra su tradición civilista en el derecho privado."
     },
     "FR": {
       "basis": "direct",
       "ru": "А. В. Мерзлякова прямо относит Францию к романо-германской семье. В архивном профиле Factbook Франция также указана как система континентального права.",
-      "en": "A. V. Merzlyakova expressly places France in the Romano-Germanic family. The archived Factbook profile likewise identifies a civil-law system."
+      "en": "A. V. Merzlyakova expressly places France in the Romano-Germanic family. The archived Factbook profile likewise identifies a civil-law system.",
+      "fr": "A. V. Merzlyakova rattache explicitement la France à la famille romano-germanique. La fiche d’archives du Factbook identifie également un système civiliste.",
+      "es": "A. V. Merzlyakova incluye expresamente a Francia en la familia romano-germánica. La ficha archivada del Factbook también identifica un sistema civilista."
     },
     "DE": {
       "basis": "direct",
       "ru": "А. В. Мерзлякова прямо относит Германию к романо-германской семье. Архивный профиль Factbook подтверждает континентальную традицию.",
-      "en": "A. V. Merzlyakova expressly places Germany in the Romano-Germanic family. The archived Factbook profile identifies the same tradition."
+      "en": "A. V. Merzlyakova expressly places Germany in the Romano-Germanic family. The archived Factbook profile identifies the same tradition.",
+      "fr": "A. V. Merzlyakova rattache explicitement l’Allemagne à la famille romano-germanique. La fiche d’archives du Factbook identifie la même tradition.",
+      "es": "A. V. Merzlyakova incluye expresamente a Alemania en la familia romano-germánica. La ficha archivada del Factbook identifica la misma tradición."
     },
     "CA": {
       "basis": "editorial",
       "difference": true,
       "ru": "А. В. Мерзлякова относит Канаду в целом к общему праву. Министерство юстиции уточняет территориальный охват: в частном праве Квебека действует континентальная традиция, в других провинциях и территориях — общее право. Национальная карта показывает обе.",
-      "en": "A. V. Merzlyakova places Canada overall in the common-law family. The Department of Justice distinguishes Québec’s civil-law private law from common law in other provinces and territories. The national map shows both."
+      "en": "A. V. Merzlyakova places Canada overall in the common-law family. The Department of Justice distinguishes Québec’s civil-law private law from common law in other provinces and territories. The national map shows both.",
+      "fr": "A. V. Merzlyakova classe le Canada dans la famille de la common law. Le ministère de la Justice distingue le droit privé civiliste du Québec de la common law des autres provinces et territoires. La carte nationale indique ces deux traditions.",
+      "es": "A. V. Merzlyakova sitúa a Canadá en la familia del common law. El Ministerio de Justicia distingue el derecho privado civilista de Quebec del common law de las demás provincias y territorios. El mapa nacional muestra las dos tradiciones."
     },
     "CA-QC": {
       "basis": "editorial",
       "difference": true,
       "ru": "В классификации частного права провинции определяющим источником служит Минюст Канады: Квебек следует континентальной традиции. Смешанная отметка на карте охватывает систему в целом, включая взаимодействие с общим правом на федеральном уровне.",
-      "en": "For provincial private law the Department of Justice identifies Québec as a civil-law jurisdiction. The map’s mixed label covers the broader system, including interaction with common law at the federal level."
+      "en": "For provincial private law the Department of Justice identifies Québec as a civil-law jurisdiction. The map’s mixed label covers the broader system, including interaction with common law at the federal level.",
+      "fr": "Le ministère de la Justice classe le droit privé provincial du Québec dans la tradition civiliste. Sur la carte, la qualification mixte tient compte des rapports avec la common law au niveau fédéral.",
+      "es": "El Ministerio de Justicia sitúa el derecho privado provincial de Quebec en la tradición civilista. El mapa emplea la categoría mixta para reflejar su interacción con el common law en el ámbito federal."
     },
     "US": {
       "basis": "editorial",
       "difference": true,
       "ru": "А. В. Мерзлякова относит США к общему праву. LSU Law выделяет смешанную систему Луизианы, где в частном праве действует континентальная традиция. Обзор США учитывает это исключение.",
-      "en": "A. V. Merzlyakova places the US in the common-law family. LSU Law identifies Louisiana’s mixed system and its civil-law private law. The nationwide overview includes that exception."
+      "en": "A. V. Merzlyakova places the US in the common-law family. LSU Law identifies Louisiana’s mixed system and its civil-law private law. The nationwide overview includes that exception.",
+      "fr": "A. V. Merzlyakova classe les États-Unis dans la famille de la common law. La faculté de droit de l’Université d’État de Louisiane présente le système mixte de cet État et son droit privé civiliste. La carte nationale tient compte de cette exception.",
+      "es": "A. V. Merzlyakova sitúa a Estados Unidos en la familia del common law. La Facultad de Derecho de la Universidad Estatal de Luisiana identifica el sistema mixto del estado y su derecho privado civilista. El mapa nacional incluye esa excepción."
     },
     "US-LA": {
       "basis": "editorial",
       "ru": "По И. Ю. Богдановской и материалам LSU Law, Луизиана сочетает континентальное частное право с институтами общего права. Это отдельная региональная классификация.",
-      "en": "I. Yu. Bogdanovskaya and LSU Law identify Louisiana’s combination of civil-law private law and common-law institutions. This is a separate regional classification."
+      "en": "I. Yu. Bogdanovskaya and LSU Law identify Louisiana’s combination of civil-law private law and common-law institutions. This is a separate regional classification.",
+      "fr": "I. Yu. Bogdanovskaya et la faculté de droit de l’Université d’État de Louisiane décrivent la combinaison du droit privé civiliste et des institutions de common law en Louisiane.",
+      "es": "I. Yu. Bogdanovskaya y la Facultad de Derecho de la Universidad Estatal de Luisiana describen la combinación de derecho privado civilista e instituciones de common law en Luisiana."
     },
     "GB": {
       "basis": "editorial",
       "difference": true,
       "ru": "А. В. Мерзлякова относит Великобританию к общему праву. Обзор правительства Великобритании и работа И. Ю. Богдановской позволяют отдельно учесть смешанную систему Шотландии.",
-      "en": "A. V. Merzlyakova places the UK in the common-law family. The UK government overview and I. Yu. Bogdanovskaya’s research explain why Scotland’s mixed legal system is shown separately."
+      "en": "A. V. Merzlyakova places the UK in the common-law family. The UK government overview and I. Yu. Bogdanovskaya’s research explain why Scotland’s mixed legal system is shown separately.",
+      "fr": "A. V. Merzlyakova classe le Royaume-Uni dans la famille de la common law. La présentation du gouvernement britannique et l’étude d’I. Yu. Bogdanovskaya expliquent le classement distinct du système mixte écossais.",
+      "es": "A. V. Merzlyakova sitúa al Reino Unido en la familia del common law. La reseña del Gobierno británico y el estudio de I. Yu. Bogdanovskaya explican la clasificación separada del sistema mixto escocés."
     },
     "GB-SCT": {
       "basis": "editorial",
       "ru": "И. Ю. Богдановская относит Шотландию к смешанным системам. Справка правительства Великобритании подтверждает наличие отдельного шотландского правопорядка.",
-      "en": "I. Yu. Bogdanovskaya describes Scotland as a mixed system. The UK government’s account confirms its separate legal jurisdiction."
+      "en": "I. Yu. Bogdanovskaya describes Scotland as a mixed system. The UK government’s account confirms its separate legal jurisdiction.",
+      "fr": "I. Yu. Bogdanovskaya décrit l’Écosse comme un système mixte. Le gouvernement britannique confirme qu’elle constitue une juridiction distincte.",
+      "es": "I. Yu. Bogdanovskaya describe Escocia como un sistema mixto. El Gobierno británico confirma que constituye una jurisdicción propia."
     },
     "CN": {
       "basis": "editorial",
       "difference": true,
       "ru": "В. Е. Чиркин классифицирует правопорядок в целом как социалистический. Factbook описывает континентальную модель гражданского права с советским влиянием. Карта использует второй критерий для материковой части.",
-      "en": "V. E. Chirkin groups the overall legal order in the socialist system. Factbook describes a civil-law model with Soviet influence. The atlas uses the latter criterion for mainland China."
+      "en": "V. E. Chirkin groups the overall legal order in the socialist system. Factbook describes a civil-law model with Soviet influence. The atlas uses the latter criterion for mainland China.",
+      "fr": "V. E. Tchirkine rattache l’ensemble de l’ordre juridique au système socialiste. Le Factbook décrit un modèle civiliste d’influence soviétique. L’atlas retient ce dernier critère pour la Chine continentale.",
+      "es": "V. E. Chirkin sitúa el ordenamiento en su conjunto dentro del sistema socialista. El Factbook describe un modelo civilista de influencia soviética. El atlas sigue este último criterio para la China continental."
     },
     "KP": {
       "basis": "editorial",
       "difference": true,
       "ru": "В. Е. Чиркин рассматривает КНДР в социалистической правовой системе. Factbook отдельно описывает континентальную основу с прусским влиянием. Карта отражает эту основу.",
-      "en": "V. E. Chirkin discusses North Korea within the socialist legal system. Factbook separately identifies a civil-law base with Prussian influence. The map depicts that base."
+      "en": "V. E. Chirkin discusses North Korea within the socialist legal system. Factbook separately identifies a civil-law base with Prussian influence. The map depicts that base.",
+      "fr": "V. E. Tchirkine situe la Corée du Nord dans le système juridique socialiste. Le Factbook identifie une base civiliste d’influence prussienne. La carte représente cette base.",
+      "es": "V. E. Chirkin sitúa a Corea del Norte dentro del sistema jurídico socialista. El Factbook identifica una base civilista de influencia prusiana. El mapa muestra esa base."
     },
     "SA": {
       "basis": "editorial",
       "difference": true,
       "ru": "Л. Р. Сюкияйнен описывает центральную роль фикха. Factbook также отмечает египетское, французское и обычное влияние. На карте исламское право показано как основная традиция; перечисленные влияния не выделены отдельными цветами.",
-      "en": "L. R. Syukiyainen describes the central role of fiqh. Factbook also notes Egyptian, French and customary influences. The map shows Islamic law as the principal tradition and does not assign separate colours to those influences."
+      "en": "L. R. Syukiyainen describes the central role of fiqh. Factbook also notes Egyptian, French and customary influences. The map shows Islamic law as the principal tradition and does not assign separate colours to those influences.",
+      "fr": "L. R. Sioukiyaïnen décrit la place centrale du fiqh. Le Factbook relève aussi des influences égyptiennes, françaises et coutumières. La carte indique le droit islamique comme tradition principale.",
+      "es": "L. R. Syukiyainen describe el papel central del fiqh. El Factbook señala también influencias egipcias, francesas y consuetudinarias. El mapa muestra el derecho islámico como tradición principal."
     },
     "EG": {
       "basis": "editorial",
       "ru": "Л. Р. Сюкияйнен описывает юридическое значение шариата. Factbook указывает одновременно на континентальную кодификацию и исламское право. На карте показаны оба компонента.",
-      "en": "L. R. Syukiyainen discusses the legal significance of Sharia. Factbook identifies both civil-law codification and Islamic law. The map shows both components."
+      "en": "L. R. Syukiyainen discusses the legal significance of Sharia. Factbook identifies both civil-law codification and Islamic law. The map shows both components.",
+      "fr": "L. R. Sioukiyaïnen étudie la place de la charia dans le droit égyptien. Le Factbook relève la codification civiliste et le droit islamique. La carte représente ces deux composantes.",
+      "es": "L. R. Syukiyainen estudia el papel de la sharía en el derecho egipcio. El Factbook identifica tanto la codificación civilista como el derecho islámico. El mapa muestra ambos componentes."
     },
     "AE": {
       "basis": "editorial",
       "ru": "Л. Р. Сюкияйнен рассматривает применение норм шариата в законодательстве и судебном толковании ОАЭ. Factbook указывает также континентальную традицию.",
-      "en": "L. R. Syukiyainen discusses the role of Sharia in UAE legislation and judicial interpretation. Factbook also identifies a civil-law tradition."
+      "en": "L. R. Syukiyainen discusses the role of Sharia in UAE legislation and judicial interpretation. Factbook also identifies a civil-law tradition.",
+      "fr": "L. R. Sioukiyaïnen examine la place de la charia dans la législation et l’interprétation judiciaire aux Émirats arabes unis. Le Factbook identifie également une tradition civiliste.",
+      "es": "L. R. Syukiyainen examina el papel de la sharía en la legislación y la interpretación judicial de los Emiratos Árabes Unidos. El Factbook identifica también una tradición civilista."
     },
     "SD": {
       "basis": "editorial",
       "ru": "Л. Р. Сюкияйнен описывает роль шариата и фикха на дату исследования. Архивный Factbook указывает также английское общее право. Отметка показывает сочетание традиций; современную сферу действия конкретной нормы следует проверять по законодательству.",
-      "en": "L. R. Syukiyainen describes the role of Sharia and fiqh at the time of his study. Archived Factbook also identifies English common law. The label shows both traditions; current legislation establishes the scope of any particular rule."
+      "en": "L. R. Syukiyainen describes the role of Sharia and fiqh at the time of his study. Archived Factbook also identifies English common law. The label shows both traditions; current legislation establishes the scope of any particular rule.",
+      "fr": "L. R. Sioukiyaïnen décrit le rôle de la charia et du fiqh à l’époque de son étude. Le Factbook mentionne aussi la common law anglaise. La carte indique ces deux traditions. La législation en vigueur détermine la portée de chaque règle.",
+      "es": "L. R. Syukiyainen describe el papel de la sharía y el fiqh en la época de su estudio. El Factbook también identifica el common law inglés. El mapa muestra ambas tradiciones. La legislación vigente determina el alcance de cada norma."
     },
     "LY": {
       "basis": "unclassified",
       "ru": "Л. Р. Сюкияйнен описывает исламизацию законодательства Ливии на дату исследования. По этому материалу нельзя установить полный состав действующих традиций для всей территории.",
-      "en": "L. R. Syukiyainen documents the increasing role of Islamic law in Libya at the time of his study. This evidence does not establish a current classification for the entire territory."
+      "en": "L. R. Syukiyainen documents the increasing role of Islamic law in Libya at the time of his study. This evidence does not establish a current classification for the entire territory.",
+      "fr": "L. R. Sioukiyaïnen décrit le rôle croissant du droit islamique en Libye à l’époque de son étude. Ces éléments ne suffisent pas à établir une classification actuelle pour l’ensemble du territoire.",
+      "es": "L. R. Syukiyainen describe el papel creciente del derecho islámico en Libia en la época de su estudio. Esos datos no permiten establecer una clasificación actual para todo el territorio."
     },
     "JP": {
       "basis": "editorial",
       "difference": true,
       "ru": "Factbook описывает гражданское право на германской основе с англо-американским влиянием. Исследование традиционного права Дальнего Востока учитывает также способы разрешения споров и обычаи. Карта использует традицию кодифицированного частного права.",
-      "en": "Factbook identifies a German-based civil-law system with Anglo-American influence. The study of Far Eastern customary law also examines dispute resolution and custom. The atlas uses the tradition of codified private law."
+      "en": "Factbook identifies a German-based civil-law system with Anglo-American influence. The study of Far Eastern customary law also examines dispute resolution and custom. The atlas uses the tradition of codified private law.",
+      "fr": "Le Factbook identifie un système civiliste d’origine allemande avec une influence anglo-américaine. L’étude du droit coutumier d’Extrême-Orient examine aussi le règlement des litiges et la coutume. L’atlas retient la tradition du droit privé codifié.",
+      "es": "El Factbook identifica un sistema de derecho civil de base alemana con influencia angloamericana. El estudio del derecho consuetudinario de Extremo Oriente analiza además la resolución de controversias y la costumbre. El atlas toma como base la tradición del derecho privado codificado."
     },
     "PR": {
       "basis": "direct",
       "ru": "Н. Ю. Ерпылёва, И. В. Гетьман-Павлова и А. С. Касаткина исследуют Пуэрто-Рико как смешанную юрисдикцию. Континентальная и англо-американская традиции проявляются в разных её институтах.",
-      "en": "N. Yu. Erpyleva, I. V. Getman-Pavlova and A. S. Kasatkina examine Puerto Rico as a mixed jurisdiction in which civil-law and Anglo-American traditions shape different institutions."
+      "en": "N. Yu. Erpyleva, I. V. Getman-Pavlova and A. S. Kasatkina examine Puerto Rico as a mixed jurisdiction in which civil-law and Anglo-American traditions shape different institutions.",
+      "fr": "N. Yu. Erpyleva, I. V. Getman-Pavlova et A. S. Kasatkina étudient Porto Rico comme une juridiction mixte, où les traditions civiliste et anglo-américaine façonnent des institutions différentes.",
+      "es": "N. Yu. Erpyleva, I. V. Getman-Pavlova y A. S. Kasatkina estudian Puerto Rico como una jurisdicción mixta en la que las tradiciones civilista y angloamericana configuran instituciones distintas."
     },
     "VA": {
       "basis": "editorial",
       "ru": "Основание классификации — статья 1 закона Ватикана об источниках права. Работа А. А. Вишневского поясняет содержание канонического права.",
-      "en": "Article 1 of the Vatican law on sources of law establishes the classification basis. A. Vishnevsky’s study explains the substance of canon law."
+      "en": "Article 1 of the Vatican law on sources of law establishes the classification basis. A. Vishnevsky’s study explains the substance of canon law.",
+      "fr": "L’article premier de la loi du Vatican sur les sources du droit fonde la classification. L’étude d’A. Vishnevsky présente le contenu du droit canonique.",
+      "es": "El artículo 1 de la ley vaticana sobre las fuentes del derecho fundamenta la clasificación. El estudio de A. Vishnevsky explica el contenido del derecho canónico."
     },
     "BT": {
       "basis": "editorial",
       "ru": "Архивный профиль указывает континентальное право с буддийской основой. Статья 3 Конституции описывает статус буддийского наследия; конституционная формулировка сама по себе не классифицирует частное право.",
-      "en": "The archived profile identifies civil law based on Buddhist religious law. Article 3 of the Constitution describes the status of Buddhist heritage; that provision alone does not classify private law."
+      "en": "The archived profile identifies civil law based on Buddhist religious law. Article 3 of the Constitution describes the status of Buddhist heritage; that provision alone does not classify private law.",
+      "fr": "La fiche d’archives identifie un système de droit civil fondé sur le droit religieux bouddhiste. L’article 3 de la Constitution traite du statut du patrimoine bouddhiste. Cette disposition, à elle seule, ne permet pas de classer le droit privé.",
+      "es": "La ficha archivada identifica un sistema de derecho civil basado en el derecho religioso budista. El artículo 3 de la Constitución establece la condición del patrimonio budista. Esa disposición por sí sola no determina la clasificación del derecho privado."
     },
     "IL": {
       "basis": "editorial",
       "difference": true,
       "ru": "Factbook указывает общее право и религиозные правила личного статуса. Э. Ривлин в McGill Law Journal подтверждает также континентальное влияние в частном праве. На карте эти традиции показаны вместе.",
-      "en": "Factbook identifies common law and religious personal-status rules. E. Rivlin in the McGill Law Journal also documents civil-law influence in private law. The map shows these traditions together."
+      "en": "Factbook identifies common law and religious personal-status rules. E. Rivlin in the McGill Law Journal also documents civil-law influence in private law. The map shows these traditions together.",
+      "fr": "Le Factbook identifie la common law et les règles religieuses de statut personnel. E. Rivlin décrit aussi l’influence civiliste en droit privé dans la Revue de droit de McGill. La carte réunit ces traditions.",
+      "es": "El Factbook identifica el common law y las normas religiosas del estatuto personal. E. Rivlin también documenta la influencia civilista en el derecho privado en la revista jurídica de McGill. El mapa reúne esas tradiciones."
     },
     "HK": {
       "basis": "editorial",
       "ru": "Статья 8 Основного закона прямо сохраняет общее право, право справедливости и обычное право в установленном объёме. Отметка отражает состав традиций в этой юрисдикции.",
-      "en": "Article 8 of the Basic Law explicitly preserves common law, equity and customary law within its stated scope. The label identifies those traditions for this jurisdiction."
+      "en": "Article 8 of the Basic Law explicitly preserves common law, equity and customary law within its stated scope. The label identifies those traditions for this jurisdiction.",
+      "fr": "L’article 8 de la Loi fondamentale maintient expressément la common law, l’equity et le droit coutumier dans son champ d’application. La classification indique ces traditions.",
+      "es": "El artículo 8 de la Ley Básica mantiene expresamente el common law, la equity y el derecho consuetudinario en su ámbito de aplicación. La clasificación indica esas tradiciones."
     },
     "IN": {
       "basis": "direct",
       "difference": true,
       "ru": "В. В. Пчелинцева описывает общее право как основу системы и рассматривает континентальную, индусскую и исламскую составляющие. Карта отмечает их на уровне страны, а португальскую кодификацию Гоа показывает отдельно.",
-      "en": "V. V. Pchelintseva identifies common law as the foundation and discusses civil-law, Hindu-law and Islamic-law components. The map shows these at national level and identifies Goa’s Portuguese codification separately."
+      "en": "V. V. Pchelintseva identifies common law as the foundation and discusses civil-law, Hindu-law and Islamic-law components. The map shows these at national level and identifies Goa’s Portuguese codification separately.",
+      "fr": "V. V. Pchelintseva identifie la common law comme fondement et décrit les composantes civiliste, hindoue et islamique. La carte les indique au niveau national et représente séparément la codification portugaise de Goa.",
+      "es": "V. V. Pchelintseva identifica el common law como base y describe los componentes civilista, hindú e islámico. El mapa los muestra a escala nacional y señala por separado la codificación portuguesa de Goa."
     },
     "IN-GA": {
       "basis": "editorial",
       "ru": "Португальская кодификация частного права Гоа подтверждается India Code. В. В. Пчелинцева рассматривает её как пример континентального влияния в Индии.",
-      "en": "India Code documents Portuguese private-law codification in Goa. V. V. Pchelintseva discusses it as an example of civil-law influence in India."
+      "en": "India Code documents Portuguese private-law codification in Goa. V. V. Pchelintseva discusses it as an example of civil-law influence in India.",
+      "fr": "India Code présente les textes de la codification portugaise du droit privé en vigueur à Goa. V. V. Pchelintseva étudie cette codification comme exemple de l’influence civiliste en Inde.",
+      "es": "India Code recoge la codificación portuguesa de derecho privado en Goa. V. V. Pchelintseva la analiza como ejemplo de la influencia civilista en la India."
     },
     "IN-UK": {
       "basis": "editorial",
       "ru": "Работа В. В. Пчелинцевой описывает Индию в целом. Карта сохраняет общее право как основу в штате, а собственное семейное и наследственное регулирование показывает по кодексу Уттаракханда.",
-      "en": "V. V. Pchelintseva’s research describes India as a whole. The map shows common law as the state’s foundation and uses Uttarakhand’s own code for its distinct family and succession rules."
+      "en": "V. V. Pchelintseva’s research describes India as a whole. The map shows common law as the state’s foundation and uses Uttarakhand’s own code for its distinct family and succession rules.",
+      "fr": "L’étude de V. V. Pchelintseva porte sur l’Inde dans son ensemble. La carte indique la common law comme fondement et s’appuie sur le code de l’Uttarakhand pour les règles particulières de droit de la famille et des successions.",
+      "es": "El estudio de V. V. Pchelintseva abarca la India en su conjunto. El mapa indica el common law como base y se apoya en el código de Uttarakhand para identificar sus reglas particulares sobre familia y sucesiones."
     },
     "LB": {
       "basis": "editorial",
       "difference": true,
       "ru": "Иудейское право упоминается применительно к личному статусу еврейской общины. Закон 1951 года признаёт её компетенцию. Доклад EUAA 2026 года включает общину в систему религиозных судов. HRW в 2015 году сообщала, что отдельный суд не был создан и соответствующие нормы не применялись. Свежую судебную практику подтвердить не удалось, поэтому иудейское право указано в справке без отдельной штриховки.",
-      "en": "Jewish law is mentioned in connection with the Jewish community’s personal status. The 1951 law recognizes the community’s jurisdiction. The EUAA’s 2026 report includes it in the religious court system. In 2015, Human Rights Watch reported that a separate court had never been established and that the rules had not been applied. Recent case law could not be verified, so Jewish law is discussed here without a separate map stripe."
+      "en": "Jewish law is mentioned in connection with the Jewish community’s personal status. The 1951 law recognizes the community’s jurisdiction. The EUAA’s 2026 report includes it in the religious court system. In 2015, Human Rights Watch reported that a separate court had never been established and that the rules had not been applied. Recent case law could not be verified, so Jewish law is discussed here without a separate map stripe.",
+      "fr": "Le droit juif est mentionné à propos du statut personnel de la communauté juive. La loi de 1951 reconnaît la compétence de cette communauté. Le rapport 2026 de l’EUAA la cite dans sa présentation des tribunaux religieux. En 2015, Human Rights Watch indiquait qu’aucun tribunal propre n’avait été établi et que les règles n’avaient pas été appliquées. La jurisprudence récente reste à confirmer.",
+      "es": "El derecho judío se menciona en relación con el estatuto personal de la comunidad judía. La ley de 1951 reconoce la competencia de esta comunidad. El informe de 2026 de la EUAA la incluye en su descripción de los tribunales religiosos. En 2015, Human Rights Watch indicó que nunca se había establecido un tribunal propio y que las normas no se habían aplicado. Queda por confirmar la jurisprudencia reciente."
     },
     "BD": {
       "basis": "editorial",
       "ru": "Общее право и законодательство действуют наряду с мусульманским и индусским личным правом. Справка GOV.UK отдельно подтверждает применение индусского семейного права. Упоминание буддистов в архивном профиле относится к сфере действия индусского личного права.",
-      "en": "Common law and legislation coexist with Muslim and Hindu personal law. GOV.UK guidance independently confirms that Hindu family law applies. The archived profile mentions Buddhists in describing the scope of Hindu personal law."
+      "en": "Common law and legislation coexist with Muslim and Hindu personal law. GOV.UK guidance independently confirms that Hindu family law applies. The archived profile mentions Buddhists in describing the scope of Hindu personal law.",
+      "fr": "La common law et la législation coexistent avec les règles musulmanes et hindoues de statut personnel. Les informations publiées par GOV.UK confirment l’application du droit hindou de la famille. La fiche d’archives mentionne les bouddhistes parmi les personnes susceptibles de relever du droit hindou du statut personnel.",
+      "es": "El common law y la legislación coexisten con el derecho musulmán e hindú del estatuto personal. La información de GOV.UK confirma la aplicación del derecho familiar hindú. La ficha archivada menciona a los budistas al describir el ámbito personal de ese derecho."
     },
     "BO": {
       "basis": "editorial",
       "difference": true,
       "ru": "Континентальная традиция служит основой. В статьях 179 и 190–192 Конституция признаёт юрисдикцию коренных народов и применение их собственных норм. Factbook упоминает каноническое право среди исторических влияний; самостоятельное действующее регулирование частного права этим не подтверждается.",
-      "en": "Civil law is the foundation. Articles 179 and 190–192 of the Constitution recognize Indigenous jurisdiction and the application of its own norms. Factbook lists canon law among historical influences; that description does not establish a separate body of current private law."
+      "en": "Civil law is the foundation. Articles 179 and 190–192 of the Constitution recognize Indigenous jurisdiction and the application of its own norms. Factbook lists canon law among historical influences; that description does not establish a separate body of current private law.",
+      "fr": "Le droit civil constitue le fondement du système. Les articles 179 et 190 à 192 de la Constitution reconnaissent la juridiction des peuples autochtones et l’application de leurs propres normes. Le Factbook cite le droit canonique comme influence historique, sans établir l’existence d’un régime distinct de droit privé en vigueur.",
+      "es": "El derecho civil constituye la base del sistema. Los artículos 179 y 190 a 192 de la Constitución reconocen la jurisdicción indígena y la aplicación de sus propias normas. El Factbook cita el derecho canónico como influencia histórica, sin establecer la existencia de un sistema diferenciado de derecho privado vigente."
     },
     "CY": {
       "basis": "editorial",
       "ru": "Заливка показывает общее право. Европейский портал электронного правосудия описывает английскую основу судебной системы и применение принципов общего права и права справедливости. Континентальная составляющая показана по страновому профилю.",
-      "en": "The fill shows common law. The European e-Justice Portal describes the English foundation of the judicial system and the application of common law and equity. The country profile identifies a civil-law component."
+      "en": "The fill shows common law. The European e-Justice Portal describes the English foundation of the judicial system and the application of common law and equity. The country profile identifies a civil-law component.",
+      "fr": "La couleur de fond correspond à la common law. Le portail européen e-Justice décrit les origines anglaises du système judiciaire et l’application de la common law et de l’equity. La fiche du pays identifie une composante civiliste.",
+      "es": "El color de fondo indica el common law. El Portal Europeo de e-Justicia describe el origen inglés del sistema judicial y la aplicación del common law y la equity. La ficha del país identifica un componente civilista."
     },
     "GY": {
       "basis": "editorial",
       "ru": "Статья 3 Civil Law of Guyana Act закрепляет английское общее право как общее правило. Закон также сохраняет ряд положений и прав, восходящих к романо-голландскому праву.",
-      "en": "Section 3 of the Civil Law of Guyana Act adopts English common law as the general rule. The Act also preserves certain provisions and rights derived from Roman-Dutch law."
+      "en": "Section 3 of the Civil Law of Guyana Act adopts English common law as the general rule. The Act also preserves certain provisions and rights derived from Roman-Dutch law.",
+      "fr": "L’article 3 de la loi sur le droit civil du Guyana pose la common law anglaise comme règle générale. La loi maintient certaines dispositions et certains droits issus du droit romano-néerlandais.",
+      "es": "El artículo 3 de la Ley de Derecho Civil de Guyana adopta el common law inglés como regla general. La ley conserva determinadas disposiciones y derechos procedentes del derecho romano-neerlandés."
     },
     "KW": {
       "basis": "editorial",
       "ru": "По обзору Глобального форума ОЭСР, основа права Кувейта — континентальная, с французской и египетской кодификацией. Исламские принципы и элементы английского общего права показаны штриховкой.",
-      "en": "The OECD Global Forum describes Kuwait as a civil-law system with French and Egyptian influences. The hatching shows Islamic principles and elements of English common law."
+      "en": "The OECD Global Forum describes Kuwait as a civil-law system with French and Egyptian influences. The hatching shows Islamic principles and elements of English common law.",
+      "fr": "Le Forum mondial de l’OCDE décrit un système civiliste d’influences française et égyptienne. Les hachures indiquent les principes du droit islamique et les éléments de common law anglaise.",
+      "es": "El Foro Global de la OCDE describe un sistema civilista con influencias francesa y egipcia. El tramado muestra los principios del derecho islámico y los elementos del common law inglés."
     },
     "LS": {
       "basis": "editorial",
       "difference": true,
       "ru": "Обзор ОЭСР подтверждает, что наряду с романо-голландской и английской традициями в местных судах применяется обычное право басото. В архивном описании указаны только первые две составляющие.",
-      "en": "The OECD review confirms that local courts apply Basotho customary law alongside Roman-Dutch and English traditions. The archived description lists only the first two traditions."
+      "en": "The OECD review confirms that local courts apply Basotho customary law alongside Roman-Dutch and English traditions. The archived description lists only the first two traditions.",
+      "fr": "L’étude de l’OCDE confirme que les tribunaux locaux appliquent le droit coutumier basotho aux côtés des traditions romano-néerlandaise et anglaise. La description d’archives mentionne seulement les traditions basotho et romano-néerlandaise.",
+      "es": "El estudio de la OCDE confirma que los tribunales locales aplican el derecho consuetudinario basoto junto con las tradiciones romano-neerlandesa e inglesa. La descripción archivada menciona solo las tradiciones basota y romano-neerlandesa."
     },
     "NO": {
       "basis": "editorial",
       "difference": true,
       "ru": "Архивный профиль называет систему смешанной. Норвежская адвокатская ассоциация относит Норвегию к континентальному праву: главным источником служит законодательство, а судебная практика используется при его толковании. Заливка следует этому описанию.",
-      "en": "The archived profile describes a mixed system. The Norwegian Bar Association classifies Norway as civil law: legislation is the main source and precedent guides its interpretation. The map follows the latter description."
+      "en": "The archived profile describes a mixed system. The Norwegian Bar Association classifies Norway as civil law: legislation is the main source and precedent guides its interpretation. The map follows the latter description.",
+      "fr": "La fiche d’archives présente un système mixte. L’Association du barreau norvégien classe la Norvège parmi les systèmes civilistes et décrit la législation comme source principale, la jurisprudence guidant son interprétation. La carte suit cette seconde classification.",
+      "es": "La ficha archivada describe un sistema mixto. La Asociación Noruega de Abogados clasifica a Noruega como un sistema civilista y señala que la legislación es la fuente principal y la jurisprudencia orienta su interpretación. El mapa sigue esta segunda clasificación."
     },
     "TG": {
       "basis": "editorial",
       "difference": true,
       "ru": "Архивный профиль выделяет обычное право. Тоголезские официальные публикации содержат гражданские и семейные кодифицированные нормы. На карте обычное право показано наряду с континентальной традицией.",
-      "en": "The archived profile identifies customary law. Togo’s official gazette publishes codified civil and family legislation. The map shows customary law alongside the civil-law tradition."
+      "en": "The archived profile identifies customary law. Togo’s official gazette publishes codified civil and family legislation. The map shows customary law alongside the civil-law tradition.",
+      "fr": "La fiche d’archives identifie le droit coutumier. Le Journal officiel du Togo publie les textes codifiés de droit civil et de droit de la famille. La carte indique les traditions coutumière et civiliste.",
+      "es": "La ficha archivada identifica el derecho consuetudinario. El Diario Oficial de Togo publica normas codificadas en materia civil y familiar. El mapa muestra las tradiciones consuetudinaria y civilista."
     },
     "BH": {
       "basis": "editorial",
       "ru": "Основа частноправового регулирования — Гражданский кодекс. Его статья 1 предписывает обращаться к обычаю при отсутствии применимой нормы закона. Factbook отмечает также исламскую и английскую традиции.",
-      "en": "The Civil Code is the basis of private law. Article 1 directs judges to apply custom where no statutory provision applies. Factbook also identifies Islamic and English legal traditions."
+      "en": "The Civil Code is the basis of private law. Article 1 directs judges to apply custom where no statutory provision applies. Factbook also identifies Islamic and English legal traditions.",
+      "fr": "Le Code civil constitue le fondement du droit privé. Son article premier prévoit l’application de la coutume en l’absence de disposition législative applicable. Le Factbook relève aussi les traditions juridique islamique et anglaise.",
+      "es": "El Código Civil es la base del derecho privado. Su artículo 1 dispone que se aplique la costumbre en ausencia de una norma legal aplicable. El Factbook también identifica las tradiciones jurídicas islámica e inglesa."
     },
     "SZ": {
       "basis": "editorial",
       "difference": true,
       "ru": "Судебная власть Эсватини выделяет романо-голландское право и обычное право свази. Статья 252 Конституции называет романо-голландское право общим правом страны. В этом контексте «common law» обозначает действующее романо-голландское право.",
-      "en": "Eswatini’s judiciary identifies Roman-Dutch law and Swazi customary law. Section 252 of the Constitution calls the received Roman-Dutch rules the common law of Eswatini. In this context “common law” refers to the Roman-Dutch tradition."
+      "en": "Eswatini’s judiciary identifies Roman-Dutch law and Swazi customary law. Section 252 of the Constitution calls the received Roman-Dutch rules the common law of Eswatini. In this context “common law” refers to the Roman-Dutch tradition.",
+      "fr": "Le pouvoir judiciaire de l’Eswatini identifie le droit romano-néerlandais et le droit coutumier swazi. À l’article 252 de la Constitution, l’expression « common law » désigne les règles de droit romano-néerlandais reçues en Eswatini.",
+      "es": "El poder judicial de Esuatini identifica el derecho romano-neerlandés y el derecho consuetudinario suazi. En el artículo 252 de la Constitución, la expresión «common law» se refiere a las normas romano-neerlandesas incorporadas al ordenamiento de Esuatini."
     }
   }
 }

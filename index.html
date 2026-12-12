@@ -31,9 +31,11 @@
       <div class="header-actions">
         <button id="aboutButton" data-i18n="about"></button>
         <label class="language-picker">
-          <select id="languageSelect" aria-label="Язык / Language">
-            <option value="ru">Русский</option>
-            <option value="en">English</option>
+          <select id="languageSelect" data-i18n-aria="languageLabel" aria-label="Язык">
+            <option value="ru" lang="ru">Русский</option>
+            <option value="en" lang="en">English</option>
+            <option value="fr" lang="fr">Français</option>
+            <option value="es" lang="es">Español</option>
           </select>
         </label>
       </div>
@@ -196,7 +198,8 @@
     <p data-i18n="aboutCompiler"></p>
   </dialog>
   <noscript><p class="wrap">Включите JavaScript / Enable JavaScript.</p></noscript>
-  <script src="locales.js?v=20261209-map-notes" defer></script>
-  <script src="app.js?v=20261209-definition-text" defer></script>
+  <script src="locales.js?v=20261212-fr-es" defer></script>
+  <script src="locales-fr-es.js?v=20261212-fr-es" defer></script>
+  <script src="app.js?v=20261212-fr-es" defer></script>
 </body>
 </html>

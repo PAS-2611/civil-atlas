@@ -1,7 +1,8 @@
 'use strict';
 
 const byId = id => document.getElementById(id);
-const language = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ru';
+const requestedLanguage = new URLSearchParams(location.search).get('lang');
+const language = Object.hasOwn(window.CIVIL_ATLAS_LOCALES, requestedLanguage) ? requestedLanguage : 'ru';
 const ui = window.CIVIL_ATLAS_LOCALES[language];
 const copy = {
  ru: {
@@ -41,6 +42,44 @@ const copy = {
   linkOnly: 'Reference link',
   license: 'Editorial adaptation licence',
   unavailable: 'Could not load the source list.'
+ },
+ fr: {
+  heading: 'Sources de la classification',
+  method: 'Chaque fiche indique les sources et le fondement de la classification. Les travaux russes sont cités lorsqu’ils étudient la juridiction concernée. Les documents dont la licence ouverte n’a pas pu être confirmée sont indiqués par un lien.',
+  differences: 'Afficher uniquement les divergences',
+  count: n => `${n} ${n === 1 ? 'fiche trouvée' : 'fiches trouvées'}`,
+  source: 'Fondement',
+  noSource: 'Aucune source confirmant la classification n’a encore été trouvée.',
+  editorial: 'Appréciation éditoriale fondée sur les sources citées',
+  direct: 'Classification indiquée dans l’étude citée',
+  archiveBasis: 'Classification fondée sur une fiche d’archives',
+  shared: 'Tradition juridique du pays dans son ensemble',
+  unclassified: 'Sources insuffisantes',
+  difference: 'Divergence de classement ou de périmètre',
+  openWork: 'Licence ouverte',
+  archive: 'Référence archivée',
+  linkOnly: 'Lien de référence',
+  license: 'Licence de l’adaptation éditoriale',
+  unavailable: 'Impossible de charger la liste des sources.'
+ },
+ es: {
+  heading: 'Fuentes de la clasificación',
+  method: 'Cada ficha indica las fuentes y el fundamento de la clasificación. Se citan trabajos rusos cuando estudian la jurisdicción correspondiente. Los materiales cuya licencia abierta no se ha podido confirmar se indican mediante un enlace.',
+  differences: 'Mostrar solo las discrepancias',
+  count: n => `${n} ${n === 1 ? 'ficha encontrada' : 'fichas encontradas'}`,
+  source: 'Fundamento',
+  noSource: 'Aún no se ha encontrado una fuente que confirme la clasificación.',
+  editorial: 'Valoración editorial basada en las fuentes citadas',
+  direct: 'Clasificación indicada en el estudio citado',
+  archiveBasis: 'Clasificación basada en una ficha archivada',
+  shared: 'Tradición jurídica del país en su conjunto',
+  unclassified: 'Fuentes insuficientes',
+  difference: 'Diferencias de clasificación o de alcance',
+  openWork: 'Licencia abierta',
+  archive: 'Referencia archivada',
+  linkOnly: 'Enlace de referencia',
+  license: 'Licencia de la adaptación editorial',
+  unavailable: 'No se pudo cargar la lista de fuentes.'
  }
 }[language];
 const familyLabels = {
@@ -60,7 +99,7 @@ const normalize = value => String(value ?? '').toLocaleLowerCase().replace(/ё/g
 const search = byId('evidenceSearch');
 const differences = byId('evidenceDifferences');
 const list = byId('evidenceEntries');
-const cacheVersion = '20261208-language-label';
+const cacheVersion = '20261212-fr-es';
 
 function sourceHTML(source) {
  const licence = source.license && source.licenseUrl;
@@ -71,7 +110,7 @@ function sourceHTML(source) {
 }
 
 function rowHTML(entry, sources, reviews) {
- const name = entry.labels[language];
+ const name = entry.labels[language] || entry.labels.en;
  const {family} = entry;
  const review = reviews[entry.id];
  const familyName = ui[familyLabels[family.family]] || ui.familyUncertain;
@@ -82,15 +121,16 @@ function rowHTML(entry, sources, reviews) {
   'shared-tradition': copy.shared, unclassified: copy.unclassified
  }[family.classificationBasis] || (onlyArchive ? copy.archiveBasis : copy.editorial);
  const directLink = `./?lang=${language}#${encodeURIComponent(entry.id)}`;
- const note = family[language === 'ru' ? 'note' : 'noteEn'];
- const reviewText = review?.[language];
+ const note = family[{ru:'note', en:'noteEn', fr:'noteFr', es:'noteEs'}[language]];
+ const explanation = review?.[language] || note;
+ const fallback = review?.en || family.noteEn;
  return `<details class="evidence-entry" id="${escapeHTML(entry.id)}">
   <summary><strong>${escapeHTML(name)}</strong><span>${escapeHTML(familyName)}</span></summary>
   <div class="evidence-body">
    ${components ? `<p>${escapeHTML(components)}</p>` : ''}
    <p class="evidence-basis">${escapeHTML(basis)}</p>
    ${review?.difference ? `<p class="evidence-difference"><strong>${escapeHTML(copy.difference)}</strong></p>` : ''}
-   ${reviewText || note ? `<p>${escapeHTML(reviewText || note)}</p>` : ''}
+   ${explanation ? `<p>${escapeHTML(explanation)}</p>` : fallback ? `<p lang="en">${escapeHTML(fallback)}</p>` : ''}
    ${sourceLinks.length ? `<ul aria-label="${escapeHTML(copy.source)}">${sourceLinks.map(sourceHTML).join('')}</ul>` :
     `<p>${escapeHTML(copy.noSource)}</p>`}
    <a class="evidence-atlas-link" href="${directLink}">${escapeHTML(ui.atlas)}</a>
@@ -120,10 +160,10 @@ async function start() {
  license.textContent = `${copy.license} · ${methodology.license}`;
  license.href = methodology.licenseUrl;
  const rows = jurisdictions
-  .slice().sort((a,b) => a.labels[language].localeCompare(b.labels[language], language))
+  .slice().sort((a,b) => (a.labels[language] || a.labels.en).localeCompare(b.labels[language] || b.labels.en, language))
   .map(entry => ({
    entry,
-   tokens: normalize([entry.id, entry.labels.ru, entry.labels.en, entry.aliases].join(' ')),
+   tokens: normalize([entry.id, ...Object.values(entry.labels), entry.aliases].join(' ')),
    markup: rowHTML(entry, sourceIndex, reviews)
   }));
  function render() {

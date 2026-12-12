@@ -9,12 +9,14 @@ en:{
 };
 
 Object.assign(window.CIVIL_ATLAS_LOCALES.ru,{
+ "languageLabel": "Язык",
 
 
  familyIntro:'Заливка показывает основную правовую традицию, штриховка — дополнительные.',
  familyMethodNote:'Классификация опирается на работы В. Е. Чиркина, И. Ю. Богдановской и Н. Ю. Ерпылёвой с соавторами. Сведения по отдельным юрисдикциям сверены с официальными источниками и открытыми справочниками.'
 });
 Object.assign(window.CIVIL_ATLAS_LOCALES.en,{
+ "languageLabel": "Language",
 
 
  familyIntro:'The fill shows the main legal tradition. Hatching shows additional traditions.',

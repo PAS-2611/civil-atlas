@@ -83,10 +83,12 @@ const sourceStatus=c=>c.isOverview?t('overviewStatus'):!c.hasSources?t('noSource
 const areaKeys={civil:'areaCivil',family:'areaFamily',labour:'areaLabour',commercial:'areaCommercial',succession:'areaSuccession',property:'areaProperty',intellectual:'areaIntellectual',portals:'areaPortals'};
 const sourceArea=source=>source.kind==='portal'?'portals':Object.hasOwn(areaKeys,source.legalArea)?source.legalArea:'civil';
 function applyLocale(){
- document.documentElement.lang=state.language;document.title=t('appTitle');$('#languageSelect').innerHTML=Object.entries(window.CIVIL_ATLAS_LOCALES).map(([code,d])=>`<option value="${code}">${escapeHTML(d.languageName)}</option>`).join('');$('#languageSelect').value=state.language;
+ document.documentElement.lang=state.language;document.title=t('appTitle');
+ $('#languageSelect').value=state.language;
  for(const el of $$('[data-i18n]'))el.textContent=t(el.dataset.i18n);
  for(const el of $$('[data-i18n-placeholder]'))el.placeholder=t(el.dataset.i18nPlaceholder);
  for(const el of $$('[data-i18n-aria]'))el.setAttribute('aria-label',t(el.dataset.i18nAria));
+ for(const link of $$('.masthead .brand, footer .footer-brand'))link.href=`./?lang=${state.language}`;
  for(const link of $$('[data-family-evidence-link]'))link.href=`./family-evidence.html?lang=${state.language}`;
  $('#aboutHealthLegend').innerHTML=healthLegendHTML();
  renderCoverage();
@@ -115,7 +117,8 @@ function matches(c){
 }
 function indexLetter(entry){
  const root=getCountry(entry)||entry;
- return label(root).trim().charAt(0).toLocaleUpperCase(state.language).replace('Ё','Е');
+ const letter=label(root).trim().charAt(0).toLocaleUpperCase(state.language).replace('Ё','Е');
+ return ['fr','es'].includes(state.language)&&letter!=='Ñ'?letter.normalize('NFD').replace(/\p{M}/gu,''):letter;
 }
 function renderAlphabet(rows){
  const letters=[...new Set(rows.map(indexLetter).filter(Boolean))]
@@ -156,7 +159,9 @@ function renderCards(){
 }
 function safeLink(url,base){try{const u=new URL(url,base);return ['https:','http:'].includes(u.protocol)?escapeHTML(u.href):'#';}catch{return '#';}}
 function documentTitle(s){
- const original=s.originalTitle||s.title;const translated=s.titleTranslations?.[state.language]||original;const sourceLanguage=s.localized?.language?.en;const sameLanguage=(state.language==='ru'&&sourceLanguage==='Russian')||(state.language==='en'&&sourceLanguage==='English');
+ const original=s.originalTitle||s.title;const translated=s.titleTranslations?.[state.language]||original;
+ const sourceLanguage=s.localized?.language?.en;
+ const sameLanguage=sourceLanguage&&sourceLanguage==={ru:'Russian',en:'English',fr:'French',es:'Spanish'}[state.language];
  return `<bdi dir="auto">${escapeHTML(original)}</bdi>${!sameLanguage&&normalize(original)!==normalize(translated)?`<span class="translated-title"> (${escapeHTML(translated)})</span>`:''}`;
 }
 function healthLabel(s){return t(({green:'healthGreen',orange:'healthOrange',red:'healthRed'})[s.sourceHealth?.status]||'healthRed');}
@@ -188,9 +193,10 @@ function sourceHTML(s,{fullTitle=false}={}){
  const sourceMeta=`${languageName?`<p class="source-meta">${escapeHTML(t('sourceLanguages',{language:languageName}))}</p>`:''}
  <ul class="source-list"><li><a href="${href}" target="_blank" rel="noopener noreferrer">${escapeHTML(provider)}</a>${edition?` · ${escapeHTML(edition)}`:''}</li></ul>`;
  const part=fullTitle?null:s.presentation;
- const title=part&&!part.overview?(part.partOriginal?`<bdi dir="auto">${escapeHTML(part.partOriginal)}</bdi><span class="translated-title"> (${escapeHTML(part.part[state.language])})</span>`:escapeHTML(part.part[state.language])):documentTitle(s);
- const accessibleTitle=part?escapeHTML((part.group.title[state.language]||part.group.originalTitle)+' · '+part.part[state.language]):'';
- return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${href}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language])}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary>${sourceMeta}${alternativeHTML(s)}</details></article>`;
+ const partName=part&&(part.part[state.language]||part.part.en);
+ const title=part&&!part.overview?(part.partOriginal?`<bdi dir="auto">${escapeHTML(part.partOriginal)}</bdi><span class="translated-title"> (${escapeHTML(partName)})</span>`:escapeHTML(partName)):documentTitle(s);
+ const accessibleTitle=part?escapeHTML((part.group.title[state.language]||part.group.originalTitle)+' · '+partName):'';
+ return `<article class="source-item ${part?'code-part':''}">${part?'':`<div class="source-kind">${kind}</div>`}<div class="source-title-row"><a class="source-link" href="${href}" target="_blank" rel="noopener noreferrer" ${part?`aria-label="${accessibleTitle}"`:''}><span class="document-title">${title}</span><span aria-hidden="true">↗</span></a>${healthDotHTML(s)}</div>${part?`<p class="document-description">${escapeHTML(part.summary[state.language]||part.summary.en)}</p>`:''}<details class="source-details"><summary>${t('sourceDetails')}</summary>${sourceMeta}${alternativeHTML(s)}</details></article>`;
 }
 function inventoryHTML(c){
  const groups=new Map();
@@ -202,7 +208,8 @@ function inventoryHTML(c){
  }
  const ordered=[...groups.values()].sort((a,b)=>Object.keys(areaKeys).indexOf(a.document?.area||a.area)-Object.keys(areaKeys).indexOf(b.document?.area||b.area));
  const groupHTML=(g,i)=>{
-  const title=g.document?`<bdi dir="auto">${escapeHTML(g.document.originalTitle)}</bdi>${state.language!==g.document.language?`<span class="translated-title"> (${escapeHTML(g.document.title[state.language])})</span>`:''}`:t(areaKeys[g.area]);
+  const translation=g.document?.title[state.language];
+  const title=g.document?`<bdi dir="auto">${escapeHTML(g.document.originalTitle)}</bdi>${translation&&state.language!==g.document.language?`<span class="translated-title"> (${escapeHTML(translation)})</span>`:''}`:t(areaKeys[g.area]);
   const items=g.items.sort((a,b)=>(a.presentation?.order||0)-(b.presentation?.order||0));
   return `<details class="act-area ${g.document?'document-group':''}" ${i===0?'open':''}><summary><span>${title}${g.document?`<small>${t('codeParts',{count:g.document.partCount||items.length})}</small>`:''}</span>${g.document?'':`<span class="act-count">${items.length}</span>`}</summary><div class="act-items">${items.map(source=>sourceHTML(source)).join('')}</div></details>`;
  };
@@ -335,7 +342,7 @@ function drawScene(){
  $('#mapOutlines').innerHTML=outline?`<path d="${scenePath(outline)}" class="country-union-outline"/>`:'';
  state.sceneKey=key;
 }
-const mapLabelNames={CN:{ru:'Китай',en:'China'},GL:{ru:'Гренландия',en:'Greenland'},ZA:{ru:'ЮАР',en:'South Africa'}};
+const mapLabelNames={CN:{ru:'Китай',en:'China',fr:'Chine',es:'China'},GL:{ru:'Гренландия',en:'Greenland',fr:'Groenland',es:'Groenlandia'},ZA:{ru:'ЮАР',en:'South Africa'}};
 function renderMapLabels(){
  const layer=$('#mapLabels');
  if(!state.focus&&state.zoom<=1){
@@ -504,7 +511,7 @@ function updateCamera(){updateHatchTransform();$('#worldMap').setAttribute('view
 function zoom(factor){const next=Math.min(16,Math.max(.5,state.zoom*factor)),scale=state.zoom/next;const[x,y,w,h]=state.camera;state.camera=[x+w*(1-scale)/2,y+h*(1-scale)/2,w*scale,h*scale];state.zoom=next;updateCamera();}
 function reset(){state.query='';state.letter='';state.region='Все страны';state.limit=12;$('#search').value='';render();updateURL();}
 async function init(){applyLocale();try{
- const getJSON=(f,version='20261208-language-label')=>fetch(f+'?v='+version).then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
+ const getJSON=(f,version='20261212-fr-es')=>fetch(f+'?v='+version).then(r=>{if(!r.ok)throw Error(r.status);return r.json();});let mapData;
  [state.entries,mapData,state.familyData]=await Promise.all([getJSON('jurisdictions.json'),getJSON('map.json','20261209-map-notes'),getJSON('families.json')]);
  state.countries=state.entries.filter(entry=>!entry.parentId);
  state.map=mapData.features;state.worldMap=mapData.worldFeatures;state.mapLabels=mapData.labels||[];state.mapCountries=mapData.countries;$('#sourceCount').textContent=state.entries.length;
