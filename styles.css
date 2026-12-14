@@ -645,8 +645,6 @@ body[data-view="list"] .workspace { margin-top: 16px; }
   font-size: .875rem;
 }
 .wall-caption small { color: var(--muted); font-size: .8125rem; }
-.wall-caption .map-credit { margin-inline-start: auto; }
-.wall-caption .map-credit a { text-decoration: underline; text-underline-offset: .15em; }
 #mapLabels { pointer-events: none; }
 #mapLabels text {
   text-anchor: middle;
