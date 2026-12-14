@@ -1,8 +1,7 @@
 'use strict';
 
 const byId = id => document.getElementById(id);
-const requestedLanguage = new URLSearchParams(location.search).get('lang');
-const language = Object.hasOwn(window.CIVIL_ATLAS_LOCALES, requestedLanguage) ? requestedLanguage : 'ru';
+const language = window.getCivilAtlasLanguage();
 const ui = window.CIVIL_ATLAS_LOCALES[language];
 const copy = {
  ru: {

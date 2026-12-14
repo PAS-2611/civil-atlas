@@ -210,7 +210,6 @@ Object.assign(window.CIVIL_ATLAS_LOCALES, {
     "aboutAccessLimits": "L’accès à certaines ressources juridiques peut être restreint selon la région depuis laquelle vous ouvrez le lien.",
     "aboutStatusHeading": "État du projet",
     "aboutStatus": "Le projet est en cours de développement. Le catalogue s’enrichit et ses fiches sont révisées. Elles peuvent contenir des coquilles, des inexactitudes ou des informations périmées.",
-    "aboutCompiler": "Atlas réalisé par Pavel Alekseevich Skulkin.",
     "languageLabel": "Langue"
   },
   "es": {
@@ -422,7 +421,6 @@ Object.assign(window.CIVIL_ATLAS_LOCALES, {
     "aboutAccessLimits": "El acceso a algunos recursos jurídicos puede estar restringido según la región desde la que abra el enlace.",
     "aboutStatusHeading": "Estado del proyecto",
     "aboutStatus": "El proyecto está en desarrollo. El catálogo se amplía y sus fichas se revisan. Pueden contener erratas, imprecisiones o información desactualizada.",
-    "aboutCompiler": "Atlas compilado por Pavel Alekseevich Skulkin.",
     "languageLabel": "Idioma"
   }
 });

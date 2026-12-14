@@ -226,8 +226,7 @@ Object.assign(window.CIVIL_ATLAS_LOCALES.ru,{
  "aboutChecks": "Цветной кружок рядом со ссылкой показывает, удалось ли посредством автоматизированной проверки подтвердить ссылку и обновляется ли источник.",
  "aboutAccessLimits": "Доступ к отдельным правовым ресурсам может быть ограничен в зависимости от региона, из которого вы открываете ссылку.",
  "aboutStatusHeading": "Состояние проекта",
- "aboutStatus": "Проект находится в стадии разработки. Каталог пополняется, а сведения уточняются. В карточках возможны опечатки, неточности и устаревшие данные.",
- "aboutCompiler": "Составитель атласа — Павел Алексеевич Скулкин."
+ "aboutStatus": "Проект находится в стадии разработки. Каталог пополняется, а сведения уточняются. В карточках возможны опечатки, неточности и устаревшие данные."
 });
 Object.assign(window.CIVIL_ATLAS_LOCALES.en,{
  "familyIntro": "The fill shows the main legal tradition and hatching shows additional traditions. Some apply only to particular communities or areas of law.",
@@ -240,6 +239,16 @@ Object.assign(window.CIVIL_ATLAS_LOCALES.en,{
  "aboutChecks": "The coloured dot next to a link shows whether automated checks verified the link and whether the source is maintained.",
  "aboutAccessLimits": "Access to some legal resources may be restricted depending on the region from which you open the link.",
  "aboutStatusHeading": "Project status",
- "aboutStatus": "The project is under development. The catalogue is growing and its entries are being reviewed. Entries may contain typos, inaccuracies or outdated information.",
- "aboutCompiler": "Atlas compiled by Pavel Alekseevich Skulkin."
+ "aboutStatus": "The project is under development. The catalogue is growing and its entries are being reviewed. Entries may contain typos, inaccuracies or outdated information."
 });
+
+window.getCivilAtlasLanguage = function () {
+ const requested = new URLSearchParams(location.search).get('lang');
+ const supported = language => Object.hasOwn(window.CIVIL_ATLAS_LOCALES, language);
+ if (supported(requested)) return requested;
+ try {
+  const saved = localStorage.getItem('civilAtlas.language');
+  if (supported(saved)) return saved;
+ } catch {}
+ return 'en';
+};

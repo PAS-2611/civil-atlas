@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#223b38">
-  <meta name="description" content="Civil Atlas: civil and related legislation, legal families and regional jurisdictions worldwide. Russian and English.">
-  <title>Civil Atlas — гражданское право мира</title>
+  <meta name="description" content="Civil Atlas: civil and related legislation, legal families and regional jurisdictions worldwide.">
+  <title>Civil Atlas — civil law worldwide</title>
   <link rel="icon" href="favicon.svg?v=atlas-book" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=20261209-definition-text">
 </head>
@@ -31,9 +31,9 @@
       <div class="header-actions">
         <button id="aboutButton" data-i18n="about"></button>
         <label class="language-picker">
-          <select id="languageSelect" data-i18n-aria="languageLabel" aria-label="Язык">
+          <select id="languageSelect" data-i18n-aria="languageLabel" aria-label="Language">
             <option value="ru" lang="ru">Русский</option>
-            <option value="en" lang="en">English</option>
+            <option value="en" lang="en" selected>English</option>
             <option value="fr" lang="fr">Français</option>
             <option value="es" lang="es">Español</option>
           </select>
@@ -195,11 +195,10 @@
     <div id="aboutHealthLegend"></div>
     <h3 data-i18n="aboutStatusHeading"></h3>
     <p data-i18n="aboutStatus"></p>
-    <p data-i18n="aboutCompiler"></p>
   </dialog>
-  <noscript><p class="wrap">Включите JavaScript / Enable JavaScript.</p></noscript>
-  <script src="locales.js?v=20261212-fr-es" defer></script>
-  <script src="locales-fr-es.js?v=20261212-fr-es" defer></script>
-  <script src="app.js?v=20261212-fr-es" defer></script>
+  <noscript><p class="wrap">Enable JavaScript to use Civil Atlas.</p></noscript>
+  <script src="locales.js?v=20261214-about" defer></script>
+  <script src="locales-fr-es.js?v=20261214-about" defer></script>
+  <script src="app.js?v=20261212-default-en" defer></script>
 </body>
 </html>

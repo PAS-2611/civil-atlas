@@ -1,10 +1,9 @@
 'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const viewLinks=$$('.masthead nav a[data-view]');
-let initialLanguage='ru';try{initialLanguage=new URL(location.href).searchParams.get('lang')||localStorage.getItem('civilAtlas.language')||'ru';}catch{}
 const comparisonDefaults=['FR','DE','IT'];
 const comparisonKeys=['left','right','third'];
-const state={comparison:[...comparisonDefaults],letter:'',language:Object.hasOwn(window.CIVIL_ATLAS_LOCALES,initialLanguage)?initialLanguage:'ru',countries:[],entries:[],map:[],mapLabels:[],worldMap:[],mapCountries:[],familyData:null,selected:'',region:'Все страны',query:'',limit:12,view:'map',focus:'',pacific:false,camera:[0,0,1000,460],zoom:1,sceneKey:'',openCountries:new Set()};
+const state={comparison:[...comparisonDefaults],letter:'',language:window.getCivilAtlasLanguage(),countries:[],entries:[],map:[],mapLabels:[],worldMap:[],mapCountries:[],familyData:null,selected:'',region:'Все страны',query:'',limit:12,view:'map',focus:'',pacific:false,camera:[0,0,1000,460],zoom:1,sceneKey:'',openCountries:new Set()};
 const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=s=>String(s||'').toLocaleLowerCase().replace(/ё/g,'е').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const searchTokens=query=>normalize(query).match(/[\p{L}\p{N}]+/gu)||[];
