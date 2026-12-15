@@ -657,7 +657,7 @@
         "provider": "Argentina.gob.ar",
         "kind": "code",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Código Civil y Comercial de la Nación",
         "originalTitle": "Código Civil y Comercial de la Nación",
@@ -691,6 +691,99 @@
             }
           }
         ]
+      },
+      {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/638/actualizacion",
+        "provider": "Argentina.gob.ar",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон № 24.240 о защите потребителей",
+        "originalTitle": "Ley 24.240 de Defensa del Consumidor",
+        "titleTranslations": {
+          "ru": "Закон № 24.240 о защите потребителей",
+          "en": "Consumer Protection Act No. 24,240",
+          "fr": "Loi nº 24.240 sur la protection des consommateurs",
+          "es": "Ley 24.240 de Defensa del Consumidor"
+        },
+        "language": "Испанский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Argentina.gob.ar",
+            "en": "Argentina.gob.ar"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-19550-25553/actualizacion",
+        "provider": "Argentina.gob.ar",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Общий закон о товариществах и обществах № 19.550",
+        "originalTitle": "Ley General de Sociedades Nº 19.550",
+        "titleTranslations": {
+          "ru": "Общий закон о товариществах и обществах № 19.550",
+          "en": "General Companies Act No. 19,550",
+          "fr": "Loi générale nº 19.550 sur les sociétés",
+          "es": "Ley General de Sociedades Nº 19.550"
+        },
+        "language": "Испанский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Argentina.gob.ar",
+            "en": "Argentina.gob.ar"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/25552/actualizacion",
+        "provider": "Argentina.gob.ar",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон № 20.744 о трудовом договоре",
+        "originalTitle": "Ley de Contrato de Trabajo Nº 20.744",
+        "titleTranslations": {
+          "ru": "Закон № 20.744 о трудовом договоре",
+          "en": "Employment Contract Act No. 20,744",
+          "fr": "Loi nº 20.744 sur le contrat de travail",
+          "es": "Ley de Contrato de Trabajo Nº 20.744"
+        },
+        "language": "Испанский",
+        "legalArea": "labour",
+        "localized": {
+          "provider": {
+            "ru": "Argentina.gob.ar",
+            "en": "Argentina.gob.ar"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
       }
     ],
     "subdivisions": []
@@ -1099,7 +1192,7 @@
             "provider": "Northern Territory Legislation",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Северная территория — законодательство",
             "originalTitle": "Northern Territory Legislation",
@@ -1172,7 +1265,7 @@
             "provider": "Victorian Legislation",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Виктория — законодательство",
             "originalTitle": "Victorian legislation",
@@ -1199,14 +1292,13 @@
             "alternatives": []
           },
           {
-            "url": "https://content.legislation.vic.gov.au/sites/default/files/2026-02/58-6420aa130-authorised.pdf",
-            "provider": "Chief Parliamentary Counsel — Victoria",
+            "url": "https://www.legislation.vic.gov.au/in-force/acts/wrongs-act-1958",
+            "provider": "Victorian Legislation",
             "kind": "law",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
-            "editionType": "snapshot",
-            "title": "Wrongs Act 1958",
+            "title": "Закон о гражданских правонарушениях 1958 года",
             "originalTitle": "Wrongs Act 1958",
             "titleTranslations": {
               "ru": "Закон о гражданских правонарушениях 1958 года",
@@ -1218,8 +1310,8 @@
             "legalArea": "civil",
             "localized": {
               "provider": {
-                "ru": "Chief Parliamentary Counsel — Victoria",
-                "en": "Chief Parliamentary Counsel — Victoria"
+                "ru": "Victorian Legislation",
+                "en": "Victorian Legislation"
               },
               "language": {
                 "ru": "Английский",
@@ -1228,7 +1320,17 @@
                 "es": "inglés"
               }
             },
-            "alternatives": []
+            "alternatives": [
+              {
+                "url": "https://content.legislation.vic.gov.au/sites/default/files/2026-02/58-6420aa130-authorised.pdf",
+                "provider": "Chief Parliamentary Counsel — Victoria · PDF",
+                "kind": "same-publisher",
+                "sourceHealth": {
+                  "status": "orange"
+                },
+                "editionType": "snapshot"
+              }
+            ]
           }
         ]
       },
@@ -1600,7 +1702,7 @@
             "provider": "South Australian Legislation",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Южная Австралия — законодательство",
             "originalTitle": "South Australian Legislation",
@@ -1812,7 +1914,7 @@
         "provider": "Northern Territory Legislation",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Северная территория — законодательство",
         "originalTitle": "Northern Territory Legislation",
@@ -1902,7 +2004,7 @@
         "provider": "Victorian Legislation",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Виктория — законодательство",
         "originalTitle": "Victorian legislation",
@@ -1929,14 +2031,13 @@
         "alternatives": []
       },
       {
-        "url": "https://content.legislation.vic.gov.au/sites/default/files/2026-02/58-6420aa130-authorised.pdf",
-        "provider": "Chief Parliamentary Counsel — Victoria",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/wrongs-act-1958",
+        "provider": "Victorian Legislation",
         "kind": "law",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
-        "editionType": "snapshot",
-        "title": "Wrongs Act 1958",
+        "title": "Закон о гражданских правонарушениях 1958 года",
         "originalTitle": "Wrongs Act 1958",
         "titleTranslations": {
           "ru": "Закон о гражданских правонарушениях 1958 года",
@@ -1948,8 +2049,8 @@
         "legalArea": "civil",
         "localized": {
           "provider": {
-            "ru": "Chief Parliamentary Counsel — Victoria",
-            "en": "Chief Parliamentary Counsel — Victoria"
+            "ru": "Victorian Legislation",
+            "en": "Victorian Legislation"
           },
           "language": {
             "ru": "Английский",
@@ -1958,7 +2059,17 @@
             "es": "inglés"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://content.legislation.vic.gov.au/sites/default/files/2026-02/58-6420aa130-authorised.pdf",
+            "provider": "Chief Parliamentary Counsel — Victoria · PDF",
+            "kind": "same-publisher",
+            "sourceHealth": {
+              "status": "orange"
+            },
+            "editionType": "snapshot"
+          }
+        ]
       }
     ],
     "subdivisions": []
@@ -2415,7 +2526,7 @@
         "provider": "South Australian Legislation",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Южная Австралия — законодательство",
         "originalTitle": "South Australian Legislation",
@@ -4354,7 +4465,7 @@
         "provider": "Planalto",
         "kind": "code",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Código Civil — Lei 10.406/2002",
         "originalTitle": "Código Civil — Lei n.º 10.406, de 10 de janeiro de 2002",
@@ -4405,6 +4516,130 @@
             }
           }
         ]
+      },
+      {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+        "provider": "Planalto",
+        "kind": "code",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Кодекс о защите прав потребителей",
+        "originalTitle": "Código de Defesa do Consumidor (Lei nº 8.078/1990)",
+        "titleTranslations": {
+          "ru": "Кодекс о защите прав потребителей",
+          "en": "Consumer Protection Code",
+          "fr": "Code de la consommation",
+          "es": "Código de Defensa del Consumidor"
+        },
+        "language": "Португальский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Planalto",
+            "en": "Planalto"
+          },
+          "language": {
+            "ru": "Португальский",
+            "en": "Portuguese",
+            "fr": "portugais",
+            "es": "portugués"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm",
+        "provider": "Planalto",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об акционерных обществах",
+        "originalTitle": "Lei nº 6.404/1976 — Sociedades por Ações",
+        "titleTranslations": {
+          "ru": "Закон об акционерных обществах",
+          "en": "Corporations Act",
+          "fr": "Loi sur les sociétés par actions",
+          "es": "Ley de Sociedades por Acciones"
+        },
+        "language": "Португальский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Planalto",
+            "en": "Planalto"
+          },
+          "language": {
+            "ru": "Португальский",
+            "en": "Portuguese",
+            "fr": "portugais",
+            "es": "portugués"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+        "provider": "Planalto",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Свод законов о труде",
+        "originalTitle": "Consolidação das Leis do Trabalho (Decreto-Lei nº 5.452/1943)",
+        "titleTranslations": {
+          "ru": "Свод законов о труде",
+          "en": "Consolidation of Labour Laws",
+          "fr": "Consolidation des lois du travail",
+          "es": "Consolidación de las Leyes del Trabajo"
+        },
+        "language": "Португальский",
+        "legalArea": "labour",
+        "localized": {
+          "provider": {
+            "ru": "Planalto",
+            "en": "Planalto"
+          },
+          "language": {
+            "ru": "Португальский",
+            "en": "Portuguese",
+            "fr": "portugais",
+            "es": "portugués"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+        "provider": "Planalto",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о правах детей и подростков",
+        "originalTitle": "Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)",
+        "titleTranslations": {
+          "ru": "Закон о правах детей и подростков",
+          "en": "Child and Adolescent Statute",
+          "fr": "Statut de l’enfant et de l’adolescent",
+          "es": "Estatuto del Niño y del Adolescente"
+        },
+        "language": "Португальский",
+        "legalArea": "family",
+        "localized": {
+          "provider": {
+            "ru": "Planalto",
+            "en": "Planalto"
+          },
+          "language": {
+            "ru": "Португальский",
+            "en": "Portuguese",
+            "fr": "portugais",
+            "es": "portugués"
+          }
+        },
+        "alternatives": []
       }
     ],
     "subdivisions": []
@@ -5255,7 +5490,7 @@
             "provider": "Alberta King’s Printer",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Альберта — законодательство",
             "originalTitle": "Alberta King’s Printer",
@@ -5502,6 +5737,14 @@
             },
             "alternatives": [
               {
+                "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1",
+                "provider": "Légis Québec · Français",
+                "kind": "same-publisher",
+                "sourceHealth": {
+                  "status": "green"
+                }
+              },
+              {
                 "url": "https://www.canlii.org/en/qc/laws/stat/cqlr-c-n-1.1/latest/cqlr-c-n-1.1.html",
                 "provider": "CanLII",
                 "kind": "document",
@@ -5541,6 +5784,14 @@
               }
             },
             "alternatives": [
+              {
+                "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-27",
+                "provider": "Légis Québec · Français",
+                "kind": "same-publisher",
+                "sourceHealth": {
+                  "status": "green"
+                }
+              },
               {
                 "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-27?langCont=en",
                 "provider": "Légis Québec — Éditeur officiel du Québec",
@@ -5646,7 +5897,7 @@
             "provider": "Manitoba Laws",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Манитоба — законодательство",
             "originalTitle": "Manitoba Laws",
@@ -5874,7 +6125,7 @@
             "provider": "House of Assembly NL",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Ньюфаундленд и Лабрадор — законодательство",
             "originalTitle": "Statutes & Regulations",
@@ -6338,7 +6589,7 @@
             "provider": "Yukon Legislation",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Юкон — законодательство",
             "originalTitle": "Yukon Legislation",
@@ -6429,7 +6680,7 @@
         "provider": "Alberta King’s Printer",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Альберта — законодательство",
         "originalTitle": "Alberta King’s Printer",
@@ -6710,6 +6961,14 @@
         },
         "alternatives": [
           {
+            "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/N-1.1",
+            "provider": "Légis Québec · Français",
+            "kind": "same-publisher",
+            "sourceHealth": {
+              "status": "green"
+            }
+          },
+          {
             "url": "https://www.canlii.org/en/qc/laws/stat/cqlr-c-n-1.1/latest/cqlr-c-n-1.1.html",
             "provider": "CanLII",
             "kind": "document",
@@ -6749,6 +7008,14 @@
           }
         },
         "alternatives": [
+          {
+            "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-27",
+            "provider": "Légis Québec · Français",
+            "kind": "same-publisher",
+            "sourceHealth": {
+              "status": "green"
+            }
+          },
           {
             "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-27?langCont=en",
             "provider": "Légis Québec — Éditeur officiel du Québec",
@@ -6871,7 +7138,7 @@
         "provider": "Manitoba Laws",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Манитоба — законодательство",
         "originalTitle": "Manitoba Laws",
@@ -7150,7 +7417,7 @@
         "provider": "House of Assembly NL",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Ньюфаундленд и Лабрадор — законодательство",
         "originalTitle": "Statutes & Regulations",
@@ -7716,7 +7983,7 @@
         "provider": "Yukon Legislation",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Юкон — законодательство",
         "originalTitle": "Yukon Legislation",
@@ -10795,6 +11062,68 @@
             "editionType": "snapshot"
           }
         ]
+      },
+      {
+        "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069414/",
+        "provider": "Légifrance",
+        "kind": "code",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Кодекс интеллектуальной собственности",
+        "originalTitle": "Code de la propriété intellectuelle",
+        "titleTranslations": {
+          "ru": "Кодекс интеллектуальной собственности",
+          "en": "Intellectual Property Code",
+          "fr": "Code de la propriété intellectuelle",
+          "es": "Código de la Propiedad Intelectual"
+        },
+        "language": "Французский",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "Légifrance",
+            "en": "Légifrance"
+          },
+          "language": {
+            "ru": "Французский",
+            "en": "French",
+            "fr": "français",
+            "es": "francés"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006073984/",
+        "provider": "Légifrance",
+        "kind": "code",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Страховой кодекс",
+        "originalTitle": "Code des assurances",
+        "titleTranslations": {
+          "ru": "Страховой кодекс",
+          "en": "Insurance Code",
+          "fr": "Code des assurances",
+          "es": "Código de Seguros"
+        },
+        "language": "Французский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Légifrance",
+            "en": "Légifrance"
+          },
+          "language": {
+            "ru": "Французский",
+            "en": "French",
+            "fr": "français",
+            "es": "francés"
+          }
+        },
+        "alternatives": []
       }
     ],
     "subdivisions": []
@@ -11125,16 +11454,25 @@
             "es": "alemán"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/BGB.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       },
       {
-        "url": "https://www.gesetze-im-internet.de/hgb/",
-        "provider": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
+        "url": "https://www.gesetze-im-internet.de/hgb/BJNR002190897.html",
+        "provider": "Gesetze im Internet",
         "kind": "code",
         "sourceHealth": {
           "status": "green"
         },
-        "title": "Handelsgesetzbuch",
+        "title": "Торговое уложение",
         "originalTitle": "Handelsgesetzbuch",
         "titleTranslations": {
           "ru": "Торговое уложение",
@@ -11146,8 +11484,8 @@
         "legalArea": "commercial",
         "localized": {
           "provider": {
-            "ru": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
-            "en": "Gesetze im Internet — BMJ / Bundesamt für Justiz"
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
           },
           "language": {
             "ru": "Немецкий",
@@ -11156,16 +11494,25 @@
             "es": "alemán"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/HGB.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       },
       {
-        "url": "https://www.gesetze-im-internet.de/gmbhg/",
-        "provider": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
+        "url": "https://www.gesetze-im-internet.de/gmbhg/BJNR004770892.html",
+        "provider": "Gesetze im Internet",
         "kind": "law",
         "sourceHealth": {
           "status": "green"
         },
-        "title": "Gesetz betreffend die Gesellschaften mit beschränkter Haftung",
+        "title": "Закон об обществах с ограниченной ответственностью",
         "originalTitle": "Gesetz betreffend die Gesellschaften mit beschränkter Haftung",
         "titleTranslations": {
           "ru": "Закон об обществах с ограниченной ответственностью",
@@ -11177,8 +11524,8 @@
         "legalArea": "commercial",
         "localized": {
           "provider": {
-            "ru": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
-            "en": "Gesetze im Internet — BMJ / Bundesamt für Justiz"
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
           },
           "language": {
             "ru": "Немецкий",
@@ -11187,16 +11534,25 @@
             "es": "alemán"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/GmbHG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       },
       {
-        "url": "https://www.gesetze-im-internet.de/aktg/",
-        "provider": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
+        "url": "https://www.gesetze-im-internet.de/aktg/BJNR010890965.html",
+        "provider": "Gesetze im Internet",
         "kind": "law",
         "sourceHealth": {
           "status": "green"
         },
-        "title": "Aktiengesetz",
+        "title": "Закон об акционерных обществах",
         "originalTitle": "Aktiengesetz",
         "titleTranslations": {
           "ru": "Закон об акционерных обществах",
@@ -11208,8 +11564,8 @@
         "legalArea": "commercial",
         "localized": {
           "provider": {
-            "ru": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
-            "en": "Gesetze im Internet — BMJ / Bundesamt für Justiz"
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
           },
           "language": {
             "ru": "Немецкий",
@@ -11218,16 +11574,25 @@
             "es": "alemán"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/AktG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       },
       {
-        "url": "https://www.gesetze-im-internet.de/arbzg/",
-        "provider": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
+        "url": "https://www.gesetze-im-internet.de/arbzg/BJNR117100994.html",
+        "provider": "Gesetze im Internet",
         "kind": "law",
         "sourceHealth": {
           "status": "green"
         },
-        "title": "Arbeitszeitgesetz",
+        "title": "Закон о рабочем времени",
         "originalTitle": "Arbeitszeitgesetz",
         "titleTranslations": {
           "ru": "Закон о рабочем времени",
@@ -11239,8 +11604,8 @@
         "legalArea": "labour",
         "localized": {
           "provider": {
-            "ru": "Gesetze im Internet — BMJ / Bundesamt für Justiz",
-            "en": "Gesetze im Internet — BMJ / Bundesamt für Justiz"
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
           },
           "language": {
             "ru": "Немецкий",
@@ -11249,7 +11614,16 @@
             "es": "alemán"
           }
         },
-        "alternatives": []
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/ArbZG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       },
       {
         "url": "https://www.gesetze-im-internet.de/kschg/",
@@ -11281,6 +11655,157 @@
           }
         },
         "alternatives": []
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/markeng/BJNR308210994.html",
+        "provider": "Gesetze im Internet",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об охране товарных знаков и других обозначений",
+        "originalTitle": "Gesetz über den Schutz von Marken und sonstigen Kennzeichen (MarkenG)",
+        "titleTranslations": {
+          "ru": "Закон об охране товарных знаков и других обозначений",
+          "en": "Trade Marks and Other Signs Act",
+          "fr": "Loi sur la protection des marques et autres signes distinctifs",
+          "es": "Ley de protección de marcas y otros signos distintivos"
+        },
+        "language": "Немецкий",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
+          },
+          "language": {
+            "ru": "Немецкий",
+            "en": "German",
+            "fr": "allemand",
+            "es": "alemán"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/urhg/BJNR012730965.html",
+        "provider": "Gesetze im Internet",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об авторском праве и смежных правах",
+        "originalTitle": "Gesetz über Urheberrecht und verwandte Schutzrechte (UrhG)",
+        "titleTranslations": {
+          "ru": "Закон об авторском праве и смежных правах",
+          "en": "Copyright and Related Rights Act",
+          "fr": "Loi sur le droit d’auteur et les droits voisins",
+          "es": "Ley de derechos de autor y derechos afines"
+        },
+        "language": "Немецкий",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
+          },
+          "language": {
+            "ru": "Немецкий",
+            "en": "German",
+            "fr": "allemand",
+            "es": "alemán"
+          }
+        },
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/UrhG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/patg/BJNR201170936.html",
+        "provider": "Gesetze im Internet",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Патентный закон",
+        "originalTitle": "Patentgesetz (PatG)",
+        "titleTranslations": {
+          "ru": "Патентный закон",
+          "en": "Patent Act",
+          "fr": "Loi sur les brevets",
+          "es": "Ley de patentes"
+        },
+        "language": "Немецкий",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
+          },
+          "language": {
+            "ru": "Немецкий",
+            "en": "German",
+            "fr": "allemand",
+            "es": "alemán"
+          }
+        },
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/PatG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://www.gesetze-im-internet.de/uwg_2004/BJNR141400004.html",
+        "provider": "Gesetze im Internet",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон против недобросовестной конкуренции",
+        "originalTitle": "Gesetz gegen den unlauteren Wettbewerb (UWG)",
+        "titleTranslations": {
+          "ru": "Закон против недобросовестной конкуренции",
+          "en": "Act Against Unfair Competition",
+          "fr": "Loi contre la concurrence déloyale",
+          "es": "Ley contra la competencia desleal"
+        },
+        "language": "Немецкий",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "Gesetze im Internet",
+            "en": "Gesetze im Internet"
+          },
+          "language": {
+            "ru": "Немецкий",
+            "en": "German",
+            "fr": "allemand",
+            "es": "alemán"
+          }
+        },
+        "alternatives": [
+          {
+            "url": "https://www.buzer.de/UWG.htm",
+            "provider": "Buzer",
+            "kind": "document",
+            "sourceHealth": {
+              "status": "green"
+            }
+          }
+        ]
       }
     ],
     "subdivisions": []
@@ -12376,8 +12901,8 @@
     "mapAvailable": true,
     "sources": [
       {
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/2187/2/A187209.pdf",
-        "provider": "India Code — Legislative Department, Ministry of Law and Justice",
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/e7571d39-11a7-4a2c-86e3-c515ae43e617/content",
+        "provider": "India Code",
         "kind": "law",
         "sourceHealth": {
           "status": "orange"
@@ -12395,8 +12920,8 @@
         "legalArea": "civil",
         "localized": {
           "provider": {
-            "ru": "India Code — Legislative Department, Ministry of Law and Justice",
-            "en": "India Code — Legislative Department, Ministry of Law and Justice"
+            "ru": "India Code",
+            "en": "India Code"
           },
           "language": {
             "ru": "Английский",
@@ -12416,6 +12941,102 @@
             "editionType": "snapshot"
           }
         ]
+      },
+      {
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/526166d6-239d-4b6c-8999-c776179dea69/content",
+        "provider": "India Code",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "orange"
+        },
+        "editionType": "snapshot",
+        "title": "Закон об индуистском браке 1955 года",
+        "originalTitle": "The Hindu Marriage Act, 1955",
+        "titleTranslations": {
+          "ru": "Закон об индуистском браке 1955 года",
+          "en": "The Hindu Marriage Act, 1955",
+          "fr": "Loi de 1955 sur le mariage hindou",
+          "es": "Ley de matrimonio hindú de 1955"
+        },
+        "language": "Английский",
+        "legalArea": "family",
+        "localized": {
+          "provider": {
+            "ru": "India Code",
+            "en": "India Code"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/8d3daeca-d1b6-4692-aed1-758ded8ae027/content",
+        "provider": "India Code",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "orange"
+        },
+        "editionType": "snapshot",
+        "title": "Закон о купле-продаже товаров 1930 года",
+        "originalTitle": "The Sale of Goods Act, 1930",
+        "titleTranslations": {
+          "ru": "Закон о купле-продаже товаров 1930 года",
+          "en": "The Sale of Goods Act, 1930",
+          "fr": "Loi de 1930 sur la vente de marchandises",
+          "es": "Ley de compraventa de bienes de 1930"
+        },
+        "language": "Английский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "India Code",
+            "en": "India Code"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://indiacode.gov.in/server/api/core/bitstreams/df9f8770-4efe-4cf9-85ba-1ea884649679/content",
+        "provider": "India Code",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "orange"
+        },
+        "editionType": "snapshot",
+        "title": "Закон о передаче имущества 1882 года",
+        "originalTitle": "The Transfer of Property Act, 1882",
+        "titleTranslations": {
+          "ru": "Закон о передаче имущества 1882 года",
+          "en": "The Transfer of Property Act, 1882",
+          "fr": "Loi de 1882 sur le transfert de propriété",
+          "es": "Ley de transmisión de bienes de 1882"
+        },
+        "language": "Английский",
+        "legalArea": "property",
+        "localized": {
+          "provider": {
+            "ru": "India Code",
+            "en": "India Code"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
       }
     ],
     "subdivisions": [
@@ -12465,14 +13086,14 @@
         "mapAvailable": true,
         "sources": [
           {
-            "url": "https://www.indiacode.nic.in/bitstream/123456789/8312/1/ocrportuguesecivilcode.pdf",
-            "provider": "India Code / Government of Goa",
+            "url": "https://www.casemine.com/act/in/5ed4faed894ef23297d8b3fe?locale=en_IN",
+            "provider": "CaseMine · Government of Goa",
             "kind": "code",
             "sourceHealth": {
               "status": "orange"
             },
             "editionType": "snapshot",
-            "title": "Portuguese Civil Code, 1867",
+            "title": "Гражданский кодекс Португалии 1867 года",
             "originalTitle": "Portuguese Civil Code, 1867",
             "titleTranslations": {
               "ru": "Гражданский кодекс Португалии 1867 года",
@@ -12484,8 +13105,8 @@
             "legalArea": "civil",
             "localized": {
               "provider": {
-                "ru": "India Code / Government of Goa",
-                "en": "India Code / Government of Goa"
+                "ru": "CaseMine · Government of Goa",
+                "en": "CaseMine · Government of Goa"
               },
               "language": {
                 "ru": "Английский",
@@ -12494,26 +13115,7 @@
                 "es": "inglés"
               }
             },
-            "alternatives": [
-              {
-                "url": "https://www.casemine.com/act/in/5ed4faed894ef23297d8b3fe?locale=en_IN",
-                "provider": "CaseMine",
-                "kind": "historical",
-                "sourceHealth": {
-                  "status": "orange"
-                },
-                "editionType": "snapshot"
-              },
-              {
-                "url": "https://goaprintingpress.gov.in/downloads/1819/1819-29-SI-OG-0.pdf",
-                "provider": "Government of Goa — Official Gazette",
-                "kind": "historical",
-                "sourceHealth": {
-                  "status": "orange"
-                },
-                "editionType": "snapshot"
-              }
-            ]
+            "alternatives": []
           }
         ]
       },
@@ -12717,14 +13319,14 @@
     "mapAvailable": true,
     "sources": [
       {
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/8312/1/ocrportuguesecivilcode.pdf",
-        "provider": "India Code / Government of Goa",
+        "url": "https://www.casemine.com/act/in/5ed4faed894ef23297d8b3fe?locale=en_IN",
+        "provider": "CaseMine · Government of Goa",
         "kind": "code",
         "sourceHealth": {
           "status": "orange"
         },
         "editionType": "snapshot",
-        "title": "Portuguese Civil Code, 1867",
+        "title": "Гражданский кодекс Португалии 1867 года",
         "originalTitle": "Portuguese Civil Code, 1867",
         "titleTranslations": {
           "ru": "Гражданский кодекс Португалии 1867 года",
@@ -12736,8 +13338,8 @@
         "legalArea": "civil",
         "localized": {
           "provider": {
-            "ru": "India Code / Government of Goa",
-            "en": "India Code / Government of Goa"
+            "ru": "CaseMine · Government of Goa",
+            "en": "CaseMine · Government of Goa"
           },
           "language": {
             "ru": "Английский",
@@ -12746,26 +13348,7 @@
             "es": "inglés"
           }
         },
-        "alternatives": [
-          {
-            "url": "https://www.casemine.com/act/in/5ed4faed894ef23297d8b3fe?locale=en_IN",
-            "provider": "CaseMine",
-            "kind": "historical",
-            "sourceHealth": {
-              "status": "orange"
-            },
-            "editionType": "snapshot"
-          },
-          {
-            "url": "https://goaprintingpress.gov.in/downloads/1819/1819-29-SI-OG-0.pdf",
-            "provider": "Government of Goa — Official Gazette",
-            "kind": "historical",
-            "sourceHealth": {
-              "status": "orange"
-            },
-            "editionType": "snapshot"
-          }
-        ]
+        "alternatives": []
       }
     ],
     "subdivisions": []
@@ -25650,7 +26233,7 @@
         "provider": "ELI · Dziennik Ustaw",
         "kind": "code",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Гражданский кодекс",
         "originalTitle": "Kodeks cywilny",
@@ -25690,7 +26273,8 @@
             "kind": "document",
             "sourceHealth": {
               "status": "orange"
-            }
+            },
+            "editionType": "snapshot"
           },
           {
             "url": "https://eli.gov.pl/eli/DU/1964/93/ogl",
@@ -25698,7 +26282,8 @@
             "kind": "same-publisher",
             "sourceHealth": {
               "status": "orange"
-            }
+            },
+            "editionType": "snapshot"
           }
         ]
       }
@@ -27918,7 +28503,7 @@
         "provider": "Singapore Statutes Online",
         "kind": "law",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Civil Law Act 1909",
         "originalTitle": "Civil Law Act 1909",
@@ -28653,6 +29238,254 @@
           "en": "Consolidated Capital Companies Act",
           "fr": "Texte consolidé de la loi sur les sociétés de capitaux",
           "es": "Texto refundido de la Ley de Sociedades de Capital"
+        },
+        "language": "Испанский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Общий закон о защите потребителей и пользователей",
+        "originalTitle": "Real Decreto Legislativo 1/2007 — Ley General para la Defensa de los Consumidores y Usuarios",
+        "titleTranslations": {
+          "ru": "Общий закон о защите потребителей и пользователей",
+          "en": "General Act on the Protection of Consumers and Users",
+          "fr": "Loi générale sur la défense des consommateurs et des usagers",
+          "es": "Real Decreto Legislativo 1/2007 — Ley General para la Defensa de los Consumidores y Usuarios"
+        },
+        "language": "Испанский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-8789",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об общих условиях договоров",
+        "originalTitle": "Ley 7/1998 sobre condiciones generales de la contratación",
+        "titleTranslations": {
+          "ru": "Закон об общих условиях договоров",
+          "en": "General Contract Terms Act",
+          "fr": "Loi sur les conditions générales des contrats",
+          "es": "Ley 7/1998 sobre condiciones generales de la contratación"
+        },
+        "language": "Испанский",
+        "legalArea": "civil",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об аренде городской недвижимости",
+        "originalTitle": "Ley 29/1994 de Arrendamientos Urbanos",
+        "titleTranslations": {
+          "ru": "Закон об аренде городской недвижимости",
+          "en": "Urban Leases Act",
+          "fr": "Loi sur les baux urbains",
+          "es": "Ley 29/1994 de Arrendamientos Urbanos"
+        },
+        "language": "Испанский",
+        "legalArea": "property",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-8930",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон об интеллектуальной собственности",
+        "originalTitle": "Real Decreto Legislativo 1/1996 — Ley de Propiedad Intelectual",
+        "titleTranslations": {
+          "ru": "Закон об интеллектуальной собственности",
+          "en": "Intellectual Property Act",
+          "fr": "Loi sur la propriété intellectuelle",
+          "es": "Real Decreto Legislativo 1/1996 — Ley de Propiedad Intelectual"
+        },
+        "language": "Испанский",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-23093",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о товарных знаках",
+        "originalTitle": "Ley 17/2001 de Marcas",
+        "titleTranslations": {
+          "ru": "Закон о товарных знаках",
+          "en": "Trade Marks Act",
+          "fr": "Loi sur les marques",
+          "es": "Ley 17/2001 de Marcas"
+        },
+        "language": "Испанский",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о патентах",
+        "originalTitle": "Ley 24/2015 de Patentes",
+        "titleTranslations": {
+          "ru": "Закон о патентах",
+          "en": "Patents Act",
+          "fr": "Loi sur les brevets",
+          "es": "Ley 24/2015 de Patentes"
+        },
+        "language": "Испанский",
+        "legalArea": "intellectual",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о несостоятельности",
+        "originalTitle": "Real Decreto Legislativo 1/2020 — Ley Concursal",
+        "titleTranslations": {
+          "ru": "Закон о несостоятельности",
+          "en": "Insolvency Act",
+          "fr": "Loi sur l’insolvabilité",
+          "es": "Real Decreto Legislativo 1/2020 — Ley Concursal"
+        },
+        "language": "Испанский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "BOE",
+            "en": "BOE"
+          },
+          "language": {
+            "ru": "Испанский",
+            "en": "Spanish",
+            "fr": "espagnol",
+            "es": "español"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1991-628",
+        "provider": "BOE",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о недобросовестной конкуренции",
+        "originalTitle": "Ley 3/1991 de Competencia Desleal",
+        "titleTranslations": {
+          "ru": "Закон о недобросовестной конкуренции",
+          "en": "Unfair Competition Act",
+          "fr": "Loi sur la concurrence déloyale",
+          "es": "Ley 3/1991 de Competencia Desleal"
         },
         "language": "Испанский",
         "legalArea": "commercial",
@@ -32103,6 +32936,99 @@
             }
           }
         ]
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2015/15/contents",
+        "provider": "The National Archives — legislation.gov.uk",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о правах потребителей 2015 года",
+        "originalTitle": "Consumer Rights Act 2015",
+        "titleTranslations": {
+          "ru": "Закон о правах потребителей 2015 года",
+          "en": "Consumer Rights Act 2015",
+          "fr": "Loi de 2015 sur les droits des consommateurs",
+          "es": "Ley de derechos de los consumidores de 2015"
+        },
+        "language": "Английский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "The National Archives — legislation.gov.uk",
+            "en": "The National Archives — legislation.gov.uk"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1979/54/contents",
+        "provider": "The National Archives — legislation.gov.uk",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о купле-продаже товаров 1979 года",
+        "originalTitle": "Sale of Goods Act 1979",
+        "titleTranslations": {
+          "ru": "Закон о купле-продаже товаров 1979 года",
+          "en": "Sale of Goods Act 1979",
+          "fr": "Loi de 1979 sur la vente de marchandises",
+          "es": "Ley de compraventa de bienes de 1979"
+        },
+        "language": "Английский",
+        "legalArea": "commercial",
+        "localized": {
+          "provider": {
+            "ru": "The National Archives — legislation.gov.uk",
+            "en": "The National Archives — legislation.gov.uk"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1977/50/contents",
+        "provider": "The National Archives — legislation.gov.uk",
+        "kind": "law",
+        "sourceHealth": {
+          "status": "green"
+        },
+        "title": "Закон о несправедливых условиях договоров 1977 года",
+        "originalTitle": "Unfair Contract Terms Act 1977",
+        "titleTranslations": {
+          "ru": "Закон о несправедливых условиях договоров 1977 года",
+          "en": "Unfair Contract Terms Act 1977",
+          "fr": "Loi de 1977 sur les clauses contractuelles abusives",
+          "es": "Ley de cláusulas contractuales abusivas de 1977"
+        },
+        "language": "Английский",
+        "legalArea": "civil",
+        "localized": {
+          "provider": {
+            "ru": "The National Archives — legislation.gov.uk",
+            "en": "The National Archives — legislation.gov.uk"
+          },
+          "language": {
+            "ru": "Английский",
+            "en": "English",
+            "fr": "anglais",
+            "es": "inglés"
+          }
+        },
+        "alternatives": []
       }
     ],
     "subdivisions": [
@@ -33696,7 +34622,7 @@
             "provider": "Washington State Legislature",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Revised Code of Washington",
             "originalTitle": "Revised Code of Washington",
@@ -34952,7 +35878,7 @@
             "provider": "Louisiana State Legislature",
             "kind": "code",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Louisiana Civil Code",
             "originalTitle": "Civil Code",
@@ -34983,7 +35909,7 @@
             "provider": "Louisiana State Legislature",
             "kind": "code",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Children's Code",
             "originalTitle": "Children's Code",
@@ -37058,7 +37984,7 @@
             "provider": "Florida Legislature",
             "kind": "portal",
             "sourceHealth": {
-              "status": "orange"
+              "status": "green"
             },
             "title": "Florida Statutes",
             "originalTitle": "Florida Statutes",
@@ -38224,7 +39150,7 @@
         "provider": "Washington State Legislature",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Revised Code of Washington",
         "originalTitle": "Revised Code of Washington",
@@ -39735,7 +40661,7 @@
         "provider": "Louisiana State Legislature",
         "kind": "code",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Louisiana Civil Code",
         "originalTitle": "Civil Code",
@@ -39766,7 +40692,7 @@
         "provider": "Louisiana State Legislature",
         "kind": "code",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Children's Code",
         "originalTitle": "Children's Code",
@@ -42249,7 +43175,7 @@
         "provider": "Florida Legislature",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Florida Statutes",
         "originalTitle": "Florida Statutes",
@@ -43623,7 +44549,7 @@
         "provider": "Department of Justice Hong Kong",
         "kind": "portal",
         "sourceHealth": {
-          "status": "orange"
+          "status": "green"
         },
         "title": "Hong Kong e-Legislation",
         "originalTitle": "Hong Kong e-Legislation",

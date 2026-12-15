@@ -107,8 +107,8 @@
     },
     {
       "id": "ga-code",
-      "title": "India Code — Goa: The Portuguese Civil Code, 1867",
-      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2514/browse?type=dateissued"
+      "title": "Government of Goa · Portuguese Civil Code, 1867 (English translation, 2018) · CaseMine",
+      "url": "https://www.casemine.com/act/in/5ed4faed894ef23297d8b3fe?locale=en_IN"
     },
     {
       "id": "uk-ucc",
@@ -269,7 +269,7 @@
         "ru": "Hindu Marriage Act, 1955",
         "en": "Hindu Marriage Act, 1955"
       },
-      "url": "https://www.indiacode.nic.in/handle/123456789/1560"
+      "url": "https://indiacode.gov.in/server/api/core/bitstreams/526166d6-239d-4b6c-8999-c776179dea69/content"
     },
     {
       "id": "loc-israel",
@@ -292,7 +292,7 @@
     {
       "id": "lb-personal-status",
       "title": "Ливан. Закон от 2 апреля 1951 г. о компетенции христианских и еврейских общин по вопросам личного статуса, ст. 19",
-      "url": "https://legallaw.ul.edu.lb/LawArticles.aspx?LawArticleID=1038741&LawId=258197"
+      "url": "https://legiliban.ul.edu.lb/LawArticles.aspx?LawArticleID=1038741&LawId=258197"
     },
     {
       "id": "lb-euaa",
@@ -341,8 +341,8 @@
     },
     {
       "id": "tg-family-law",
-      "title": "Togo — Loi n° 2012-014 portant Code des personnes et de la famille",
-      "url": "https://jo.gouv.tg/node/4633"
+      "title": "OIT · NATLEX — Togo, Loi n° 2012-014 portant Code des personnes et de la famille",
+      "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=94360"
     },
     {
       "id": "il-rivlin",
